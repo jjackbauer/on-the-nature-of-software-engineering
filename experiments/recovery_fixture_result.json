@@ -1,0 +1,34 @@
+{
+  "classification": "constructed example; no recovery performance measured",
+  "old_cases_per_world": 5,
+  "old_outputs_match_both_worlds": true,
+  "new_cases_per_world": 4,
+  "new_outputs_differ": true,
+  "candidate_policy_results": [
+    {
+      "assumed_policy": "universal",
+      "actual_policy": "universal",
+      "new_cases_correct": 4,
+      "new_cases_total": 4
+    },
+    {
+      "assumed_policy": "universal",
+      "actual_policy": "members_only",
+      "new_cases_correct": 0,
+      "new_cases_total": 4
+    },
+    {
+      "assumed_policy": "members_only",
+      "actual_policy": "universal",
+      "new_cases_correct": 0,
+      "new_cases_total": 4
+    },
+    {
+      "assumed_policy": "members_only",
+      "actual_policy": "members_only",
+      "new_cases_correct": 4,
+      "new_cases_total": 4
+    }
+  ],
+  "limitation": "The source of the rule ID is assumed trustworthy. No evidence about real metadata quality, model ability or human judgment."
+}

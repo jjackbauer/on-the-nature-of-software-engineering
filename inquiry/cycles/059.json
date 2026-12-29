@@ -1,0 +1,107 @@
+{
+  "id": "cycle-059",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Evaluate adverse assessments separately from funding and replacement rights.",
+  "predecessor": "Freidson, Abbott, Hirschman and the existing migration of jurisdiction argument.",
+  "defeat": "If dependence neither obstructs warranted conclusions nor their authorized consideration, the diagnosis of capture is unsupported.",
+  "roles": [
+    "freidsonian",
+    "marxist",
+    "hirschmanian",
+    "empiricist"
+  ],
+  "objections": [
+    {
+      "role": "freidsonian",
+      "attack": "Funding by management may defeat independent assessment even when the nominal role remains.",
+      "disposition": "reformulate",
+      "reason": "Distinguish control of resources from control of the conclusion; do not diagnose capture from employment alone.",
+      "impact": "Audit how an adverse finding survives removal of its author.",
+      "material": true,
+      "id": "059-a"
+    },
+    {
+      "role": "marxist",
+      "attack": "A distinction on paper cannot overcome material control of all resources.",
+      "disposition": "limit",
+      "reason": "The capacity is conditional on actual arrangements; it is not independence from material conditions.",
+      "impact": "Identify the power to terminate or suppress the route.",
+      "material": true,
+      "id": "059-b"
+    },
+    {
+      "role": "hirschmanian",
+      "attack": "Formal permission to leave may replace effective contestation instead of enabling it.",
+      "disposition": "reformulate",
+      "reason": "Require an authorized path for adverse findings; exit is not equivalent to voice.",
+      "impact": "Record assessment persistence and access to another review.",
+      "material": true,
+      "id": "059-c"
+    },
+    {
+      "role": "empiricist",
+      "attack": "A regulatory allegation is not proof that certification failed.",
+      "disposition": "defend",
+      "reason": "Include the FAA finding of fulfilled responsibilities and proposed status.",
+      "impact": "Do not infer unsafe releases or prevalence.",
+      "material": true,
+      "id": "059-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "empiricist",
+      "target": "marxist",
+      "disagreement": "Dependence alone cannot establish defeated judgment; the FAA announcement reports fulfilled duties despite alleged pressure.",
+      "disposition": "Separate opportunity for interference from realized capture."
+    },
+    {
+      "challenger": "hirschmanian",
+      "target": "freidsonian",
+      "disagreement": "Protected individual discretion alone may leave the institution unable to learn after departure.",
+      "disposition": "Evaluate durable evidence and replacement routes."
+    }
+  ],
+  "progress": {
+    "previous": "Competence, jurisdiction and responsibility separated.",
+    "consequence": "Distinguish inquiry discontinued from defect ruled out; test adverse finding persistence.",
+    "rival": "Professional independence and exit/voice already supply much of the rationale.",
+    "evidence_class": "Official historical announcement plus bibliographic description; no comparative trial.",
+    "blocker": "No demonstrated general effect or distinctive originality."
+  },
+  "dependent_review": {
+    "P12": "Control of resources may disable an authorized process; retain authority/evidence distinction.",
+    "P13": "No claim of machine entitlement or universal capture; preserve instrumental and normative separation."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "5972e9ffb520a449a5aa43cd442534f0ce11199d7003d8e352e47392eddeac86",
+    "manuscript/references.md": "8eabae3fb289bb901704850f93e38c2528fe2d4a6876909e27b38af581612482",
+    "research/evidence.json": "2624af387d488bfbfb3662f90951417a3ea30a94159da40c01d9fa5961f19e0f",
+    "arguments/graph.json": "bba23f4b09234bc76c4fbeb1174fcde495858cee18d95ca4a7025fe8f12d85ce"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://www.faa.gov/newsroom/faa-proposes-125-million-civil-penalties-against-boeing-company?newsId=25156",
+      "scope": "Announcement body, August 5 2020",
+      "limit": "Allegations and reported compliance; not adjudication or measured factory performance."
+    },
+    {
+      "kind": "source",
+      "locator": "https://books.google.com/books/about/Exit_Voice_and_Loyalty.html?id=vYO6sDvjvcgC",
+      "scope": "Bibliographic description",
+      "limit": "Not full text; analogy ours."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "ea4c4054a1d1a27e2c5e41f7b8b1975dc22e1808"
+}

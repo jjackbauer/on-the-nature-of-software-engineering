@@ -1,0 +1,113 @@
+{
+  "id": "cycle-078",
+  "targets": [
+    "P10"
+  ],
+  "decision": "A production system for recurring problems and an institution able to recognize and investigate novel ones are distinct capacities; historical factories give a precedent and a comparator, not a limit theorem.",
+  "predecessor": "Cusumano’s product-process strategy already explains the distinction between structured recurring work and exploratory projects.",
+  "defeat": "a general causal explanation of Japanese industrial performance, universal factory failure, or novel agentic competence",
+  "roles": [
+    "bhaskarian",
+    "marxist",
+    "pragmatist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "078-a",
+      "role": "bhaskarian",
+      "attack": "Reported factory performance cannot identify the causal contribution of factory organization.",
+      "disposition": "limit",
+      "reason": "Keep historical figures as reported measures and identify confounders.",
+      "impact": "No causal productivity estimate.",
+      "material": true
+    },
+    {
+      "id": "078-b",
+      "role": "marxist",
+      "attack": "Production specialization may shift rather than eliminate the labor of invention.",
+      "disposition": "reformulate",
+      "reason": "Treat the entire arrangement, including the receiving research unit, as the decision boundary.",
+      "impact": "Distinguishes factory and institution.",
+      "material": true
+    },
+    {
+      "id": "078-c",
+      "role": "pragmatist",
+      "attack": "Routine specialization is valuable; mandatory exploration wastes resources.",
+      "disposition": "defend",
+      "reason": "Preserve authorized routing and task specialization, not universal deliberation.",
+      "impact": "Reject false craft-versus-factory dichotomy.",
+      "material": true
+    },
+    {
+      "id": "078-d",
+      "role": "lakatosian",
+      "attack": "Product-process strategy already anticipates the distinction.",
+      "disposition": "defer",
+      "reason": "Require a comparative novel-task evaluation rather than asserting priority.",
+      "impact": "Open incremental contribution.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "Specialization need not suppress inquiry if escalation and resources exist.",
+      "disposition": "Assess actual routing and resulting outcomes, not the organizational label."
+    }
+  ],
+  "progress": {
+    "previous": "P10 defined a factory and production closure but lacked direct comparison with historical factory organization.",
+    "consequence": "A production system for recurring problems and an institution able to recognize and investigate novel ones are distinct capacities; historical factories give a precedent and a comparator, not a limit theorem.",
+    "rival": "Cusumano’s product-process strategy already explains the distinction between structured recurring work and exploratory projects.",
+    "evidence_class": "Historical text and published research summaries; internal role-lens analysis.",
+    "blocker": "a general causal explanation of Japanese industrial performance, universal factory failure, or novel agentic competence"
+  },
+  "dependent_review": {
+    "P11": "Reviewed Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Compare industrialization not only by task substitution but by the actual allocation of problem formulation, inquiry, evidence and judgment; labor-process theory supplies a direct predecessor. The new result concerns A production system for recurring problems and an institution able to recognize and investigate novel ones are distinct capacities; historical factories give a precedent and a comparator, not a limit theorem. It does not establish a general causal explanation of Japanese industrial performance, universal factory failure, or novel agentic competence Existing objective, authority and verification conditions remain unchanged.",
+    "P12": "Reviewed Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. The new result concerns A production system for recurring problems and an institution able to recognize and investigate novel ones are distinct capacities; historical factories give a precedent and a comparator, not a limit theorem. It does not establish a general causal explanation of Japanese industrial performance, universal factory failure, or novel agentic competence Existing objective, authority and verification conditions remain unchanged.",
+    "P13": "Reviewed Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical consequence: Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example. The new result concerns A production system for recurring problems and an institution able to recognize and investigate novel ones are distinct capacities; historical factories give a precedent and a comparator, not a limit theorem. It does not establish a general causal explanation of Japanese industrial performance, universal factory failure, or novel agentic competence Existing objective, authority and verification conditions remain unchanged."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/10.md": "a949f20dbff613a5c8b86ccd1f292ff9589d2bc6dc1bdd34e5594d7b2831d28b",
+    "research/evidence.json": "f74d1da9741f7c492aef9768e3366f8e3990828f50fe6ecb47466a0afa650e40",
+    "manuscript/references.md": "3a6ebdfe0ef0f6e4412d679fffae72b1f93dfa4058a2ef7e79246c8f8573ae6b",
+    "arguments/graph.json": "801bb852173fdc609e60fdad6d1b560f55d5d701305fdab58f2f55757f7d6adc",
+    "research/source-notes/cycle-078.md": "5cc3b30184d63c9424b42f21a41297127c71608d507e6a17dea793aef7a09c1e"
+  },
+  "blockers": [
+    "078-d"
+  ],
+  "review_mode": "Same-model manual role-lens and cross-attack analysis using frozen proposition packets; no external runner or independent review.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://academic.oup.com/book/52424",
+      "scope": "Publisher book record and chapter abstracts: https://academic.oup.com/book/52424/chapter-abstract/421359987 and https://academic.oup.com/book/52424/chapter-abstract/421360007.",
+      "limit": "Book abstract, contents and indexed Hitachi and NEC chapter abstracts; no full monograph access. Supports the case selection and organization, not comparative effectiveness."
+    },
+    {
+      "kind": "source",
+      "locator": "https://archive.computerhistory.org/resources/access/text/2021/04/102785423-05-02-acc.pdf#page=62",
+      "scope": "Article in CHM archival collection, PDF page 62 (printed p. 29), extracted lines 2196–2216.",
+      "limit": "Reports Toshiba output and reuse, warns about code-length metrics, describes routing of genuinely novel work. Historical reported figures, no raw records or causal controls; PDF screenshot failed so numbers checked only against extracted text."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "1fda76333c6f13a23a11215baea11f4bcaa70814",
+  "counterframe": {
+    "rival": "Cusumano’s product-process strategy already explains the distinction between structured recurring work and exploratory projects.",
+    "steelman": "Existing historical and engineering accounts explain the observed mechanisms without requiring a new philosophical system.",
+    "incumbent_advantage": "Explicit objective-level authority and warrant for declining work; incremental advantage untested.",
+    "discriminator": "Compare matched historical-style routine routing and agentic routing on unseen domains, including misclassified work, at matched budgets.",
+    "verdict": "A bounded clarification is supported; incremental predictive or practical advantage over the rival is not demonstrated.",
+    "stop": "a general causal explanation of Japanese industrial performance, universal factory failure, or novel agentic competence"
+  }
+}

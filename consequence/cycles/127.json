@@ -1,0 +1,74 @@
+{
+  "cycle": "cycle-127",
+  "baseline_commit": "e6377743cf080024b4dcfa85f6b1ba11c82991c2",
+  "consequences": [
+    {
+      "id": "C127-1",
+      "targets": [
+        "P12",
+        "P13"
+      ],
+      "frozen": "A method must remain contestable even after its own success; engineering institutions must admit warranted revision or abolition of their own forms without making destruction compulsory.",
+      "premises": "P12 reflexivity; P13 instrumental end; cycle 126 renewed contradiction.",
+      "decision": "Permit retention, revision and retirement of the harness itself under independent obligations.",
+      "rival": "Double-loop learning, scientific programme criticism and mature independent assurance.",
+      "defeat": "If retaining the incumbent satisfies the objective better, do not revise; a new evaluator cannot establish superiority by self-certification.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "A method must remain contestable even after its own success; engineering institutions must admit warranted revision or abolition of their own forms without making destruction compulsory.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A revised evaluator can approve itself by changing what it measures.",
+          "reason": "retain old criterion, independent challenge and separate authorization"
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Mandatory reconsideration wastes resources and a mature double-loop learning institution can already replace methods.",
+          "reason": "admit retention and stopping; no new method superiority claim"
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "New methods can centralize productive power and preserve prior commercial dependencies.",
+          "reason": "trace control of successor means separately from technical performance"
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/12.md",
+          "text": "Its first obligation is to make its own redundancy admissible."
+        },
+        {
+          "path": "manuscript/chapters/13.md",
+          "text": "Engineering should preserve the grounds of its achievements, not the necessity of repeating their historical forms."
+        }
+      ]
+    },
+    {
+      "id": "C127-2",
+      "targets": [
+        "P12"
+      ],
+      "frozen": "A dialectical institution must revise or abolish a method in every cycle.",
+      "premises": "Overextension of continuing contestability.",
+      "decision": "Reject mandatory churn.",
+      "rival": "Stable warranted routines and proportionate inquiry.",
+      "defeat": "A continuing obligation can be served by an unchanged means more cheaply than by revision.",
+      "evidence_class": "conceptual",
+      "outcome": "rejected",
+      "final_claim": "Retain warranted methods; permit no change and retirement.",
+      "objections": [
+        {
+          "kind": "refutation",
+          "disposition": "abandon",
+          "attack": "An unchanged effective method may dominate the successor.",
+          "reason": "Instrumental appraisal cannot reward change independently of ends."
+        }
+      ],
+      "anchors": []
+    }
+  ]
+}

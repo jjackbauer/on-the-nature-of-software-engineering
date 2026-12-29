@@ -1,0 +1,97 @@
+{
+  "id": "cycle-115",
+  "targets": [
+    "P06",
+    "P11"
+  ],
+  "decision": "Separate interpreter replacement from independent warrant for the representation.",
+  "predecessor": "P06/P11; cycle 114 query parity; earlier evidence-portability result.",
+  "defeat": "If agreement establishes external correctness without a separate warrant, construct a counterexample; if no recovery advantage exists, no superiority claim survives.",
+  "roles": [
+    "cyberneticist",
+    "polanyian",
+    "longinoian"
+  ],
+  "objections": [
+    {
+      "id": "115-1",
+      "role": "cyberneticist",
+      "attack": "Diverse implementation does not provide diverse observations or control.",
+      "disposition": "limit",
+      "reason": "Keep independent requirement and evidence route; no claim of safe deployment.",
+      "impact": "P06, P11",
+      "material": true
+    },
+    {
+      "id": "115-2",
+      "role": "polanyian",
+      "attack": "Correct finite execution is not acquisition of situated domain competence.",
+      "disposition": "limit",
+      "reason": "Treat replacement as deterministic simulation, not competence transfer.",
+      "impact": "P06, P11",
+      "material": true
+    },
+    {
+      "id": "115-3",
+      "role": "longinoian",
+      "attack": "Same-session oracle is not socially independent and can share assumptions.",
+      "disposition": "limit",
+      "reason": "Disclose construction; require real independent evidence in field protocol.",
+      "impact": "P06, P11",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P09": "No worker outcome measured.",
+    "P13": "Performer-neutral standards strengthened without claiming replacement.",
+    "P07": "Do not equate agreement with cheaper assurance.",
+    "P12": "Keep authorization and independent controls; candidate architecture tested only offline.",
+    "P10": "Effective contestation needs accessible grounds, not mere tool multiplicity.",
+    "P08": "Additional observation and evaluation costs remain."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/06.md": "6548a0dc7aabb09557da4d56440b09d6f9b88fafa77f4d21551ecfab8896a183",
+    "manuscript/chapters/11.md": "1e015f260dc8bac96007aafd29ba599ac9129dc7c21c89f2dc14a4dba8249689",
+    "manuscript/appendices.md": "2cab87902178e4ac80ef5c7cdeaa9190796ff2400934e5a9e44ab8061a0ea2cd",
+    "arguments/graph.json": "48a747225a828a85c2f566514a569be33228488278fed7f84b9bcbfef79d0745"
+  },
+  "blockers": [],
+  "review_mode": "Manual same-model adversarial reasoning; no external model runner or independent reviewers.",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/machine_addressable_fixture.py",
+      "scope": "64 cases per four corruptions; both interpreters and mature corrupted conventional policy agree; separate stipulated oracle detects 7,1,2,2 errors.",
+      "limit": "No real provider exit or independent organizational oracle; no empirical cost or competence claim."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "334d9d3bc4b0376ed7227ea23b3e2b498dca6ba1",
+  "cross_attacks": [
+    {
+      "challenger": "cyberneticist",
+      "target": "polanyian",
+      "disagreement": "A representation property and its demonstrated engineering utility are different propositions; the rival must receive equivalent evidence and query access.",
+      "disposition": "Preserve the comparison result and limit the practical claim to the tested mechanism and scope."
+    }
+  ],
+  "progress": {
+    "previous": "P06/P11; cycle 114 query parity; earlier evidence-portability result.",
+    "consequence": "Separate interpreter replacement from independent warrant for the representation.",
+    "rival": "Mature code with independently sourced requirements and acceptance tests.",
+    "evidence_class": "64 cases per four corruptions; both interpreters and mature corrupted conventional policy agree; separate stipulated oracle detects 7,1,2,2 errors.",
+    "blocker": "No real provider exit or independent organizational oracle; no empirical cost or competence claim."
+  },
+  "counterframe": {
+    "rival": "Mature code with independently sourced requirements and acceptance tests.",
+    "steelman": "Mature centralized policy with explicit requirements, event retention, equivalent queries, independent acceptance and recovery tests; no deliberately weak baseline.",
+    "incumbent_advantage": "Makes explicit which interfaces and representations are available for machine inquiry rather than treating readability as a proxy.",
+    "discriminator": "If agreement establishes external correctness without a separate warrant, construct a counterexample; if no recovery advantage exists, no superiority claim survives.",
+    "verdict": "Independent implementations can establish agreement while sharing an incorrect domain rule; preserve an independent route to domain evidence.",
+    "stop": "No real provider exit or independent organizational oracle; no empirical cost or competence claim."
+  }
+}

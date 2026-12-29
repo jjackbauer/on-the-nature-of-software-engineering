@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "repeated_request_id": false,
+      "settled_obligation": false,
+      "reject_by_id": false,
+      "reject_by_obligation": false,
+      "historical": true,
+      "disagrees": false
+    },
+    {
+      "repeated_request_id": false,
+      "settled_obligation": true,
+      "reject_by_id": false,
+      "reject_by_obligation": true,
+      "historical": false,
+      "disagrees": true
+    },
+    {
+      "repeated_request_id": true,
+      "settled_obligation": false,
+      "reject_by_id": true,
+      "reject_by_obligation": false,
+      "historical": false,
+      "disagrees": true
+    },
+    {
+      "repeated_request_id": true,
+      "settled_obligation": true,
+      "reject_by_id": true,
+      "reject_by_obligation": true,
+      "historical": true,
+      "disagrees": false
+    }
+  ],
+  "historical_agreement": 2,
+  "historical_cases": 2,
+  "cross_case_disagreements": 2,
+  "limitation": "Two stipulated interpretations; neither chosen by the fixture. No empirical claim."
+}

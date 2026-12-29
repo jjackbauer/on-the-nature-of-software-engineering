@@ -1,0 +1,820 @@
+{
+  "fault_injections": {
+    "corrupt_reused_table": {
+      "errors": 1,
+      "rejected": true,
+      "state_unchanged": true
+    },
+    "normalized_corrupt_reused_table": {
+      "errors": 1,
+      "rejected": true,
+      "state_unchanged": true
+    },
+    "normalized_wrong_shared_rule": {
+      "errors": 11,
+      "rejected": true,
+      "state_unchanged": true
+    },
+    "wrong_shared_rule": {
+      "errors": 11,
+      "rejected": true,
+      "state_unchanged": true
+    }
+  },
+  "full_query_parity": true,
+  "mode": "scripted_replay_no_model",
+  "reports": {
+    "conventional_cached": [
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 2,
+              "cross_border": 2,
+              "disputed": 6,
+              "high_value": 6,
+              "refunded": 6,
+              "verified": 6
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 1,
+        "tables_digest": "2ba1587cb7b2c4144ffcf5c4dcd79d194a490597f45d1f3040797d5894c55ba4"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 64,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 1,
+        "stage": 2,
+        "tables_digest": "73825c653747d2f29fdb25f752836d590bbcebb70448289b0d25724a4b60da5e"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 3,
+        "tables_digest": "b0f9b99c2a78e560b604ea59846554e1d3510d92eb0da2d8c26b420663142874"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 64,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 2,
+        "stage": 4,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 0,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 3,
+        "stage": 5,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      }
+    ],
+    "dag": [
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 2,
+              "cross_border": 2,
+              "disputed": 6,
+              "high_value": 6,
+              "refunded": 6,
+              "verified": 6
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 1,
+        "tables_digest": "2ba1587cb7b2c4144ffcf5c4dcd79d194a490597f45d1f3040797d5894c55ba4"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 64,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 1,
+        "stage": 2,
+        "tables_digest": "73825c653747d2f29fdb25f752836d590bbcebb70448289b0d25724a4b60da5e"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 3,
+        "tables_digest": "b0f9b99c2a78e560b604ea59846554e1d3510d92eb0da2d8c26b420663142874"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 64,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 2,
+        "stage": 4,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 192,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 5,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      }
+    ],
+    "dag_normalized": [
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 2,
+              "cross_border": 2,
+              "disputed": 6,
+              "high_value": 6,
+              "refunded": 6,
+              "verified": 6
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 1,
+        "tables_digest": "2ba1587cb7b2c4144ffcf5c4dcd79d194a490597f45d1f3040797d5894c55ba4"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 64,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 1,
+        "stage": 2,
+        "tables_digest": "73825c653747d2f29fdb25f752836d590bbcebb70448289b0d25724a4b60da5e"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 3,
+        "tables_digest": "b0f9b99c2a78e560b604ea59846554e1d3510d92eb0da2d8c26b420663142874"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 64,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 2,
+        "stage": 4,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 0,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 3,
+        "stage": 5,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      }
+    ],
+    "fresh": [
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 2,
+              "cross_border": 2,
+              "disputed": 6,
+              "high_value": 6,
+              "refunded": 6,
+              "verified": 6
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 1,
+        "tables_digest": "2ba1587cb7b2c4144ffcf5c4dcd79d194a490597f45d1f3040797d5894c55ba4"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 0,
+              "refunded": 12,
+              "verified": 12
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 2,
+        "tables_digest": "73825c653747d2f29fdb25f752836d590bbcebb70448289b0d25724a4b60da5e"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 128,
+        "errors": 0,
+        "fresh_decision_values": 128,
+        "insights": {
+          "flips": {
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "refund -> settle": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 3,
+        "tables_digest": "b0f9b99c2a78e560b604ea59846554e1d3510d92eb0da2d8c26b420663142874"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 192,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 4,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      },
+      {
+        "accepted": true,
+        "assurance_comparisons": 192,
+        "errors": 0,
+        "fresh_decision_values": 192,
+        "insights": {
+          "flips": {
+            "payout": {
+              "authorized": 4,
+              "cross_border": 4,
+              "disputed": 12,
+              "high_value": 12,
+              "refunded": 0,
+              "verified": 12
+            },
+            "refund": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            },
+            "settle": {
+              "authorized": 6,
+              "cross_border": 2,
+              "disputed": 10,
+              "high_value": 2,
+              "refunded": 10,
+              "verified": 10
+            }
+          },
+          "implications": {
+            "payout -> refund": false,
+            "payout -> settle": false,
+            "refund -> payout": false,
+            "refund -> settle": false,
+            "settle -> payout": false,
+            "settle -> refund": false
+          }
+        },
+        "reused_tables": 0,
+        "stage": 5,
+        "tables_digest": "fd5bce228467caee47f6b655344219e05a314317290588bcc34f46b685262d3b"
+      }
+    ]
+  },
+  "states": 64,
+  "tasks": 5,
+  "totals": {
+    "conventional_cached": {
+      "assurance_comparisons": 768,
+      "errors": 0,
+      "fresh_decision_values": 384,
+      "reused_tables": 6
+    },
+    "dag": {
+      "assurance_comparisons": 768,
+      "errors": 0,
+      "fresh_decision_values": 576,
+      "reused_tables": 3
+    },
+    "dag_normalized": {
+      "assurance_comparisons": 768,
+      "errors": 0,
+      "fresh_decision_values": 384,
+      "reused_tables": 6
+    },
+    "fresh": {
+      "assurance_comparisons": 768,
+      "errors": 0,
+      "fresh_decision_values": 768,
+      "reused_tables": 0
+    }
+  }
+}

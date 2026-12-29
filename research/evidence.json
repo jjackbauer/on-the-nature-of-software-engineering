@@ -1,0 +1,1723 @@
+[
+  {
+    "id": 1,
+    "bibliographic_entry": "Simon, Herbert A. 1969/1996. *The Sciences of the Artificial*. 3rd ed. MIT Press. Especially the chapter on the science of design. https://mitpress.mit.edu/9780262193740/the-sciences-of-the-artificial/",
+    "url": "https://mitpress.mit.edu/9780262193740/the-sciences-of-the-artificial/",
+    "access": "abstract_search_excerpt",
+    "support": "Supports preferred situations as design orientation; direct retrieval of chapter failed. Detailed bounded-rationality treatment remains to be checked.",
+    "locator": "Publisher description of 1996 edition; indexed primary excerpt of chapter 5, The Science of Design (https://knowen-production.s3.amazonaws.com/uploads/attachment/file/2004/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf#page=123).",
+    "review_cycle": 36
+  },
+  {
+    "id": 2,
+    "bibliographic_entry": "Aristotle. *Nicomachean Ethics*. Book VI, especially chapters 4–5. Consult a critical edition or reliable translation; the terms *techne*, *poiesis* and *praxis* require careful treatment in the full book.",
+    "url": "https://pressbooks.library.torontomu.ca/nicomacheanethics/chapter/4-of-knowledge-of-things-variable-viz-2-of-art-in-what-we-make/",
+    "access": "primary_excerpt_transcription",
+    "support": "Distinguishes production from action and characterizes art as reasoned production. Chapter 5 and translation choices need further examination.",
+    "locator": "Book VI, chapter 4, public-domain English translation.",
+    "review_cycle": 36
+  },
+  {
+    "id": 3,
+    "bibliographic_entry": "Rittel, Horst W. J., and Melvin M. Webber. 1973. “Dilemmas in a General Theory of Planning.” *Policy Sciences* 4: 155–169. https://doi.org/10.1007/BF01405730",
+    "url": "https://link.springer.com/article/10.1007/BF01405730",
+    "access": "abstract",
+    "support": "Confirms contested formulation, plural values and lack of definitive optimal answers in social policy. Detailed discussion of irreversible interventions not verified here.",
+    "locator": "Publisher abstract, pp. 155–169 bibliographic range.",
+    "review_cycle": 36
+  },
+  {
+    "id": 4,
+    "bibliographic_entry": "Dewey, John. 1922. *Human Nature and Conduct*. Henry Holt; and 1938. *Logic: The Theory of Inquiry*. Henry Holt. Read together for ends-in-view and inquiry. A secondary orientation: https://plato.stanford.edu/entries/dewey-moral/",
+    "url": "https://plato.stanford.edu/entries/dewey/",
+    "access": "secondary_excerpt",
+    "support": "Supports resolution of indeterminate situations by inquiry. 1922 ends-in-view text already checked separately under [81]; no claim of full 1938 text access.",
+    "locator": "SEP Dewey, discussion of Logic: The Theory of Inquiry; supplement with primary passages under [81].",
+    "review_cycle": 36
+  },
+  {
+    "id": 5,
+    "bibliographic_entry": "Mitcham, Carl. 1994. *Thinking Through Technology: The Path Between Engineering and Philosophy*. University of Chicago Press. https://doi.org/10.7208/chicago/9780226825397.001.0001",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo3683920.html",
+    "access": "publisher_summary",
+    "support": "Supports broad contrast between technical and cultural/moral inquiry. Authority distinction is our inference, not a quotation or a verified specific doctrine of Mitcham.",
+    "locator": "Publisher description, engineering and humanities approaches to technology.",
+    "review_cycle": 36
+  },
+  {
+    "id": 6,
+    "bibliographic_entry": "Naur, Peter, and Brian Randell, eds. 1969. *Software Engineering: Report on a Conference Sponsored by the NATO Science Committee*. Garmisch, Germany, 7–11 October 1968. NATO. https://homepages.cs.ncl.ac.uk/brian.randell/NATO/",
+    "url": "https://homepages.cs.ncl.ac.uk/brian.randell/NATO/",
+    "access": "primary_excerpt_transcription",
+    "support": "The name was deliberately provocative; the report also discusses social consequences and the discipline’s then immature state. Does not establish a current industry diagnosis.",
+    "inspected_url": "https://studylib.net/doc/8164877/nato-software-engineering-conference-1968",
+    "locator": "Section 1, Background of Conference, original p. 13; Section 2, original pp. 15–17"
+  },
+  {
+    "id": 7,
+    "bibliographic_entry": "Shaw, Mary. 1990. “Prospects for an Engineering Discipline of Software.” *IEEE Software* 7(6): 15–24. https://doi.org/10.1109/52.60586",
+    "url": "https://www.sei.cmu.edu/library/prospects-for-an-engineering-discipline-of-software/",
+    "access": "author_abstract",
+    "support": "Supports the historical comparison and prospective account of engineering discipline; detailed maturity model requires full text.",
+    "locator": "SEI institutional abstract and IEEE record"
+  },
+  {
+    "id": 8,
+    "bibliographic_entry": "Naur, Peter. 1985. “Programming as Theory Building.” *Microprocessing and Microprogramming* 15(5): 253–261. https://www.sciencedirect.com/science/article/pii/0165607485900328",
+    "url": "https://www.sciencedirect.com/science/article/pii/0165607485900328",
+    "access": "primary_selected_passages",
+    "support": "Theory-guided modification, limits of explicit representation and rejection of a universal method. Distributed recovery hypothesis is ours.",
+    "locator": "Reprint pp. 233, 236 (PDF pages 7, 10)",
+    "inspected_url": "https://pages.cs.wisc.edu/~remzi/Naur.pdf"
+  },
+  {
+    "id": 9,
+    "bibliographic_entry": "Brooks, Frederick P., Jr. 1987. “No Silver Bullet: Essence and Accidents of Software Engineering.” *Computer* 20(4): 10–19. https://doi.org/10.1109/MC.1987.1663532",
+    "url": "https://bowringj.people.charleston.edu/classes/csci%20362/docs/No%20Silver%20Bullet%20Essence%20and%20Accidents%20of%20Software%20Engineering.htm",
+    "access": "primary_selected_passages",
+    "support": "Conceptual vs representational difficulties and cumulative improvements. Distinction between necessary obligation and cost is our extension.",
+    "locator": "Essential difficulties and past breakthroughs; university-hosted transcription",
+    "inspected_url": "https://cs.calvin.edu/courses/cs/262/kvlinden/references/brooksNoSilverBullet.html"
+  },
+  {
+    "id": 10,
+    "bibliographic_entry": "Parnas, David L. 1972. “On the Criteria To Be Used in Decomposing Systems into Modules.” *Communications of the ACM* 15(12): 1053–1058. https://doi.org/10.1145/361598.361623",
+    "url": "https://doi.org/10.1145/361598.361623",
+    "access": "primary_selected_passages",
+    "support": "Decomposition criteria depend on difficult or changing decisions; conventional implementation may introduce efficiency costs. No universal performance claim.",
+    "inspected_url": "https://john.cs.olemiss.edu/~hcc/csci658/notes/localcopy/Parnas_Criteria_Decomposing.pdf",
+    "locator": "pp. 1053 and 1058; abstract and conclusion (PDF pages 1 and 6)"
+  },
+  {
+    "id": 11,
+    "bibliographic_entry": "Parnas, David L., and Paul C. Clements. 1986. “A Rational Design Process: How and Why to Fake It.” *IEEE Transactions on Software Engineering* SE-12(2): 251–257. https://doi.org/10.1109/TSE.1986.6312940",
+    "url": "https://experts.mcmaster.ca/scholarly-works/2169019",
+    "access": "primary_selected_passages",
+    "support": "Ideal process differs from actual discovery; rationalized documentation preserves unknowns, errors and rejected alternatives. Not a warrant to fabricate a historical record.",
+    "inspected_url": "https://jpaulgibson.synology.me/~jpaulgibson/TSP/Teaching/Teaching-ReadingMaterial/ParnasClements86.pdf",
+    "locator": "pp. 251 and 256, sections I–II and VII–VIII (PDF pages 1 and 6)",
+    "former_ids": [
+      42
+    ]
+  },
+  {
+    "id": 12,
+    "bibliographic_entry": "Basili, Victor R., Richard W. Selby, and David H. Hutchens. 1986. “Experimentation in Software Engineering.” *IEEE Transactions on Software Engineering* SE-12(7): 733–743. Also Basili, Victor R., 1991, “Paradigms for Experimentation and Empirical Studies in Software Engineering,” *Reliability Engineering & System Safety* 32: 171–191. https://www.sciencedirect.com/science/article/pii/095183209190053A",
+    "url": "https://www.sciencedirect.com/science/article/pii/095183209190053A",
+    "access": "abstract",
+    "support": "NASA NTRS abstract https://ntrs.nasa.gov/citations/19860060731 describes 1986 framework and iterative learning; 1991 companion paper not reexamined."
+  },
+  {
+    "id": 13,
+    "bibliographic_entry": "Kitchenham, Barbara A., Tore Dyba, and Magne Jorgensen. 2004. “Evidence-Based Software Engineering.” *Proceedings of the 26th International Conference on Software Engineering*. https://ebse.webspace.durham.ac.uk/ebse-bibliography/evidence-based-software-engineering/",
+    "url": "https://ebse.webspace.durham.ac.uk/ebse-bibliography/evidence-based-software-engineering/",
+    "access": "abstract",
+    "support": "Benefits and challenges of evidence-based practice, subject/experimenter bias and lifecycle transfer. No full-text claim.",
+    "inspected_url": "https://ebse.webspace.durham.ac.uk/ebse-bibliography/evidence-based-software-engineering/",
+    "locator": "Durham EBSE bibliography, abstract"
+  },
+  {
+    "id": 14,
+    "bibliographic_entry": "Popper, Karl R. 1959. *The Logic of Scientific Discovery*. Hutchinson. English edition of *Logik der Forschung*. Read for the status of empirical claims, not as a universal procedure for engineering.",
+    "url": "https://plato.stanford.edu/entries/popper/",
+    "access": "secondary_excerpt",
+    "support": "Logical falsifiability and practical testing are distinct; engineering application is analogical, not Popper’s definition.",
+    "locator": "SEP entry, demarcation and falsification; indexed primary passage in section 22 of Logic.",
+    "review_cycle": 36
+  },
+  {
+    "id": 15,
+    "bibliographic_entry": "Campbell, Donald T. 1979. “Assessing the Impact of Planned Social Change.” *Evaluation and Program Planning* 2(1): 67–90. The earlier report circulated in 1976. Consult the original text for the formulation and scope of the indicator-corruption argument.",
+    "url": "https://jmde.journals.publicknowledgeproject.org/index.php/jmde_1/article/download/297/292/988",
+    "access": "primary_excerpt",
+    "support": "Indicator corruption under decision pressure; Campbell explicitly qualifies the evidence as predominantly anecdotal. No universal empirical law inferred.",
+    "locator": "2011 reprint, Journal of MultiDisciplinary Evaluation 7(15), section Corrupting Effect of Quantitative Indicators, pp. 34–35; p. 35 image inspected."
+  },
+  {
+    "id": 16,
+    "bibliographic_entry": "Wirth, Niklaus. 1995. “A Plea for Lean Software.” *Computer* 28(2): 64–68. https://dblp.uni-trier.de/rec/journals/computer/Wirth95.html",
+    "url": "https://dblp.uni-trier.de/rec/journals/computer/Wirth95.html",
+    "access": "primary_selected_passages",
+    "support": "Wirth’s critique relates hardware improvements, feature accumulation and commercial pressures; historical essay, not contemporary quantitative evidence.",
+    "inspected_url": "https://gwern.net/doc/cs/algorithm/1995-wirth.pdf",
+    "locator": "pp. 64–65 (PDF pages 1–2), opening and causes of fat software"
+  },
+  {
+    "id": 17,
+    "bibliographic_entry": "Jevons, William Stanley. 1865. *The Coal Question*. Macmillan. Especially the discussion of fuel economy. https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html?chapter_num=9",
+    "url": "https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html?chapter_num=9",
+    "access": "primary_excerpt_transcription",
+    "support": "Industrial fuel savings may expand demand and total consumption; historical mechanism, not a universal modern rebound estimate.",
+    "inspected_url": "https://www.econlib.org/library/YPDBooks/Jevons/jvnCQ.html?chapter_num=9",
+    "locator": "Chapter VII, Of the Economy of Fuel, second edition (1866)"
+  },
+  {
+    "id": 18,
+    "bibliographic_entry": "Marx, Karl. 1867. *Capital: A Critique of Political Economy*, vol. I. Chapter on machinery and modern industry (chapter 15 in the cited English edition). https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm",
+    "url": "https://www.marxists.org/archive/marx/works/1867-c1/ch15.htm",
+    "access": "primary_selected_passages",
+    "support": "Marx distinguishes productivity gains from the conditions of capitalist use, and describes pressure toward extended/intensified labor. No general forecast about software employment follows.",
+    "locator": "Vol. I, chapter 15, section 3(b)–(c), especially discussion of extension and intensification of working time.",
+    "review_cycle": 36
+  },
+  {
+    "id": 19,
+    "bibliographic_entry": "Wiener, Norbert. 1948. *Cybernetics: Or Control and Communication in the Animal and the Machine*. MIT Press / Wiley. Consult a consistent edition for the book's treatment of feedback and communication.",
+    "url": "https://mitpress.mit.edu/9780262355919/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/",
+    "access": "publisher_summary",
+    "support": "Supports orientation to regulation and communication; detailed feedback limits in manuscript are applications, not attributed to specific Wiener passage.",
+    "locator": "MIT Press description of reissued edition, feedback and information.",
+    "review_cycle": 36
+  },
+  {
+    "id": 20,
+    "bibliographic_entry": "Suchman, Lucy A. 1987. *Plans and Situated Actions: The Problem of Human-Machine Communication*. Cambridge University Press. Related expanded edition: *Human-Machine Reconfigurations*, 2007. https://www.cambridge.org/core/books/abs/humanmachine-reconfigurations/situated-actions/F4AA82303887FF0875BD656977661875",
+    "url": "https://www.cambridge.org/core/books/abs/humanmachine-reconfigurations/situated-actions/F4AA82303887FF0875BD656977661875",
+    "access": "publisher_summary",
+    "support": "Plans are practical resources situated within activity. The claim about distributing engineering across arrangements is our extension; original 1987 edition not examined.",
+    "locator": "Chapter 6, Situated Actions, pp. 69–84, publisher chapter summary.",
+    "review_cycle": 36
+  },
+  {
+    "id": 21,
+    "bibliographic_entry": "Lehman, M. M. 1980. “Programs, Life Cycles, and Laws of Software Evolution.” *Proceedings of the IEEE* 68(9): 1060–1076. https://ieeexplore.ieee.org/abstract/document/1456074/",
+    "url": "https://ieeexplore.ieee.org/abstract/document/1456074/",
+    "access": "abstract_search_excerpt",
+    "support": "Supports environment-based classification and continuing maintenance pressures. The detailed taxonomy and scope of evolution laws need full-text examination.",
+    "locator": "Indexed abstract; indexed primary excerpts identify S, P and E classes.",
+    "review_cycle": 36
+  },
+  {
+    "id": 22,
+    "bibliographic_entry": "Parnas, David L. 1994. “Software Aging.” *Proceedings of the 16th International Conference on Software Engineering*. https://experts.mcmaster.ca/scholarly-works/1973713",
+    "url": "https://experts.mcmaster.ca/scholarly-works/1973713",
+    "access": "abstract",
+    "support": "Confirms aging and long-term product health; specific two causes visible in indexed excerpt, not checked against full article. Manuscript narrows attribution to abstract.",
+    "locator": "University record, author abstract, pp. 279–287; DOI 10.1109/icse.1994.296790.",
+    "review_cycle": 36
+  },
+  {
+    "id": 23,
+    "bibliographic_entry": "Hegel, G. W. F. 1812–1816. *Science of Logic*. In particular, the Doctrine of Essence. Use a critical translation and develop the distinction between Hegel's philosophical project and the book's proposed analogy.",
+    "url": "https://plato.stanford.edu/entries/hegel/",
+    "access": "secondary_excerpt",
+    "support": "Supports broad orientation; not direct exegesis of Doctrine of Essence. Dialectical analogy belongs to this book.",
+    "locator": "SEP account of Logic, section discussing development of conceptual categories and contradictions.",
+    "review_cycle": 36
+  },
+  {
+    "id": 24,
+    "bibliographic_entry": "Becker, Joel, et al. 2025. “Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity.” Preprint, arXiv:2507.09089. https://arxiv.org/abs/2507.09089",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "access": "abstract_search_excerpt",
+    "support": "16 experienced open-source developers, 246 tasks, early-2025 tools; reported 19% increased completion time. Not a result about all AI tools or later capabilities.",
+    "locator": "arXiv abstract and METR July 2025 study summary"
+  },
+  {
+    "id": 25,
+    "bibliographic_entry": "Schön, Donald A. 1983. *The Reflective Practitioner: How Professionals Think in Action*. Basic Books. A counterweight to overly formal accounts of engineering knowledge.",
+    "url": "https://www.hachettebookgroup.com/titles/donald-a-schon/the-reflective-practitioner/9780465068784/?lens=basic-books",
+    "access": "publisher_summary",
+    "support": "Supports bibliographic orientation only; no detailed claim about Schön’s theory verified.",
+    "locator": "Publisher description, reflection-in-action.",
+    "review_cycle": 36
+  },
+  {
+    "id": 26,
+    "bibliographic_entry": "Dawkins, Richard. 2006. *The God Delusion*. Bantam Press. Chapter 4, especially the section “The Worship of Gaps.” The engineering analogy is the proposed authorial extension, not an argument made by Dawkins about software.",
+    "url": "https://scilib-biology.narod.ru/Dawkins/Delusion/delusion.htm",
+    "access": "abstract_search_excerpt",
+    "support": "Supports critique of using gaps as positive evidence for a preferred explanation. Software analogy is not Dawkins’s claim.",
+    "locator": "Indexed excerpt from chapter 4, section The Worship of Gaps; edition pagination not confirmed.",
+    "review_cycle": 36
+  },
+  {
+    "id": 27,
+    "bibliographic_entry": "Autor, David H. 2015. “Why Are There Still So Many Jobs? The History and Future of Workplace Automation.” *Journal of Economic Perspectives* 29(3): 3–30. https://doi.org/10.1257/jep.29.3.3",
+    "url": "https://dspace.mit.edu/entities/publication/d150847d-0448-49cd-a76f-0cd9b5331ac9",
+    "access": "abstract",
+    "support": "Substitution and complementarity, output/demand and labor-supply adjustments; does not settle AI-era software labor demand.",
+    "locator": "MIT repository, author abstract, 2015 JEP article.",
+    "review_cycle": 36
+  },
+  {
+    "id": 28,
+    "bibliographic_entry": "Bainbridge, Lisanne. 1983. “Ironies of Automation.” *Automatica* 19(6): 775–779. https://doi.org/10.1016/0005-1098(83)90046-8",
+    "url": "https://doi.org/10.1016/0005-1098(83)90046-8",
+    "access": "abstract",
+    "support": "Publisher search extract: automation can worsen operator problems; full text needed for precise claims about skill degradation and monitoring."
+  },
+  {
+    "id": 29,
+    "bibliographic_entry": "Zave, Pamela, and Michael Jackson. 1997. “Four Dark Corners of Requirements Engineering.” *ACM Transactions on Software Engineering and Methodology* 6(1): 1–30. Author overview and linked paper: https://pamelazave.com/fre.html",
+    "url": "https://pamelazave.com/fre.html",
+    "access": "primary_selected_passages",
+    "support": "Domain assumptions, environment and control; sociological boundary explicit on p. 2. The delegated/displaced-end distinction is our synthesis.",
+    "inspected_url": "https://www.cse.msu.edu/~chengb/RE-491/Papers/dark-corners-re-zave-jackson.pdf",
+    "locator": "Original pp. 2, 21; introduction and refinement example"
+  },
+  {
+    "id": 30,
+    "bibliographic_entry": "Jackson, Michael. 2001. *Problem Frames: Analysing and Structuring Software Development Problems*. Addison-Wesley. Publisher's preface and contents: https://www.informit.com/store/problem-frames-analysing-structuring-software-development-9780201596274",
+    "url": "https://www.informit.com/store/problem-frames-analysing-structuring-software-development-9780201596274",
+    "access": "primary_excerpt",
+    "support": "Publisher-hosted author preface, sections Software development problems, Problem frames, A focused view; world effects and machine behavior distinguished; book not read in full."
+  },
+  {
+    "id": 31,
+    "bibliographic_entry": "Weber, Max. 1922/1978. *Economy and Society: An Outline of Interpretive Sociology*. Edited by Guenther Roth and Claus Wittich. University of California Press. Part I, chapter I, §2, especially paragraph 4 (p. 26). https://studylib.net/doc/28470795/maxwebereconomyandsociety",
+    "url": "https://studylib.net/doc/28470795/maxwebereconomyandsociety",
+    "access": "primary_excerpt",
+    "support": "English translation reproduced online, part I ch. I §2 para 4; lines 5469–5494 of retrieved HTML. Distinguishes instrumental and value rationality, includes consequences, recognizes ideal types may coexist. Edition/pagination to confirm against published copy."
+  },
+  {
+    "id": 32,
+    "bibliographic_entry": "Vincenti, Walter G. 1990. *What Engineers Know and How They Know It: Analytical Studies from Aeronautical History*. Johns Hopkins University Press. https://press.jhu.edu/books/title/3022/what-engineers-know-and-how-they-know-it",
+    "url": "https://press.jhu.edu/books/title/3022/what-engineers-know-and-how-they-know-it",
+    "access": "publisher_summary",
+    "support": "Publisher description identifies engineering-specific knowledge and historical design cases. No detailed taxonomy or full-book exegesis claimed."
+  },
+  {
+    "id": 33,
+    "bibliographic_entry": "ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. *Software Engineering Code of Ethics and Professional Practice*, version 5.2. https://www.computer.org/education/code-of-ethics",
+    "url": "https://www.computer.org/education/code-of-ethics",
+    "access": "primary_excerpt",
+    "support": "Official code, introductory description and public-interest obligations; not an exhaustive analysis of all clauses."
+  },
+  {
+    "id": 34,
+    "bibliographic_entry": "Merton, Robert K. 1940. “Bureaucratic Structure and Personality.” *Social Forces* 18(4): 560–568. https://doi.org/10.2307/2570634",
+    "url": "https://www.d.umn.edu/cla/faculty/jhamlin/4111/Merton/Social%20Theory%20and%20Social%20Structure%20Bureaucratic%20Structure%20a.htm",
+    "access": "primary_excerpt",
+    "locator": "Reprinted chapter, sections on rule adherence and Structural Sources of Overconformity; lines 49–63 of retrieved text.",
+    "support": "Supports rule overconformity and displacement of ends; original journal pagination not checked."
+  },
+  {
+    "id": 35,
+    "bibliographic_entry": "Simon, Herbert A. 1947/1997. *Administrative Behavior*. 4th ed. Free Press. https://www.simonandschuster.com/books/Administrative-Behavior-4th-Edition/Herbert-A-Simon/9780684835822",
+    "url": "https://www.simonandschuster.com/books/Administrative-Behavior-4th-Edition/Herbert-A-Simon/9780684835822",
+    "access": "primary_excerpt",
+    "locator": "Publisher-hosted excerpt, The Hierarchy of Decisions and discussion of organizational identification.",
+    "support": "Supports subordinate goals and bounded specialization; not full-book exegesis."
+  },
+  {
+    "id": 36,
+    "bibliographic_entry": "Kerr, Steven. 1975. “On the Folly of Rewarding A, While Hoping for B.” *Academy of Management Journal* 18(4): 769–783. https://doi.org/10.2307/255378",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Motivation/Kerr_Folly_of_rewarding_A_while_hoping_for_B.pdf",
+    "access": "primary_excerpt",
+    "locator": "p. 769, opening paragraphs and abstract; text and page image inspected.",
+    "support": "Supports mismatch between rewards and desired behavior; organizational findings not generalized to software."
+  },
+  {
+    "id": 37,
+    "bibliographic_entry": "Goodhart, Charles A. E. 2006. “The ECB and the Conduct of Monetary Policy: Goodhart’s Law and Lessons from the Euro Area.” *Journal of Common Market Studies* 44(4): 757–778. https://doi.org/10.1111/j.1468-5965.2006.00661.x",
+    "url": "https://doi.org/10.1111/j.1468-5965.2006.00661.x",
+    "access": "abstract",
+    "locator": "Author’s formulation in abstract.",
+    "support": "Supports control-induced breakdown of statistical regularity; 1975 original and entire 2006 article not examined."
+  },
+  {
+    "id": 38,
+    "bibliographic_entry": "Boettger, Richard D., and Charles R. Greer. 1994. “On the Wisdom of Rewarding A While Hoping for B.” *Organization Science* 5(4): 569–582. https://doi.org/10.1287/orsc.5.4.569",
+    "url": "https://doi.org/10.1287/orsc.5.4.569",
+    "access": "abstract",
+    "locator": "Publisher abstract, three conditions for apparent reward inconsistency.",
+    "support": "Counterargument: conflicting goals, long-run transitions and multiple responsibilities. Full text still needed."
+  },
+  {
+    "id": 39,
+    "bibliographic_entry": "Hoare, C. A. R. 1969. “An Axiomatic Basis for Computer Programming.” *Communications of the ACM* 12(10): 576–580, 583. https://doi.org/10.1145/363235.363259",
+    "url": "https://tamnd.github.io/papers-reader/p/hoare-1969-axiomatic/en/",
+    "access": "primary_excerpt_transcription",
+    "support": "Sections 3.3–3.5, rules of consequence, composition and iteration; checked HTML transcription against bibliographic record; original typeset text not collated."
+  },
+  {
+    "id": 40,
+    "bibliographic_entry": "Dijkstra, Edsger W. 1970. *Notes on Structured Programming*. EWD249. https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD249/EWD249.html",
+    "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD02xx/EWD249/EWD249.html",
+    "access": "primary_excerpt",
+    "support": "Sections on correctness and mental aids, especially archive lines 81–108 and 233–249: limits of sampling, reuse of familiar reasoning, impracticality of repeated detailed proof."
+  },
+  {
+    "id": 41,
+    "bibliographic_entry": "Weyuker, Elaine J. 1982. “On Testing Non-Testable Programs.” *The Computer Journal* 25(4): 465–470. https://academic.oup.com/comjnl/article-abstract/25/4/465/366384",
+    "url": "https://academic.oup.com/comjnl/article-abstract/25/4/465/366384",
+    "access": "abstract_search_excerpt",
+    "support": "Publisher search excerpt defines the oracle problem; direct page access failed. Do not attribute the numerical example or specific remedies to the article."
+  },
+  {
+    "id": 43,
+    "bibliographic_entry": "De Millo, Richard A., Richard J. Lipton, and Alan J. Perlis. 1979. “Social Processes and Proofs of Theorems and Programs.” *Communications of the ACM* 22(5): 271–280. https://doi.org/10.1145/359104.359106",
+    "url": "https://doi.org/10.1007/978-94-011-1793-7_14",
+    "access": "abstract_search_excerpt",
+    "support": "Search excerpt from reprint and bibliographic abstract support limited social-acceptance objection; direct page unavailable; no detailed exegesis or historical verdict."
+  },
+  {
+    "id": 44,
+    "bibliographic_entry": "Howard, Ronald A. 1966. “Information Value Theory.” *IEEE Transactions on Systems Science and Cybernetics* 2(1): 22–26. https://ieeexplore.ieee.org/document/4082064",
+    "url": "https://ieeexplore.ieee.org/abstract/document/4082064/authors",
+    "access": "abstract_search_excerpt",
+    "support": "Publisher search abstract links uncertainty and economic consequences to information value; direct page access failed. Formula and numerical illustration are independent standard decision-theoretic reconstruction."
+  },
+  {
+    "id": 45,
+    "bibliographic_entry": "Sorrell, Steve. 2009. “Jevons’ Paradox Revisited: The Evidence for Backfire from Improved Energy Efficiency.” *Energy Policy* 37(4): 1456–1469. https://doi.org/10.1016/j.enpol.2008.12.003",
+    "url": "https://ideas.repec.org/a/eee/enepol/v37y2009i4p1456-1469.html",
+    "access": "abstract_search_excerpt",
+    "locator": "Bibliographic records and publisher search excerpt; direct publisher access failed.",
+    "support": "Reading lead for empirical rebound literature; no numerical findings attributed."
+  },
+  {
+    "id": 46,
+    "bibliographic_entry": "Boehm, Barry W. 1984. “Software Engineering Economics.” *IEEE Transactions on Software Engineering* SE-10(1): 4–21. https://ieeexplore.ieee.org/document/5010193/",
+    "url": "https://ieeexplore.ieee.org/document/5010193/",
+    "access": "abstract_search_excerpt",
+    "locator": "IEEE search abstract; direct page returned no article text.",
+    "support": "Cost estimation and economic analysis are established software engineering research; no specific cost model adopted."
+  },
+  {
+    "id": 47,
+    "bibliographic_entry": "Coase, Ronald H. 1937. “The Nature of the Firm.” *Economica* 4(16): 386–405. https://doi.org/10.1111/j.1468-0335.1937.tb00002.x",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/j.1468-0335.1937.tb00002.x",
+    "access": "primary_excerpt",
+    "locator": "Publisher HTML discussion of market coordination and internal organization, including marginal organizational cost and footnote on inventions changing both costs.",
+    "support": "Coordination mechanisms incur different costs; technology need not uniformly increase integration. Extension to agent organization is ours."
+  },
+  {
+    "id": 48,
+    "bibliographic_entry": "Parasuraman, Raja, Thomas B. Sheridan, and Christopher D. Wickens. 2000. “A Model for Types and Levels of Human Interaction with Automation.” *IEEE Transactions on Systems, Man, and Cybernetics—Part A* 30(3): 286–297. https://doi.org/10.1109/3468.844354",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11760769/",
+    "access": "abstract_search_excerpt",
+    "locator": "PubMed and IEEE search abstracts; direct PubMed blocked.",
+    "support": "Automation differentiated by information acquisition, analysis, selection and implementation; no detailed model validation asserted."
+  },
+  {
+    "id": 49,
+    "bibliographic_entry": "Sculley, D., et al. 2015. “Hidden Technical Debt in Machine Learning Systems.” *Advances in Neural Information Processing Systems* 28. https://proceedings.neurips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html",
+    "access": "abstract",
+    "locator": "Official proceedings abstract.",
+    "support": "Identifies maintenance burdens and risks such as feedback loops and entanglement in deployed ML systems; application to agent workflows is a hypothesis."
+  },
+  {
+    "id": 50,
+    "bibliographic_entry": "Runeson, Per, and Martin Höst. 2009. “Guidelines for Conducting and Reporting Case Study Research in Software Engineering.” *Empirical Software Engineering* 14: 131–164. https://doi.org/10.1007/s10664-008-9102-8",
+    "url": "https://link.springer.com/article/10.1007/s10664-008-9102-8",
+    "access": "primary_excerpt",
+    "locator": "Publisher HTML introduction, methods orientation and conclusion.",
+    "support": "Case studies examine contextual phenomena; maintain a chain of evidence; distinguish their inferential reach from controlled experimentation."
+  },
+  {
+    "id": 51,
+    "bibliographic_entry": "Barr, Earl T., Mark Harman, Phil McMinn, Muzammil Shahbaz, and Shin Yoo. 2015. “The Oracle Problem in Software Testing: A Survey.” *IEEE Transactions on Software Engineering* 41(5): 507–525. https://doi.org/10.1109/TSE.2014.2372785",
+    "url": "https://doi.org/10.1109/TSE.2014.2372785",
+    "access": "primary_selected_passages",
+    "inspected_url": "https://coinse.github.io/publications/pdfs/Barr2015qd.pdf",
+    "locator": "p. 507, abstract and introduction",
+    "support": "Distinction between input generation and behavior evaluation; partial oracles and cost. Does not report our fixture."
+  },
+  {
+    "id": 52,
+    "bibliographic_entry": "Hutchins, Edwin. 1995. *Cognition in the Wild*. MIT Press. https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/",
+    "url": "https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/",
+    "access": "publisher_summary",
+    "locator": "Publisher description, paragraphs on navigation and cognitive systems",
+    "support": "Supports a limited contrast between individual and system-level cognition; not a claim about artificial intelligence or full textual exegesis."
+  },
+  {
+    "id": 53,
+    "bibliographic_entry": "Avelino, Guilherme, Leonardo Passos, Andre Hora, and Marco Tulio Valente. 2016. “A Novel Approach for Estimating Truck Factors.” *2016 IEEE 24th International Conference on Program Comprehension (ICPC)*. Author preprint: https://arxiv.org/abs/1604.06766",
+    "url": "https://arxiv.org/abs/1604.06766",
+    "access": "primary_selected_passages",
+    "locator": "Abstract, Introduction, Discussion and Conclusion (arXiv HTML)",
+    "support": "133 projects; heuristic and survey agreement are not direct observations of incapacity. Authors discuss file criticality and successful transitions."
+  },
+  {
+    "id": 54,
+    "bibliographic_entry": "U.S. Department of Justice, Office of the Inspector General. 2005. *The Federal Bureau of Investigation’s Management of the Trilogy Information Technology Modernization Project*. Audit Report 05-07, February. https://oig.justice.gov/archives/reports/FBI/a0507/findings.htm",
+    "url": "https://oig.justice.gov/archives/reports/FBI/a0507/findings.htm",
+    "access": "primary_selected_passages",
+    "locator": "Findings: Current Schedule for User Applications Component; Problems in Trilogy’s Development; Conclusion",
+    "support": "Rejected first VCF delivery, changed requirements, contracting and oversight weaknesses; audit attribution, not causal identification."
+  },
+  {
+    "id": 55,
+    "bibliographic_entry": "U.S. Department of Justice, Office of the Inspector General. 2006. *The Federal Bureau of Investigation’s Pre-Acquisition Planning for and Controls Over the Sentinel Case Management System*. Audit Report 06-14, March. https://oig.justice.gov/archives/reports/FBI/a0614/exec.htm",
+    "url": "https://oig.justice.gov/archives/reports/FBI/a0614/exec.htm",
+    "access": "primary_excerpt",
+    "locator": "Executive Summary, first paragraphs and New IT Management Processes",
+    "support": "Termination in March 2005 and successor planning; not proof of subsequent success."
+  },
+  {
+    "id": 56,
+    "bibliographic_entry": "Rua, Rui, and João Saraiva. 2024. “A Large-Scale Empirical Study on Mobile Performance: Energy, Run-Time and Memory.” *Empirical Software Engineering* 29, article 31. https://doi.org/10.1007/s10664-023-10391-y",
+    "url": "https://link.springer.com/article/10.1007/s10664-023-10391-y",
+    "access": "primary_selected_passages",
+    "locator": "Abstract, section 1, section 4.2 discussion of priority correlations and section 4.3 opening",
+    "support": "Study of 1322 versions of 215 apps, 27900 scenarios; distinct metrics, context-dependent guidelines, comparison not causal evidence of industry-wide waste."
+  },
+  {
+    "id": 57,
+    "bibliographic_entry": "Coase, Ronald H. 1960. “The Problem of Social Cost.” *Journal of Law and Economics* 3: 1–44. https://doi.org/10.1086/466560",
+    "url": "https://doi.org/10.1086/466560",
+    "access": "primary_excerpt_transcription",
+    "support": "Selected passages in sections II, VI and X (pp. 2, 15–17, 43–44), HTML transcription https://paperzz.com/doc/7736405/the-problem-of-social-cost-author-s---rh-coase. Compare institutional alternatives including the costs of remedies; not a distributional ethic."
+  },
+  {
+    "id": 58,
+    "bibliographic_entry": "Kaldor, Nicholas. 1939. “Welfare Propositions of Economics and Interpersonal Comparisons of Utility.” *Economic Journal* 49(195): 549–552. https://doi.org/10.2307/2224835",
+    "url": "https://doi.org/10.2307/2224835",
+    "access": "publisher_summary",
+    "support": "Cambridge reprint summary and opening excerpt: https://www.cambridge.org/core/books/abs/philosophy-of-economics/welfare-propositions-of-economics-and-interpersonal-comparisons-of-utility/B087174E9FB625EFD6CECF2BCBE24774. Potential compensation criterion, not actual compensation. Full essay not checked."
+  },
+  {
+    "id": 59,
+    "bibliographic_entry": "Sen, Amartya. 1999. “The Possibility of Social Choice.” *American Economic Review* 89(3): 349–378. https://doi.org/10.1257/aer.89.3.349",
+    "url": "https://doi.org/10.1257/aer.89.3.349",
+    "access": "primary_excerpt_transcription",
+    "support": "Selected passages in sections VII–VIII and concluding discussion, pp. 356–358, 365–366, HTML transcription https://studylib.net/doc/27473739/sen-possibility-of-social-choice. Partial comparability and information for social decisions. Not an endorsement of a particular welfare function."
+  },
+  {
+    "id": 60,
+    "bibliographic_entry": "Braidotti, Rosi. 2016. “Posthuman Critical Theory.” In *Critical Posthumanism and Planetary Futures*, edited by Debashish Banerji and Makarand R. Paranjape. Springer. https://rosibraidotti.com/publications/posthuman-critical-theory/",
+    "url": "https://rosibraidotti.com/publications/posthuman-critical-theory/",
+    "access": "author_abstract",
+    "support": "Author description, distinction between posthumanism and post-anthropocentrism. Does not establish the full argument or imply endorsement of our instrumental definition.",
+    "locator": "Author description, distinction between posthumanism and post-anthropocentrism. Does not establish the full argument or imply endorsement of our instrumental definition."
+  },
+  {
+    "id": 61,
+    "bibliographic_entry": "Suchman, Lucy. 2006. *Human-Machine Reconfigurations: Plans and Situated Actions*. Cambridge University Press. Chapter 15, “Reconfigurations.” https://doi.org/10.1017/CBO9780511808418.017",
+    "url": "https://doi.org/10.1017/CBO9780511808418.017",
+    "access": "publisher_summary",
+    "support": "Chapter 15 opening summary, pp. 259–286 as chapter range; critique of human-like machine models and reconsideration of person–thing relations. Full chapter not inspected.",
+    "locator": "Chapter 15 opening summary, pp. 259–286 as chapter range"
+  },
+  {
+    "id": 62,
+    "bibliographic_entry": "Floridi, Luciano, and J. W. Sanders. 2004. “On the Morality of Artificial Agents.” *Minds and Machines* 14: 349–379. https://doi.org/10.1023/B:MIND.0000035461.63578.9d",
+    "url": "https://doi.org/10.1023/B:MIND.0000035461.63578.9d",
+    "access": "abstract",
+    "support": "Publisher abstract: level of abstraction and separation of moral agency and responsibility. Our operational engineering criterion is not their moral theory.",
+    "locator": "Publisher abstract: level of abstraction and separation of moral agency and responsibility. Our operational engineering criterion is not their moral theory."
+  },
+  {
+    "id": 63,
+    "bibliographic_entry": "Winner, Langdon. 1980. “Do Artifacts Have Politics?” *Daedalus* 109(1): 121–136. https://www.amacad.org/publication/daedalus/artifacts-politics",
+    "url": "https://www.amacad.org/publication/daedalus/artifacts-politics",
+    "access": "primary_selected_passages",
+    "support": "Opening discussion and distinction between technological arrangements and political forms; no claim that every technology necessarily determines politics.",
+    "locator": "Opening discussion and distinction between technological arrangements and political forms"
+  },
+  {
+    "id": 64,
+    "bibliographic_entry": "Morozov, Evgeny. 2013. *To Save Everything, Click Here: The Folly of Technological Solutionism*. PublicAffairs. See also author’s Carnegie Council talk, April 2013. https://www.carnegiecouncil.org/media/series/39/20130412-to-save-everything-click-here-the-folly-of-technological-solutionism",
+    "url": "https://www.carnegiecouncil.org/media/series/39/20130412-to-save-everything-click-here-the-folly-of-technological-solutionism",
+    "access": "primary_excerpt_transcription",
+    "support": "Author talk Q&A, response on privacy apps, legislation and collective institutions. Book itself not read.",
+    "locator": "Author talk Q&A, response on privacy apps, legislation and collective institutions. Book itself not read."
+  },
+  {
+    "id": 65,
+    "bibliographic_entry": "Brennan, Andrew, and Yeuk-Sze Lo. “Environmental Ethics.” *Stanford Encyclopedia of Philosophy*, Spring 2021 archive. https://plato.stanford.edu/archives/spr2021/entries/ethics-environmental/",
+    "url": "https://plato.stanford.edu/archives/spr2021/entries/ethics-environmental/",
+    "access": "abstract_search_excerpt",
+    "support": "Secondary orientation to intrinsic vs instrumental value and non-anthropocentric environmental ethics. No moral theory adopted.",
+    "locator": "Secondary orientation to intrinsic vs instrumental value and non-anthropocentric environmental ethics. No moral theory adopted."
+  },
+  {
+    "id": 66,
+    "bibliographic_entry": "Floridi, Luciano. 2013. *The Ethics of Information*. Oxford University Press. Chapter “Information ethics as e-nvironmental ethics.” https://academic.oup.com/book/35378/chapter-abstract/301301712",
+    "url": "https://academic.oup.com/book/35378/chapter-abstract/301301712",
+    "access": "abstract_search_excerpt",
+    "support": "Search excerpt identifies ontocentric and patient-oriented approach; full chapter unavailable. Reading lead only.",
+    "locator": "Search excerpt identifies ontocentric and patient-oriented approach"
+  },
+  {
+    "id": 67,
+    "bibliographic_entry": "Gunkel, David J. 2018. “The Other Question: Can and Should Robots Have Rights?” *Ethics and Information Technology* 20: 87–99. https://doi.org/10.1007/s10676-017-9442-4",
+    "url": "https://link.springer.com/article/10.1007/s10676-017-9442-4",
+    "access": "primary_selected_passages",
+    "support": "Introduction, is/ought problem, concluding discussion of Levinas and the relational turn; distinguishes agency from patienthood and challenges properties-first inquiry.",
+    "locator": "Introduction, is/ought problem, concluding discussion of Levinas and the relational turn; distinguishes agency from patienthood and challenges properties-first inquiry."
+  },
+  {
+    "id": 68,
+    "bibliographic_entry": "Bryson, Joanna J. 2010. “Robots Should Be Slaves.” In *Close Engagements with Artificial Companions*, edited by Yorick Wilks, 63–74. John Benjamins. https://doi.org/10.1075/nlp.8.11bry",
+    "url": "https://jjb.conjugateprior.org/ftp/Bryson-Slaves-Book09.html",
+    "access": "primary_selected_passages",
+    "support": "Author-hosted HTML, introductory argument, institutional level, discussion of replaceability; engineered artifacts as tools and institutional responsibility, including normative design proposal.",
+    "locator": "Author-hosted HTML, introductory argument, institutional level, discussion of replaceability; engineered artifacts as tools and institutional responsibility, including normative design proposal."
+  },
+  {
+    "id": 69,
+    "bibliographic_entry": "Floridi, Luciano. 1999. “Information Ethics: On the Philosophical Foundation of Computer Ethics.” *Ethics and Information Technology* 1: 37–56. https://gunkelweb.com/robot-ethics/texts/floridi_info_ethics.pdf",
+    "url": "https://gunkelweb.com/robot-ethics/texts/floridi_info_ethics.pdf",
+    "access": "abstract_search_excerpt",
+    "support": "Search excerpt of opening abstract; ontocentric minimal moral claim of information entities. No full-text verification.",
+    "locator": "Search excerpt of opening abstract; ontocentric minimal moral claim of information entities. No full-text verification."
+  },
+  {
+    "id": 70,
+    "bibliographic_entry": "Birch, Jonathan. 2024. *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. https://academic.oup.com/book/57949",
+    "url": "https://academic.oup.com/book/57949/chapter/475703246",
+    "access": "abstract_search_excerpt",
+    "support": "Publisher-indexed summary of framework and proposals: realistic possibility supported by evidence, risk identification, proportionate precaution. Direct chapter access failed.",
+    "locator": "Publisher-indexed summary of framework and proposals: realistic possibility supported by evidence, risk identification, proportionate precaution. Direct chapter access failed."
+  },
+  {
+    "id": 71,
+    "bibliographic_entry": "Butlin, Patrick, Robert Long, Tim Bayne, et al. 2026. “Identifying Indicators of Consciousness in AI Systems.” *Trends in Cognitive Sciences* 30(6): 488–501. Online 2025. https://doi.org/10.1016/j.tics.2025.10.011",
+    "url": "https://doi.org/10.1016/j.tics.2025.10.011",
+    "access": "abstract_search_excerpt",
+    "support": "Indexed article excerpts and institutional bibliographic record: theory-derived indicators, uncertainty and gaming of indicators. No full-text examination or current-system diagnosis.",
+    "locator": "Indexed article excerpts and institutional bibliographic record: theory-derived indicators, uncertainty and gaming of indicators. No full-text examination or current-system diagnosis."
+  },
+  {
+    "id": 72,
+    "bibliographic_entry": "Matthias, Andreas. 2004. “The Responsibility Gap: Ascribing Responsibility for the Actions of Learning Automata.” *Ethics and Information Technology* 6: 175–183. https://doi.org/10.1007/s10676-004-3422-1",
+    "url": "https://doi.org/10.1007/s10676-004-3422-1",
+    "access": "publisher_summary",
+    "support": "Publisher metadata and title establish the problem of responsibility for learning automata; detailed argument not verified in this cycle.",
+    "locator": "Publisher metadata and title establish the problem of responsibility for learning automata; detailed argument not verified in this cycle."
+  },
+  {
+    "id": 73,
+    "bibliographic_entry": "Nietzsche, Friedrich. 1873. “On Truth and Falsity in Their Ultramoral Sense.” In *Early Greek Philosophy and Other Essays*, translated by Maximilian A. Mügge. English edition 1911. Project Gutenberg. https://www.gutenberg.org/files/51548/51548-h/51548-h.htm",
+    "url": "https://www.gutenberg.org/files/51548/51548-h/51548-h.htm",
+    "access": "primary_excerpt",
+    "support": "Opening of section 1, pp. 173–177 in the English transcription: critique of human intellect as cosmic center and formation of conventional truth.",
+    "locator": "Section 1, opening and language discussion."
+  },
+  {
+    "id": 74,
+    "bibliographic_entry": "Nietzsche, Friedrich. 1887. *The Genealogy of Morals*. Third essay, §12. English translation by Horace B. Samuel, 1913. https://en.wikisource.org/wiki/The_Genealogy_of_Morals/Third_Essay",
+    "url": "https://en.wikisource.org/wiki/The_Genealogy_of_Morals/Third_Essay",
+    "access": "primary_excerpt",
+    "support": "Third essay §12 contrasts a view from nowhere with plurality of perspectives; no claim about artificial intelligence.",
+    "locator": "Third essay §12."
+  },
+  {
+    "id": 75,
+    "bibliographic_entry": "Amodei, Dario, Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman, and Dan Mané. 2016. “Concrete Problems in AI Safety.” arXiv:1606.06565. https://research.google/pubs/concrete-problems-in-ai-safety/",
+    "url": "https://research.google/pubs/concrete-problems-in-ai-safety/",
+    "access": "publisher_summary",
+    "support": "Author-hosted abstract identifies accidental harms from objective misspecification, expensive supervision, exploration and distributional shift.",
+    "locator": "Abstract."
+  },
+  {
+    "id": 76,
+    "bibliographic_entry": "Leveson, Nancy G. 2012. *Engineering a Safer World: Systems Thinking Applied to Safety*. MIT Press. https://mitpress.mit.edu/9780262016629/engineering-a-safer-world/",
+    "url": "https://mitpress.mit.edu/9780262016629/engineering-a-safer-world/",
+    "access": "publisher_summary",
+    "support": "Publisher description identifies STAMP as an extended systems-theoretic causation and safety model; detailed theory not verified.",
+    "locator": "Publisher description."
+  },
+  {
+    "id": 77,
+    "bibliographic_entry": "Anderson, R. Lanier. “Friedrich Nietzsche.” *Stanford Encyclopedia of Philosophy*. Section 6.2, Perspectivism. https://plato.stanford.edu/entries/nietzsche/index.html",
+    "url": "https://plato.stanford.edu/entries/nietzsche/index.html",
+    "access": "secondary_excerpt",
+    "support": "Section 6.2 describes interpretive controversy and positive epistemic role of multiple perspectives.",
+    "locator": "Section 6.2."
+  },
+  {
+    "id": 78,
+    "bibliographic_entry": "Saltzer, Jerome H., and Michael D. Schroeder. 1975. “The Protection of Information in Computer Systems.” *Proceedings of the IEEE* 63(9): 1278–1308. https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+    "url": "https://www.cs.virginia.edu/~evans/cs551/saltzer/",
+    "access": "primary_selected_passages",
+    "support": "Eight design principles including complete mediation and least privilege; the discussion explicitly warns that protection mechanisms alone do not establish overall security.",
+    "locator": "Introduction, protection/authentication and design principles (HTML lines 140–143, 218–222)."
+  },
+  {
+    "id": 79,
+    "bibliographic_entry": "Dijkstra, Edsger W. 1974. “Self-stabilizing Systems in Spite of Distributed Control.” *Communications of the ACM* 17(11): 643–644. EWD 426 transcription: https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html",
+    "url": "https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html",
+    "access": "primary_selected_passages",
+    "support": "Formal global legitimate-state criterion, local rules, convergence in finite steps under stated assumptions and scheduling model. Does not establish ethical legitimacy or moral agency.",
+    "locator": "EWD426, definition and model (HTML lines 18–40)."
+  },
+  {
+    "id": 80,
+    "bibliographic_entry": "Dennett, Daniel C. 2001. “Darwinian Natural Selection.” Interview transcript, PBS Evolution. https://www.pbs.org/wgbh/evolution/library/08/1/text_pop/l_081_05.html",
+    "url": "https://www.pbs.org/wgbh/evolution/library/08/1/text_pop/l_081_05.html",
+    "access": "abstract_search_excerpt",
+    "support": "Interview articulates emergence of design and purpose from undirected natural selection; no claim about engineering demarcation attributed to Dennett.",
+    "locator": "Indexed transcript excerpt; direct retrieval failed."
+  },
+  {
+    "id": 81,
+    "bibliographic_entry": "Dewey, John. 1922. *Human Nature and Conduct: An Introduction to Social Psychology*. Henry Holt. Part Three, discussion of ends-in-view, pp. 224–233. Project Gutenberg transcription. https://www.gutenberg.org/cache/epub/41386/pg41386-images.html",
+    "url": "https://www.gutenberg.org/cache/epub/41386/pg41386-images.html",
+    "access": "primary_selected_passages",
+    "support": "Ends-in-view arise during conduct and redirect subsequent activity; fixed-end doctrine neglects consequences and existing conditions. Our account of objective revision in a distributed arrangement is an extension.",
+    "locator": "Part Three, printed pp. 224–233, HTML lines 1039–1079."
+  },
+  {
+    "id": 82,
+    "bibliographic_entry": "Ashby, W. Ross. 1956. *An Introduction to Cybernetics*. Chapman & Hall. §§11/11–11/13. Selected transcription. https://www.panarchy.org/ashby/variety.1956.html",
+    "url": "https://www.panarchy.org/ashby/variety.1956.html",
+    "access": "primary_selected_passages",
+    "support": "Disturbances, regulators and acceptable ranges of essential variables; regulatory capacity limited by communication capacity under the stated model.",
+    "locator": "§11/11, HTML lines 145–178; §11/13, lines 180–185."
+  },
+  {
+    "id": 83,
+    "bibliographic_entry": "Lehman, M. M. 1996. “Feedback in the Software Evolution Process.” *Information and Software Technology* 38(11): 681–686. https://www.sciencedirect.com/science/article/abs/pii/0950584996011214",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0950584996011214",
+    "access": "abstract_search_excerpt",
+    "support": "Indexed abstract describes a multi-level, multi-loop feedback account of global software processes and the need to consider feedback paths when changing them. Direct retrieval failed; no detailed causal or quantitative claim verified.",
+    "locator": "Indexed publisher abstract, direct retrieval unsuccessful."
+  },
+  {
+    "id": 84,
+    "bibliographic_entry": "Feenberg, Andrew. 2002. *Transforming Technology: A Critical Theory Revisited*. Oxford University Press. Selected passages on technical code and instrumentalization theory. https://www.thetedkarchive.com/library/andrew-feenberg-transforming-technology-a-critical-theory-revisited",
+    "url": "https://www.thetedkarchive.com/library/andrew-feenberg-transforming-technology-a-critical-theory-revisited",
+    "access": "primary_selected_passages",
+    "support": "Selected passages distinguish socially realized technical configurations from abstract technical elements and discuss technical code; does not refute analytical distinction between effectiveness and legitimacy.",
+    "locator": "HTML transcription, technical code discussion lines 874–901; instrumentalization theory lines 1660–1678. Chapter numbers not used as sole locator."
+  },
+  {
+    "id": 85,
+    "bibliographic_entry": "Argyris, Chris. 1977. “Double Loop Learning in Organizations.” *Harvard Business Review*, September–October. https://hbr.org/1977/09/double-loop-learning-in-organizations",
+    "url": "https://store.hbr.org/product/double-loop-learning-in-organizations/77502",
+    "access": "publisher_summary",
+    "support": "Publisher summary distinguishes correction within goals from correction challenging goals and policies; no full-text exegesis.",
+    "locator": "HBR Store product description, lines 158–161."
+  },
+  {
+    "id": 86,
+    "bibliographic_entry": "U.S. Securities and Exchange Commission. 2013. *In the Matter of Knight Capital Americas LLC*. Exchange Act Release No. 70694, October 16. https://www.sec.gov/Archives/edgar/data/1569391/000119312513401173/d613486dex101.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1569391/000119312513401173/d613486dex101.htm",
+    "access": "primary_selected_passages",
+    "support": "Administrative order documents deployment omission, lack of preventive aggregate limits, and inadequacy of controls and reviews. Not a controlled causal trial.",
+    "locator": "Order paragraphs 15–17, 25–32, 40–44; HTML lines 125–130, 177–216, 270–285."
+  },
+  {
+    "id": 87,
+    "bibliographic_entry": "Wieringa, Roelf J. 2013. “The role of goals in design reasoning.” In *Proceedings of the 6th International i* Workshop*, CEUR Workshop Proceedings 978, p. 1. https://research.utwente.nl/en/publications/the-role-of-goals-in-design-reasoning/",
+    "url": "https://research.utwente.nl/en/publications/the-role-of-goals-in-design-reasoning/",
+    "access": "author_abstract",
+    "support": "Author abstract explicitly identifies defeasible contribution argument, co-revision of context, goals and artifact, and goal changes induced by artifact.",
+    "locator": "Institutional repository abstract lines 13–18."
+  },
+  {
+    "id": 88,
+    "bibliographic_entry": "Wittgenstein, Ludwig. 1953. *Philosophical Investigations*. Translated by G. E. M. Anscombe. Blackwell. §§65–67, 199–202, 206; selected excerpts in an online compilation. https://investigatingwittgenstein.observablehq.cloud/investigating-wittgenstein/investigations",
+    "url": "https://investigatingwittgenstein.observablehq.cloud/investigating-wittgenstein/investigations",
+    "access": "primary_selected_passages",
+    "support": "Selected passages on family resemblance and rule-following as practice; the compilation is not a critical edition.",
+    "locator": "Compilation items 33–39; canonical section numbers cross-checked with secondary overview [89]."
+  },
+  {
+    "id": 89,
+    "bibliographic_entry": "Biletzki, Anat, and Anat Matar. “Ludwig Wittgenstein.” *Stanford Encyclopedia of Philosophy*. Sections 3.3–3.7. https://plato.stanford.edu/entries/wittgenstein/",
+    "url": "https://plato.stanford.edu/entries/wittgenstein/",
+    "access": "secondary_selected_passages",
+    "support": "Overview of meaning as use, family resemblance, rule-following, forms of life and philosophical method; interpretive controversy noted.",
+    "locator": "Sections 3.3–3.7; selected discussion, not comprehensive scholarly review."
+  },
+  {
+    "id": 90,
+    "bibliographic_entry": "Luhmann, Niklas. 2018. *Organization and Decision*. Edited by Dirk Baecker, translated by Rhodes Barrett. Cambridge University Press. Chapter 7, pp. 181–209. https://doi.org/10.1017/9781108560672.008",
+    "url": "https://doi.org/10.1017/9781108560672.008",
+    "access": "metadata",
+    "support": "Chapter on decision premises; content not accessed here. Read alongside secondary exposition [91].",
+    "locator": "Cambridge chapter landing page and contents, chapter 7."
+  },
+  {
+    "id": 91,
+    "bibliographic_entry": "Grothe-Hammer, Michael. 2020. “Membership and contributorship in organizations: An update of modern systems theory.” *Systems Research and Behavioral Science*. https://doi.org/10.1002/sres.2683",
+    "url": "https://doi.org/10.1002/sres.2683",
+    "access": "secondary_selected_passages",
+    "support": "Explains decision communications and decisions becoming premises of future decisions; does not establish machine social autopoiesis.",
+    "locator": "Section 2, paragraphs on decision communications and organizational structures; online lines 124–145."
+  },
+  {
+    "id": 92,
+    "bibliographic_entry": "Gutting, Gary, and Johanna Oksala. “Michel Foucault.” *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/foucault/",
+    "url": "https://plato.stanford.edu/entries/foucault/",
+    "access": "secondary_selected_passages",
+    "support": "Discipline through observation, normalization and examination; application to software assurance is ours.",
+    "locator": "Discussion of Discipline and Punish, online lines 129–139."
+  },
+  {
+    "id": 93,
+    "bibliographic_entry": "Simondon, Gilbert. 1958/2017. *On the Mode of Existence of Technical Objects*. Translated by Cécile Malaspina and John Rogove. Univocal. https://simondon.fr/site/content/mode-existence-technical-objects",
+    "url": "https://simondon.fr/site/content/mode-existence-technical-objects",
+    "access": "primary_excerpt",
+    "support": "Introduction opposes reduction of technical objects to mere utility and also rejects machine idolatry; contents list concretization and individuation.",
+    "locator": "English introduction excerpt and table of contents, online lines 49–136 and 156–184."
+  },
+  {
+    "id": 94,
+    "bibliographic_entry": "“Being with Technique–Technique as being-with: The technological communities of Gilbert Simondon.” 2019. *Continental Philosophy Review*. https://doi.org/10.1007/s11007-019-09466-9",
+    "url": "https://doi.org/10.1007/s11007-019-09466-9",
+    "access": "secondary_selected_passages",
+    "support": "Discussion of technical ensembles and associated milieu; software trajectory application is an extension, not an empirical finding.",
+    "locator": "Online discussion of the technical object as relation, lines 78–108."
+  },
+  {
+    "id": 95,
+    "bibliographic_entry": "Polanyi, Michael. 1966. *The Tacit Dimension*. University of Chicago Press. Chapter “Tacit Knowing.” https://tacit-knowledge-architecture.com/object/the-tacit-dimension-excerpt/",
+    "url": "https://tacit-knowledge-architecture.com/object/the-tacit-dimension-excerpt/",
+    "access": "primary_excerpt",
+    "support": "Recognition, practical instruction and the contribution of the learner beyond explicit statements; no claim of computational impossibility.",
+    "locator": "Excerpt labelled pp. 4–13, online lines 31–45."
+  },
+  {
+    "id": 96,
+    "bibliographic_entry": "“Hart as an Inferentialist: The Methodological Pragmatist Insight in Hart’s Inaugural Lecture.” 2022. *Law and Philosophy*. https://doi.org/10.1007/s10982-022-09467-5",
+    "url": "https://doi.org/10.1007/s10982-022-09467-5",
+    "access": "secondary_excerpt",
+    "support": "Secondary account of Brandom’s commitments, entitlement and inferential practice; not a reading of the entire Making It Explicit.",
+    "locator": "Indexed excerpt, subsection Commitments, Entitlements, and Incompatibility."
+  },
+  {
+    "id": 97,
+    "bibliographic_entry": "“Imre Lakatos.” *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/lakatos/",
+    "url": "https://plato.stanford.edu/entries/lakatos/",
+    "access": "secondary_selected_passages",
+    "support": "Theoretical and empirical progress of research programmes; novelty relative to competitors and corroboration; philosophy application is ours.",
+    "locator": "Discussion of progress and degeneration, online lines 197–206."
+  },
+  {
+    "id": 98,
+    "bibliographic_entry": "Abbott, Andrew. 1988. *The System of Professions: An Essay on the Division of Expert Labor*. University of Chicago Press. https://press.uchicago.edu/ucp/books/book/chicago/S/bo5965590.html",
+    "url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo5965590.html",
+    "access": "publisher_summary",
+    "support": "Comparative history of professions as a system; contents identify work, jurisdiction, competition and shifts. No detailed exegesis.",
+    "locator": "Publisher description and contents, chapters 2–4, 6–8."
+  },
+  {
+    "id": 99,
+    "bibliographic_entry": "Freidson, Eliot. 2001. *Professionalism: The Third Logic*. Polity. https://books.google.com/books/about/Professionalism.html?id=B328QgAACAAJ",
+    "url": "https://books.google.com/books/about/Professionalism.html?id=B328QgAACAAJ",
+    "access": "publisher_summary",
+    "support": "Book description distinguishes professional control of specialized work from market and managerial control. Not full text.",
+    "locator": "Google Books bibliographic description."
+  },
+  {
+    "id": 100,
+    "bibliographic_entry": "National Council of Examiners for Engineering and Surveying (NCEES). 2018. “NCEES discontinuing PE Software Engineering exam.” https://ncees.org/ncees-discontinuing-pe-software-engineering-exam/",
+    "url": "https://ncees.org/ncees-discontinuing-pe-software-engineering-exam/",
+    "access": "primary_selected_passages",
+    "support": "Decision to discontinue exam after April 2019; low participation, 81 candidates across initial five administrations. No evidence of general occupational decline.",
+    "locator": "Official announcement, paragraphs 1–4."
+  },
+  {
+    "id": 101,
+    "bibliographic_entry": "Federal Aviation Administration. 2020. “FAA Proposes $1.25 Million in Civil Penalties Against The Boeing Company.” August 5. https://www.faa.gov/newsroom/faa-proposes-125-million-civil-penalties-against-boeing-company?newsId=25156",
+    "url": "https://www.faa.gov/newsroom/faa-proposes-125-million-civil-penalties-against-boeing-company?newsId=25156",
+    "access": "primary_selected_passages",
+    "support": "Alleged managerial interference in delegated certification; FAA also found designees fulfilled responsibilities in both cases. Not a final adjudication or software factory study.",
+    "locator": "Official announcement, body paragraphs 1–6."
+  },
+  {
+    "id": 102,
+    "bibliographic_entry": "Hirschman, Albert O. 1970. *Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States*. Harvard University Press. https://books.google.com/books/about/Exit_Voice_and_Loyalty.html?id=vYO6sDvjvcgC",
+    "url": "https://books.google.com/books/about/Exit_Voice_and_Loyalty.html?id=vYO6sDvjvcgC",
+    "access": "publisher_summary",
+    "support": "Distinction between departure and attempts to change an organization from within; loyalty may delay exit. Application to authorized engineering routes is ours.",
+    "locator": "Google Books description and contents, lines 16–42."
+  },
+  {
+    "id": 103,
+    "bibliographic_entry": "Longino, Helen E. “The Social Dimensions of Scientific Knowledge.” *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/scientific-knowledge-social/",
+    "url": "https://plato.stanford.edu/entries/scientific-knowledge-social/",
+    "access": "primary_selected_passages",
+    "support": "Author’s account of critical contextual empiricism and effective critical interaction: venues, uptake, public standards, tempered equality of authority. Application to engineering is ours.",
+    "locator": "Section on sociality of rationality, paragraphs covering critical contextual empiricism, lines 213–222."
+  },
+  {
+    "id": 104,
+    "bibliographic_entry": "Peirce, Charles Sanders. 1877. “The Fixation of Belief.” *Popular Science Monthly* 12: 1–15. https://peirce.org/writings/p107.html",
+    "url": "https://peirce.org/writings/p107.html",
+    "access": "primary_selected_passages",
+    "support": "Sections III–V distinguish the cessation of doubt from method of fixing belief, and contrast tenacity, authority and inquiry directed by external reality. Our engineering application is not a theory of machine belief.",
+    "locator": "Sections III–V, especially the distinction between settlement and truth and the account of external permanency.",
+    "review_cycle": 62
+  },
+  {
+    "id": 105,
+    "bibliographic_entry": "“Thomas Kuhn.” *Stanford Encyclopedia of Philosophy*. Discussion of normal science, scientific revolutions and incommensurability. https://plato.stanford.edu/entries/thomas-kuhn/",
+    "url": "https://plato.stanford.edu/entries/thomas-kuhn/",
+    "access": "secondary_selected_passages",
+    "support": "Normal science is productive within an established disciplinary matrix; exceptional revision may discard previously accepted achievements. Comparison across changed frames is difficult. Application to engineering is ours.",
+    "locator": "Sections 2–4, particularly normal science, crisis, Kuhn-loss and incommensurability.",
+    "review_cycle": 63
+  },
+  {
+    "id": 106,
+    "bibliographic_entry": "“Paul Feyerabend.” *Stanford Encyclopedia of Philosophy*. Discussion of theoretical pluralism and the critique of method. https://plato.stanford.edu/entries/feyerabend/",
+    "url": "https://plato.stanford.edu/entries/feyerabend/",
+    "access": "secondary_selected_passages",
+    "support": "Competing theories may make otherwise inaccessible criticisms possible; early theoretical pluralism and later criticism of exceptionless methodological rules. No claim of a full reading of Against Method.",
+    "locator": "Introduction and section 4.3 discussion of Explanation, Reduction and Empiricism; account of theoretical pluralism.",
+    "review_cycle": 63
+  },
+  {
+    "id": 107,
+    "bibliographic_entry": "NASA. *Systems Engineering Handbook*. Section 6.8, Decision Analysis. https://www.nasa.gov/reference/6-0-crosscutting-technical-management/",
+    "url": "https://www.nasa.gov/reference/6-0-crosscutting-technical-management/",
+    "access": "primary_selected_passages",
+    "support": "Decision analysis explicitly includes inaction, mandatory criteria, consideration of uncertainty and its decision value, and revising criteria with decision-maker concurrence. This is a methodological precedent, not evidence of implementation in every project.",
+    "locator": "Sections 6.8.1.2.1–6.8.1.2.5, HTML text",
+    "review_cycle": 65
+  },
+  {
+    "id": 108,
+    "bibliographic_entry": "NASA. 2024. “IV&V Overview.” Updated July 23, 2024. https://www.nasa.gov/ivv-overview/",
+    "url": "https://www.nasa.gov/ivv-overview/",
+    "access": "primary_selected_passages",
+    "support": "NASA describes technical, managerial and financial independence and independent selection of analysis targets and techniques. This establishes prior institutional design guidance, not universal efficacy or independence in every project.",
+    "locator": "What is Independence?; What is Software IV&V?",
+    "review_cycle": 66
+  },
+  {
+    "id": 109,
+    "bibliographic_entry": "Wieringa, Roel J. 2014. *Design Science Methodology for Information Systems and Software Engineering*. Springer. https://doi.org/10.1007/978-3-662-43839-8",
+    "url": "https://link.springer.com/book/10.1007/978-3-662-43839-8",
+    "access": "publisher_summary",
+    "support": "Publisher overview and contents explicitly connect stakeholder goals, treatment validation, evaluation in context and empirical research. Full chapters were not accessed.",
+    "locator": "About this book; contents chapters 3–7 and 11–20",
+    "review_cycle": 67
+  },
+  {
+    "id": 110,
+    "bibliographic_entry": "Hegel, G. W. F. 1830. *Encyclopaedia of the Philosophical Sciences*, Part I, Logic, note to §81. Trans. William Wallace, online transcription. https://www.marxists.org/reference/archive/hegel/works/sl/sl_divis.htm",
+    "url": "https://www.marxists.org/reference/archive/hegel/works/sl/sl_divis.htm",
+    "access": "primary_excerpt_transcription",
+    "support": "The note treats the limits of finite determinations as arising from their own nature. Used as an analogy for immanent criticism, not a law of engineering history.",
+    "locator": "Note to §81, Dialectic, paragraphs 1–4; online English transcription.",
+    "review_cycle": 68
+  },
+  {
+    "id": 111,
+    "bibliographic_entry": "Roy Bhaskar Centre. “Critical naturalism.” Discussion of the transformational model of social activity in Bhaskar’s *The Possibility of Naturalism* (1979). https://www.roybhaskarcentre.com/critical-naturalism",
+    "url": "https://www.roybhaskarcentre.com/critical-naturalism",
+    "access": "secondary_selected_passages",
+    "support": "Describes social structure as prior to individual activity and reproduced or transformed through it; includes a short Bhaskar excerpt. Does not establish applicability to autonomous computational institutions.",
+    "locator": "Paragraphs on the transformational model of social activity and activity dependence; primary monograph not inspected in full.",
+    "review_cycle": 68
+  },
+  {
+    "id": 112,
+    "bibliographic_entry": "“Alfred North Whitehead.” *Stanford Encyclopedia of Philosophy*. Section on later metaphysics and process ontology. https://plato.stanford.edu/entries/whitehead/",
+    "url": "https://plato.stanford.edu/entries/whitehead/",
+    "access": "secondary_selected_passages",
+    "support": "Describes related actual occasions and their organization in networks or societies, with the broader panexperientialist metaphysics. Used only to motivate a relational/process comparison; no claim about software consciousness.",
+    "locator": "Discussion of philosophy of organism, actual occasions and societies, and becoming; selected passages, not a complete reading of Process and Reality.",
+    "review_cycle": 69
+  },
+  {
+    "id": 113,
+    "bibliographic_entry": "Backus, J. W., et al. 1957. “The FORTRAN Automatic Coding System.” Proceedings of the Western Joint Computer Conference, 188–198. https://softwarepreservation.computerhistory.org/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf",
+    "url": "https://softwarepreservation.computerhistory.org/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf",
+    "access": "primary_selected_passages",
+    "support": "Original design objective and author-selected programming example; estimated manual comparison, not a controlled study.",
+    "locator": "Opening page of paper (printed p. 188); title/reprint cover inspected.",
+    "review_cycle": 71
+  },
+  {
+    "id": 114,
+    "bibliographic_entry": "Backus, John. 1978. “The History of FORTRAN I, II, and III.” ACM SIGPLAN Notices. https://research.ibm.com/publications/the-history-of-fortran-i-ii-and-iii",
+    "url": "https://research.ibm.com/publications/the-history-of-fortran-i-ii-and-iii",
+    "access": "abstract",
+    "support": "Participant retrospect describes early machine constraints and the technical creativity needed to work around them. Not representative labor history.",
+    "locator": "IBM Research publication abstract.",
+    "review_cycle": 71
+  },
+  {
+    "id": 115,
+    "bibliographic_entry": "Amazon Web Services. 2006. “Announcing Amazon Elastic Compute Cloud (Amazon EC2) – beta.” August 24. https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/",
+    "access": "primary_selected_passages",
+    "support": "Launch announcement describes minutes-scale provisioning and usage-based capacity charging; vendor claim, not an independent outcome evaluation.",
+    "locator": "Announcement text.",
+    "review_cycle": 72
+  },
+  {
+    "id": 116,
+    "bibliographic_entry": "Amazon Web Services. “Shared Responsibility Model.” Current documentation consulted December 2026. https://aws.amazon.com/compliance/shared-responsibility-model/",
+    "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+    "access": "primary_selected_passages",
+    "support": "Allocates infrastructure security to provider and EC2 guest OS, application, firewall configuration to customer; does not document initial 2006 contracts or workforce outcomes.",
+    "locator": "Understanding the AWS Shared Responsibility Model; AWS and customer responsibilities.",
+    "review_cycle": 72
+  },
+  {
+    "id": 117,
+    "bibliographic_entry": "Murphy, Niall, with John Looney and Michael Kacirek. 2016. “The Evolution of Automation at Google.” In Site Reliability Engineering. https://sre.google/sre-book/automation-at-google/",
+    "url": "https://sre.google/sre-book/automation-at-google/",
+    "access": "primary_selected_passages",
+    "support": "Practitioner account explicitly prefers designs that eliminate the operational action over merely automating it; reports uniform environment as enabling condition.",
+    "locator": "Opening, The Value of Automation, The Value for Google SRE.",
+    "review_cycle": 72
+  },
+  {
+    "id": 118,
+    "bibliographic_entry": "Fowler, Martin, and Matthew Foemmel. 2000. “Continuous Integration” (original version). September 10. https://martinfowler.com/articles/originalContinuousIntegration.html",
+    "url": "https://martinfowler.com/articles/originalContinuousIntegration.html",
+    "access": "primary_selected_passages",
+    "support": "Contemporaneous account describes automated repeatable builds/tests, frequent integration and a separate testing line. Reports a project experience, not general causal estimates.",
+    "locator": "Introduction and discussion of automated build and testing.",
+    "review_cycle": 73
+  },
+  {
+    "id": 119,
+    "bibliographic_entry": "Vasilescu, Bogdan, et al. 2015. “Continuous integration in a social-coding world: Empirical evidence from GitHub.” Updated version with corrections. arXiv:1512.01862. https://arxiv.org/abs/1512.01862",
+    "url": "https://arxiv.org/abs/1512.01862",
+    "access": "primary_selected_passages",
+    "support": "Selected 223 active projects; 206 configured Travis CI, 113 had recorded builds. Absence of a record in this data does not establish absence of all CI activity.",
+    "locator": "Sections II-A, III-B; corrected text.",
+    "review_cycle": 73
+  },
+  {
+    "id": 120,
+    "bibliographic_entry": "Cui, Kevin Zheyuan, et al. 2026. “The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers.” Management Science 72(11):9408–9420. https://doi.org/10.1287/mnsc.2025.00535",
+    "url": "https://doi.org/10.1287/mnsc.2025.00535",
+    "access": "abstract",
+    "support": "Pooled analysis of three randomized field experiments, 4,867 developers, reports 26.08% more completed tasks among tool users (SE 10.3%); not autonomous engineering or lifecycle quality.",
+    "locator": "Publisher abstract and publication metadata.",
+    "review_cycle": 74
+  },
+  {
+    "id": 121,
+    "bibliographic_entry": "METR. 2026. “We are Changing our Developer Productivity Experiment Design.” February 24. https://metr.org/blog/2026-02-24-uplift-update/",
+    "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "access": "primary_selected_passages",
+    "support": "Researchers report selection and time-measurement problems in follow-up; evidence weak for the magnitude of recent speedup.",
+    "locator": "Opening and explanation of selection effects.",
+    "review_cycle": 74
+  },
+  {
+    "id": 122,
+    "bibliographic_entry": "OpenAI. 2024. “Introducing SWE-bench Verified.” August 13. https://openai.com/index/introducing-swe-bench-verified/",
+    "url": "https://openai.com/index/introducing-swe-bench-verified/",
+    "access": "primary_excerpt",
+    "support": "Benchmark describes issue-conditioned repository patch tasks and scaffolds; not assessment of institutional responsibility.",
+    "locator": "Indexed description of benchmark task and scaffold.",
+    "review_cycle": 74
+  },
+  {
+    "id": 123,
+    "bibliographic_entry": "OpenAI. 2026. “Why we no longer evaluate SWE-bench Verified.” February 23. https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+    "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+    "access": "primary_excerpt",
+    "support": "Benchmark maintainer reports concerns about test design and contamination and stops using benchmark for frontier launches; not independent evidence about all agent benchmarks.",
+    "locator": "Indexed report introduction and audit description.",
+    "review_cycle": 74
+  },
+  {
+    "id": 124,
+    "bibliographic_entry": "Ensmenger, Nathan. 2010. *The Computer Boys Take Over: Computers, Programmers, and the Politics of Technical Expertise*. MIT Press. https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/",
+    "url": "https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/",
+    "access": "publisher_summary",
+    "locator": "Publisher description of the 2012 paperback of the 2010 book; professionalization chapter abstract indexed separately.",
+    "support": "History of computing expertise as organizational and professional formation; not a full reading.",
+    "review_cycle": 75
+  },
+  {
+    "id": 125,
+    "bibliographic_entry": "Ensmenger, Nathan. 2015. “Beards, Sandals, and Other Signs of Rugged Individualism”: Masculine Culture within the Computing Professions. *Osiris* 30(1):38–65. https://doi.org/10.1086/682955",
+    "url": "https://doi.org/10.1086/682955",
+    "access": "abstract",
+    "locator": "Publisher abstract and article metadata.",
+    "support": "Author argues that masculine cultural identity became a resource for professional authority; no independent causal estimate.",
+    "review_cycle": 75
+  },
+  {
+    "id": 126,
+    "bibliographic_entry": "Abbate, Janet. 2012. *Recoding Gender: Women’s Changing Participation in Computing*. MIT Press. https://mitpress.mit.edu/9780262534536/recoding-gender/",
+    "url": "https://mitpress.mit.edu/9780262534536/recoding-gender/",
+    "access": "publisher_summary",
+    "locator": "Publisher description of later paperback; author Q&A at https://mitpress.mit.edu/recoding-gender-and-leaning-in-a-qa-with-janet-abbate/",
+    "support": "Gendered recruitment, occupational redefinition, and early software entrepreneurs; selected author Q&A also consulted, not the whole book.",
+    "review_cycle": 75
+  },
+  {
+    "id": 127,
+    "bibliographic_entry": "Shirley, Stephanie. 2001. Oral history conducted by Janet Abbate, April 20. IEEE History Center, interview 627. https://ethw.org/Oral-History:Dame_Stephanie_(Steve)_Shirley",
+    "url": "https://ethw.org/Oral-History:Dame_Stephanie_(Steve)_Shirley",
+    "access": "primary_selected_passages",
+    "locator": "Interview introduction; formation of company; Finding the Programmers; account of Elsie Shutt.",
+    "support": "Participant retrospective describing home-based software work and recruitment; no direct quotation; cannot establish relative productivity or prevalence.",
+    "review_cycle": 75
+  },
+  {
+    "id": 128,
+    "bibliographic_entry": "Campbell-Kelly, Martin. 2003. *From Airline Reservations to Sonic the Hedgehog: A History of the Software Industry*. MIT Press. https://mitpress.mit.edu/9780262532624/from-airline-reservations-to-sonic-the-hedgehog/",
+    "url": "https://mitpress.mit.edu/9780262532624/from-airline-reservations-to-sonic-the-hedgehog/",
+    "access": "publisher_summary",
+    "locator": "Publisher description of the 2004 paperback.",
+    "support": "Identifies contractor, corporate package and mass-market forms; not evidence of relative productivity or a full reading.",
+    "review_cycle": 76
+  },
+  {
+    "id": 129,
+    "bibliographic_entry": "IBM. 1969. “New IBM Pricing Policy.” Customer letter signed by F. G. Rodgers, June 23, 1969. Computer History Museum archive. https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf",
+    "url": "https://archive.computerhistory.org/resources/access/text/2014/06/102712825/102712825-05-01-acc.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Customer letter page 1 (visually inspected); opening paragraphs and program categories; subsequent page for transition context.",
+    "support": "Announced pricing and contractual categories; explicit exceptions and transition. Not proof of market effects, motives or software quality.",
+    "review_cycle": 76
+  },
+  {
+    "id": 130,
+    "bibliographic_entry": "Braverman, Harry. 1974/1998. *Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century*. Monthly Review Press. https://nyupress.org/9781583673744/labor-and-monopoly-capital/",
+    "url": "https://nyupress.org/9781583673744/labor-and-monopoly-capital/",
+    "access": "publisher_summary",
+    "locator": "1998 edition publisher metadata; detailed interpretation via Smith and Thompson [131].",
+    "support": "Reading lead and bibliographic identity; the book itself was not read in full.",
+    "review_cycle": 77
+  },
+  {
+    "id": 131,
+    "bibliographic_entry": "Smith, Chris, and Paul Thompson. 2024. “Braverman and Labor and Monopoly Capital: A Retrospective.” *Contributions to Political Economy* 43(1):61–81. https://doi.org/10.1093/cpe/bzae007",
+    "url": "https://doi.org/10.1093/cpe/bzae007",
+    "access": "secondary_selected_passages",
+    "locator": "Abstract, setting the scene, discussion of omissions and reception.",
+    "support": "Explains managerial control by separating conception and execution and identifies limits, including gender and resistance. Not independent causal evidence for software.",
+    "review_cycle": 77
+  },
+  {
+    "id": 132,
+    "bibliographic_entry": "Noble, David F. 1984. *Forces of Production: A Social History of Industrial Automation*. https://www.routledge.com/Forces-of-Production-A-Social-History-of-Industrial-Automation/Noble/p/book/9781412818285",
+    "url": "https://www.routledge.com/Forces-of-Production-A-Social-History-of-Industrial-Automation/Noble/p/book/9781412818285",
+    "access": "publisher_summary",
+    "locator": "Routledge reissue description; original 1984 date confirmed by Smithsonian catalog.",
+    "support": "Publisher attributes to Noble an account of numerical control adoption involving managerial authority and competing designs. No adjudication of rival machine performance or direct transfer to software.",
+    "review_cycle": 77
+  },
+  {
+    "id": 133,
+    "bibliographic_entry": "Cusumano, Michael A. 1991. *Japan’s Software Factories: A Challenge to U.S. Management*. Oxford University Press. https://academic.oup.com/book/52424",
+    "url": "https://academic.oup.com/book/52424",
+    "access": "publisher_abstract",
+    "support": "Book abstract, contents and indexed Hitachi and NEC chapter abstracts; no full monograph access. Supports the case selection and organization, not comparative effectiveness.",
+    "locator": "Publisher book record and chapter abstracts: https://academic.oup.com/book/52424/chapter-abstract/421359987 and https://academic.oup.com/book/52424/chapter-abstract/421360007.",
+    "review_cycle": 78
+  },
+  {
+    "id": 134,
+    "bibliographic_entry": "Cusumano, Michael A. 1989. “The Software Factory: A Historical Interpretation.” *IEEE Software* 6(2):23–30. https://archive.computerhistory.org/resources/access/text/2021/04/102785423-05-02-acc.pdf#page=62",
+    "url": "https://archive.computerhistory.org/resources/access/text/2021/04/102785423-05-02-acc.pdf#page=62",
+    "access": "primary_extracted_text",
+    "support": "Reports Toshiba output and reuse, warns about code-length metrics, describes routing of genuinely novel work. Historical reported figures, no raw records or causal controls; PDF screenshot failed so numbers checked only against extracted text.",
+    "locator": "Article in CHM archival collection, PDF page 62 (printed p. 29), extracted lines 2196–2216.",
+    "review_cycle": 78
+  },
+  {
+    "id": 135,
+    "bibliographic_entry": "McIlroy, M. D. 1968/1969. “Mass Produced Software Components.” In Naur and Randell, eds., *Software Engineering: Report on a Conference Sponsored by the NATO Science Committee*. https://libfud.club/nato1968.html",
+    "url": "https://libfud.club/nato1968.html",
+    "access": "primary_excerpt_transcription",
+    "support": "OCR-derived HTML transcription of the conference report, distinguishes copying from industrial techniques and argues for catalogued components. Existing reference [6] covers the report. Transcription not verified against the facsimile.",
+    "locator": "Part 6, McIlroy contribution, opening paragraphs at extracted lines 1518–1523.",
+    "review_cycle": 79
+  },
+  {
+    "id": 136,
+    "bibliographic_entry": "Krüger, Jacob, and Thorsten Berger. 2020. “An Empirical Analysis of the Costs of Clone- and Platform-Oriented Software Reuse.” ESEC/FSE 2020. https://doi.org/10.1145/3368089.3409684",
+    "url": "https://doi.org/10.1145/3368089.3409684",
+    "access": "abstract_search_excerpt",
+    "support": "Indexed ACM abstract reports 26 interviews and review of 57 publications; full article unavailable. Does not establish a universal cost ranking.",
+    "locator": "Indexed abstract, methods and research question.",
+    "review_cycle": 79
+  },
+  {
+    "id": 137,
+    "bibliographic_entry": "Verner, June M., and Graham Tate. 1988. “Estimating Size and Effort in Fourth-Generation Development.” *IEEE Software* 5(4). https://doi.org/10.1109/52.17798",
+    "url": "https://doi.org/10.1109/52.17798",
+    "access": "abstract_search_excerpt",
+    "support": "Indexed abstract establishes motivation and information-system case; results not asserted, full article not read.",
+    "locator": "IEEE indexed abstract; author names cross-checked against bibliographic index.",
+    "review_cycle": 80
+  },
+  {
+    "id": 138,
+    "bibliographic_entry": "Howard, Geoffry S., and Arun Rai. 1993. “Promise and Problems: Case Usage in the US.” *Journal of Information Technology* 8(2). https://aisel.aisnet.org/jit/vol8/iss2/2/",
+    "url": "https://aisel.aisnet.org/jit/vol8/iss2/2/",
+    "access": "abstract",
+    "support": "Abstract describes mailing to 2,740 departments, procurement and use distinction. Mailing count not response count; no response-rate inference.",
+    "locator": "Association for Information Systems article abstract.",
+    "review_cycle": 80
+  },
+  {
+    "id": 139,
+    "bibliographic_entry": "Hutchinson, John R., Jon Whittle, and Mark Rouncefield. 2014. “Model-Driven Engineering Practices in Industry: Social, Organizational and Managerial Factors That Lead to Success or Failure.” *Science of Computer Programming* 89:144–161. https://research.monash.edu/en/publications/model-driven-engineering-practices-in-industry-social-organizatio/",
+    "url": "https://research.monash.edu/en/publications/model-driven-engineering-practices-in-industry-social-organizatio/",
+    "access": "abstract",
+    "support": "Abstract reports survey and four selected organizational case studies, three describing success and associated conditions. Selection precludes prevalence estimate or causal proof.",
+    "locator": "University publication record, DOI 10.1016/j.scico.2013.03.017; abstract and metadata.",
+    "review_cycle": 80
+  },
+  {
+    "id": 140,
+    "bibliographic_entry": "Smith, Adam. 1776. *An Inquiry into the Nature and Causes of the Wealth of Nations*. Books I, ch. 1, and V, ch. 1, part III, article II. https://www.gutenberg.org/files/3300/3300-h/3300-h.htm",
+    "url": "https://www.gutenberg.org/files/3300/3300-h/3300-h.htm",
+    "access": "primary_excerpt_transcription",
+    "support": "Productive gains and the intellectual consequences of repetitive work; not an empirical estimate of either effect.",
+    "locator": "Books I and V; division of labour and education of the people.",
+    "review_cycle": 81
+  },
+  {
+    "id": 141,
+    "bibliographic_entry": "Babbage, Charles. 1832. *On the Economy of Machinery and Manufactures*. Chapters 19–20 in the Gutenberg transcription. https://www.gutenberg.org/cache/epub/4238/pg4238.html",
+    "url": "https://www.gutenberg.org/cache/epub/4238/pg4238.html",
+    "access": "primary_excerpt_transcription",
+    "support": "Allocation of different levels of skill and division of mental labour. Chapter numbering follows the transcription; no inference of modern model economics.",
+    "locator": "Chapters 19–20, especially paragraphs 226 and 241.",
+    "review_cycle": 81
+  },
+  {
+    "id": 142,
+    "bibliographic_entry": "Schumpeter, Joseph A. 1942. *Capitalism, Socialism and Democracy*. Chapter VII, “The Process of Creative Destruction.” https://richard-langlois.uconn.edu/home/teaching/creative-destruction/",
+    "url": "https://richard-langlois.uconn.edu/home/teaching/creative-destruction/",
+    "access": "primary_excerpt_transcription",
+    "support": "Endogenous industrial mutation and competition; not a normative argument that displacement is socially beneficial.",
+    "locator": "Chapter VII excerpt hosted by University of Connecticut.",
+    "review_cycle": 81
+  },
+  {
+    "id": 143,
+    "bibliographic_entry": "Ruskin, John. 1853. *The Stones of Venice*, vol. II, chapter VI, “The Nature of Gothic.” Library Edition, vol. 10, pp. 196, 201. https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p196.html",
+    "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p196.html",
+    "access": "primary_excerpt_transcription",
+    "support": "Critique of fragmented workers and of valuing manual labor for its own sake. Selected pages only; no direct historical lineage to software asserted.",
+    "locator": "Section 16, p. 196; p. 201 at https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p201.html.",
+    "review_cycle": 82
+  },
+  {
+    "id": 144,
+    "bibliographic_entry": "Morris, William. 1884. “Useful Work versus Useless Toil.” https://www.marxists.info/archive/morris/works/1884/useful.htm",
+    "url": "https://www.marxists.info/archive/morris/works/1884/useful.htm",
+    "access": "primary_excerpt_transcription",
+    "support": "Distinguishes useful work from toil, permits collective machinery under changed social conditions, values voluntary handiwork. No full political programme adopted.",
+    "locator": "Online transcription of essay; passages on factories, machinery, leisure and variety.",
+    "review_cycle": 82
+  },
+  {
+    "id": 145,
+    "bibliographic_entry": "Manifesto for Software Craftsmanship. 2009. https://manifesto.softwarecraftsmanship.org/",
+    "url": "https://manifesto.softwarecraftsmanship.org/",
+    "access": "primary_excerpt_reproduction",
+    "support": "Original site yielded title only; contemporary book reproduction supplies actual wording. No claim of universal practitioner beliefs or anti-automation position.",
+    "locator": "Four commitments reproduced in Apprenticeship Patterns, https://www.oreilly.com/library/view/apprenticeship-patterns/9780596806842/preface02.html.",
+    "review_cycle": 82
+  },
+  {
+    "id": 146,
+    "bibliographic_entry": "Taylor, Frederick Winslow. 1911. *The Principles of Scientific Management*. Chapter II. https://www.gutenberg.org/cache/epub/6435/pg6435.html",
+    "url": "https://www.gutenberg.org/cache/epub/6435/pg6435.html",
+    "access": "primary_excerpt_transcription",
+    "support": "Taylor advocates recording worker knowledge, management planning and instruction; his claims of results are not independently verified.",
+    "locator": "Chapter II, four principles, planning room, task idea and comparison to surgical training.",
+    "review_cycle": 83
+  },
+  {
+    "id": 147,
+    "bibliographic_entry": "Marx, Karl. 1894. *Capital*, vol. III, chapter 48, “The Trinity Formula.” https://www.dhspriory.org/kenny/PhilTexts/Marx/www.marxists.org/archive/marx/works/1894-c3/ch48.htm",
+    "url": "https://www.dhspriory.org/kenny/PhilTexts/Marx/www.marxists.org/archive/marx/works/1894-c3/ch48.htm",
+    "access": "primary_excerpt_transcription",
+    "support": "Material prerequisite of freedom; not a proof of every effect of automation.",
+    "locator": "Chapter 48, paragraphs on associated producers and the shortening of the working day",
+    "review_cycle": 84
+  },
+  {
+    "id": 148,
+    "bibliographic_entry": "Hunnicutt, Benjamin Kline. 1996. *Kellogg’s Six-Hour Day*. Temple University Press. https://tupress.temple.edu/books/kellogg-s-six-hour-day",
+    "url": "https://tupress.temple.edu/books/kellogg-s-six-hour-day",
+    "access": "publisher_summary",
+    "support": "Publisher dates the experiment 1930–1985; a review on the same page gives 1984 as final abolition. Use into the mid-1980s; no full book access.",
+    "locator": "Publisher description, initial shift arrangement and postwar struggle",
+    "review_cycle": 84
+  },
+  {
+    "id": 149,
+    "bibliographic_entry": "Hunnicutt, Benjamin Kline. 1992. “Kellogg’s Six-Hour Day: A Capitalist Vision of Liberation through Managed Work Reduction.” *Business History Review* 66 (3): 475–522. https://doi.org/10.2307/3116979",
+    "url": "https://doi.org/10.2307/3116979",
+    "access": "secondary_excerpt",
+    "support": "The reported 77 percent had lower weekly pay; underlying survey and full article not examined; no general causal estimate.",
+    "locator": "Online reference note 15, 1932 payroll survey",
+    "review_cycle": 84
+  },
+  {
+    "id": 150,
+    "bibliographic_entry": "Gorz, André. 1989. *Critique of Economic Reason*. English translation; Verso 2011 edition. https://www.versobooks.com/products/1280-critique-of-economic-reason",
+    "url": "https://www.versobooks.com/products/1280-critique-of-economic-reason",
+    "access": "publisher_summary",
+    "support": "Programmatic summary only; no adoption of Gorz’s particular distribution policy.",
+    "locator": "Publisher description of reduced paid work and free time",
+    "review_cycle": 84
+  },
+  {
+    "id": 151,
+    "bibliographic_entry": "d’Entrèves, Maurizio Passerin. “Hannah Arendt.” *Stanford Encyclopedia of Philosophy*. Discussion of labor, work and action in *The Human Condition* (1958). https://plato.stanford.edu/entries/arendt/",
+    "url": "https://plato.stanford.edu/entries/arendt/",
+    "access": "secondary_selected_passages",
+    "support": "Secondary treatment; no adoption of Arendt’s anthropological or political ontology.",
+    "locator": "Section on the vita activa, three activities and political agency",
+    "review_cycle": 85
+  },
+  {
+    "id": 152,
+    "bibliographic_entry": "Illich, Ivan. 1973. *Tools for Conviviality*. Chapter II excerpt, “Conviviality.” https://www.panarchy.org/illich/conviviality.html",
+    "url": "https://www.panarchy.org/illich/conviviality.html",
+    "access": "primary_excerpt_transcription",
+    "support": "Selected passages; Illich’s stronger claim about tools working for people is not adopted as a universal technical limit.",
+    "locator": "Chapter II excerpt on autonomous action, industrial dependence and tool control",
+    "review_cycle": 85
+  },
+  {
+    "id": 153,
+    "bibliographic_entry": "“Herbert Marcuse.” *Stanford Encyclopedia of Philosophy*. Discussion of “Some Social Implications of Modern Technology” (1941). https://plato.stanford.edu/entries/marcuse/",
+    "url": "https://plato.stanford.edu/entries/marcuse/",
+    "access": "secondary_selected_passages",
+    "support": "Secondary interpretation with selected original quotation; no full essay or universal theory of neutrality claimed.",
+    "locator": "Discussion of technics versus technology, including reproduced excerpt of the 1941 essay",
+    "review_cycle": 85
+  },
+  {
+    "id": 154,
+    "bibliographic_entry": "Marx, Karl. 1857–1858. *Grundrisse*. Translated by Martin Nicolaus, 1973. Notebook VII, section on fixed capital and the development of productive forces (often called the Fragment on Machines). https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm",
+    "url": "https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm",
+    "access": "primary_excerpt_transcription",
+    "support": "Distinguishes socially developed productive powers from direct labor time; the manuscript does not treat this draft as a proof of an inevitable collapse or settle disputes over Marx’s theory of value.",
+    "locator": "Chapter 14 in online arrangement, paragraphs on direct labor, general intellect and disposable time",
+    "review_cycle": 87
+  },
+  {
+    "id": 155,
+    "bibliographic_entry": "Veblen, Thorstein. 1917. *An Inquiry into the Nature of Peace and the Terms of Its Perpetuation*. Discussion of business discretion and industrial restriction, pp. 168–170 in the scanned pagination reproduced in the transcription. https://www.gutenberg.org/cache/epub/20694/pg20694-images.html",
+    "url": "https://www.gutenberg.org/cache/epub/20694/pg20694-images.html",
+    "access": "primary_excerpt_transcription",
+    "support": "Veblen’s diagnosis of restriction for financial gain is an antecedent; not a claim that every idle resource is socially wasteful.",
+    "locator": "Passages around printed pp. 168–170 on limiting industrial use and pecuniary returns",
+    "review_cycle": 88
+  },
+  {
+    "id": 156,
+    "bibliographic_entry": "Perelman, Michael. 2002. *Steal This Idea: Intellectual Property and the Corporate Confiscation of Creativity*. Palgrave Macmillan. https://link.springer.com/book/10.1007/978-1-137-07929-9",
+    "url": "https://link.springer.com/book/10.1007/978-1-137-07929-9",
+    "access": "publisher_summary",
+    "support": "Identifies intellectual property as a contested institution of appropriation; detailed claims and evidence not verified from the book.",
+    "locator": "Publisher overview and table of contents",
+    "review_cycle": 88
+  },
+  {
+    "id": 157,
+    "bibliographic_entry": "Romer, Paul M. 1990. “Endogenous Technological Change.” *Journal of Political Economy* 98 (5, part 2): S71–S102. NBER working paper 3210. https://www.nber.org/papers/w3210",
+    "url": "https://www.nber.org/papers/w3210",
+    "access": "abstract",
+    "support": "A strong rival explaining how knowledge may be nonrival while restrictions and incentives for investment coexist; no empirical estimate or full model evaluation.",
+    "locator": "NBER abstract on nonrival, partially excludable technological knowledge and intentional investment",
+    "review_cycle": 88
+  },
+  {
+    "id": 158,
+    "bibliographic_entry": "Hess, Charlotte, and Elinor Ostrom. 2007. *Understanding Knowledge as a Commons: From Theory to Practice*. MIT Press. https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/",
+    "url": "https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/",
+    "access": "publisher_summary",
+    "support": "Knowledge-commons research precedes the proposed diagnostic; no general claim that one property regime is optimal.",
+    "locator": "Publisher description of digital access, restrictions and governance",
+    "review_cycle": 89
+  },
+  {
+    "id": 159,
+    "bibliographic_entry": "Robeyns, Ingrid, and Morten Fibieger Byskov. “The Capability Approach.” *Stanford Encyclopedia of Philosophy*. https://plato.stanford.edu/entries/capability-approach/",
+    "url": "https://plato.stanford.edu/entries/capability-approach/",
+    "access": "secondary_selected_passages",
+    "support": "Sen-inspired capability approach distinguishes resources from real opportunities; the book does not adopt a complete capability theory or transfer human moral categories to machines.",
+    "locator": "Section 2.4, conversion factors and the relationship of resources to effective capabilities",
+    "review_cycle": 89
+  },
+  {
+    "id": 160,
+    "bibliographic_entry": "Open Source Initiative. 2024. “The Open Source AI Definition,” version 1.0. https://opensource.org/ai/open-source-ai-definition",
+    "url": "https://opensource.org/ai/open-source-ai-definition",
+    "access": "primary_selected_passages",
+    "support": "The definition calls for information about training data, code and parameters; it does not require all raw data to be distributable or establish actual affordability or competence.",
+    "locator": "Preferred form for modification; data information, code, parameters and open-source models and weights",
+    "review_cycle": 89
+  },
+  {
+    "id": 161,
+    "bibliographic_entry": "Boysel, Sam, et al. 2024. *2024 Open Source Software Funding Report*. November 19. https://opensourcefundingsurvey2024.com/",
+    "url": "https://opensourcefundingsurvey2024.com/",
+    "access": "primary_selected_passages",
+    "locator": "Introduction and Key Findings; survey respondents and extrapolation, methodology assumptions.",
+    "support": "159 positive-reporting organizations; $1.7 billion in estimated annual contribution value; 86% in paid employee labor. Population extrapolation is assumption-dependent, not a census or estimate of all volunteer work.",
+    "review_cycle": 90
+  },
+  {
+    "id": 162,
+    "bibliographic_entry": "OpenSSL Corporation. 2023. “OpenSSL Finances.” August 8. https://openssl-corporation.org/blog/2023-08-08-finances.html",
+    "url": "https://openssl-corporation.org/blog/2023-08-08-finances.html",
+    "access": "primary_selected_passages",
+    "locator": "Discussion of the 2014 Heartbleed aftermath, Core Infrastructure Initiative and commercial services.",
+    "support": "Project retrospective reports two full-time workers funded for three years and a security audit; not proof funding alone would have prevented the vulnerability or a current financial audit.",
+    "review_cycle": 90
+  },
+  {
+    "id": 163,
+    "bibliographic_entry": "Free Software Foundation. “The Free Software Definition.” Historical reproduction. https://glotta.ntua.gr/IS-Social/CopyRight/free-sw.html",
+    "url": "https://glotta.ntua.gr/IS-Social/CopyRight/free-sw.html",
+    "access": "primary_excerpt_reproduction",
+    "locator": "Four user freedoms and access to source; reproduction hosted by National Technical University of Athens.",
+    "support": "Official GNU page unavailable in retrieval; reproduced definition concerns liberties, not guaranteed affordability or governance participation.",
+    "review_cycle": 91
+  },
+  {
+    "id": 164,
+    "bibliographic_entry": "Linux Foundation. 2023. “Linux Foundation Launches OpenTofu: A New Open Source Alternative to Terraform.” September 20. https://www.linuxfoundation.org/press/announcing-opentofu",
+    "url": "https://www.linuxfoundation.org/press/announcing-opentofu",
+    "access": "primary_selected_passages",
+    "locator": "Announcement of formation following MPLv2 to BSL license change; pledges and initial developer commitment.",
+    "support": "Announced commitments of at least 18 full-time developers over at least five years, not verification of their fulfillment, neutral governance, or complete migration compatibility.",
+    "review_cycle": 91
+  },
+  {
+    "id": 165,
+    "bibliographic_entry": "Gramsci, Antonio. 1929–1935. *Prison Notebooks*. Selected English translation, “The Intellectuals,” I: The Formation of the Intellectuals. https://www.marxists.org/archive/gramsci/prison_notebooks/problems/intellectuals.htm",
+    "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/problems/intellectuals.htm",
+    "access": "primary_selected_passages",
+    "locator": "Part I, formation of intellectuals; intellectual functions in the ensemble of social relations.",
+    "support": "Supports analysis of intellectual functions by relations and organization, rather than intrinsic occupational attributes. No inference that computational systems possess Gramscian political subjectivity.",
+    "review_cycle": 91
+  },
+  {
+    "id": 166,
+    "bibliographic_entry": "Benkler, Yochai. 2002. “Coase’s Penguin, or, Linux and The Nature of the Firm.” *Yale Law Journal* 112: 369–446. https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b",
+    "url": "https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b",
+    "access": "author_abstract",
+    "locator": "Harvard repository abstract on commons-based peer production and integration costs.",
+    "support": "Third mode of organizing information production alongside markets and managerial hierarchies; no claim that peer production is always cheaper.",
+    "review_cycle": 92
+  },
+  {
+    "id": 167,
+    "bibliographic_entry": "Benkler, Yochai. 2006. *The Wealth of Networks*. Yale University Press. Chapter 4, “The Economics of Social Production.” https://cyber.harvard.edu/wealth_of_networks/Sentence-sliced_Text_Chapter_4",
+    "url": "https://cyber.harvard.edu/wealth_of_networks/Sentence-sliced_Text_Chapter_4",
+    "access": "primary_selected_passages",
+    "locator": "Chapter 4, pp. 100–101 and discussion of social sharing, integration and quality control.",
+    "support": "Modularity, granularity and integration affect feasibility; no prediction for contemporary autonomous software agents.",
+    "review_cycle": 92
+  },
+  {
+    "id": 168,
+    "bibliographic_entry": "Hayek, Friedrich A. 1945. “The Use of Knowledge in Society.” *American Economic Review* 35(4):519–530. https://dev.oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945/read",
+    "url": "https://dev.oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945/read",
+    "access": "primary_selected_passages",
+    "locator": "Sections I–V, dispersed knowledge, local circumstances, limits of statistical abstraction and coordination.",
+    "support": "The local knowledge problem is distinct from accepting Hayek’s political-economic solution.",
+    "review_cycle": 93
+  },
+  {
+    "id": 169,
+    "bibliographic_entry": "Basili, Victor R., Lionel C. Briand, and W. M. Thomas. 1994. “Domain Analysis for the Reuse of Software Development Experiences.” 19th Annual Software Engineering Workshop. https://ntrs.nasa.gov/citations/19950024815",
+    "url": "https://ntrs.nasa.gov/citations/19950024815",
+    "access": "author_abstract",
+    "locator": "NASA NTRS abstract and author metadata, December 1, 1994.",
+    "support": "Explicitly addresses experience reuse and contextual relevance; no full paper or measured outcomes.",
+    "review_cycle": 94
+  },
+  {
+    "id": 170,
+    "bibliographic_entry": "Basili, Victor R., and Gianluigi Caldiera. 1995. “The Experience Factory: Strategy and Practice.” Software Engineering Laboratory Series, vol. 13. https://ntrs.nasa.gov/citations/19990021257",
+    "url": "https://ntrs.nasa.gov/citations/19990021257",
+    "access": "author_abstract",
+    "locator": "NASA NTRS abstract, November 1, 1995.",
+    "support": "Describes six-step improvement paradigm and experience factory; reported case not independently assessed.",
+    "review_cycle": 94
+  },
+  {
+    "id": 171,
+    "bibliographic_entry": "Alpöge, Levent. 2026. “The Riemann Hypothesis is the classic problem in number theory” (announcement, untitled PDF). November 20. https://alpo.ge/remark.pdf",
+    "url": "https://alpo.ge/remark.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Announcement pp. 1–3, especially p. 1 (theta-lift chain suggestion) and p. 2 (mastery and choice of Lean); page 1 visually checked.",
+    "support": "First-person attribution of a mathematical contribution and incomplete mastery; does not independently establish provenance or proof correctness.",
+    "review_cycle": 109
+  },
+  {
+    "id": 172,
+    "bibliographic_entry": "Rubinstein, Michael O. 2026. “Alpöge/Claude proof of the Generalized Riemann Hypothesis.” Updated December 11. https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+    "url": "https://math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/",
+    "access": "primary_selected_passages",
+    "locator": "Verification sections, dated November 21 and 26, and outline of shortened proof.",
+    "support": "Verifier reports successful builds, axiom checks and independent kernel checks of original and compact proof; no local replay or independent assessment of attribution or mathematical interpretation by this book.",
+    "review_cycle": 109
+  },
+  {
+    "id": 173,
+    "bibliographic_entry": "Alpöge, Levent. 2026. Post announcing further number-theoretic results. December 7. Reproduced in Advance Intelligence, “AI on X, Monday, December 7.” https://www.advanceintelligence.ai/2026-12-07",
+    "url": "https://www.advanceintelligence.ai/2026-12-07",
+    "access": "primary_excerpt_reproduction",
+    "locator": "Reproduced first-person announcement, research item 03, lines 86–90 of retrieved text.",
+    "support": "Reports finding an appropriate definition with a colleague and Claude; no causal decomposition of contributions or proof of announced results. Original X post not directly accessed.",
+    "review_cycle": 109
+  },
+  {
+    "id": 174,
+    "bibliographic_entry": "On The Wire. 2026. “Levent Alpöge says he and an unnamed colleague obtained the abc conjecture and more …; so far he has released theorem statements, not proofs.” December 8. https://onthewire.ai/article/levent-alpoge-says-he-and-an-unnamed-colleague-obtained-the-abc-conjecture-and-m",
+    "url": "https://onthewire.ai/article/levent-alpoge-says-he-and-an-unnamed-colleague-obtained-the-abc-conjecture-and-m",
+    "access": "secondary_excerpt",
+    "locator": "December 8 report on announcement and Lean archive.",
+    "support": "Report describes 41 statements without proofs. Archive not downloaded or checked locally; as of December 12 no public proof established in sources examined.",
+    "review_cycle": 109
+  },
+  {
+    "id": 175,
+    "bibliographic_entry": "Langlands, Robert P. 1967/2015. “Letter to André Weil.” In *Emil Artin and Beyond—Class Field Theory and L-functions*, pp. 165–173. European Mathematical Society. https://publications.ias.edu/letter-to-weil",
+    "url": "https://publications.ias.edu/letter-to-weil",
+    "access": "primary_selected_passages",
+    "locator": "IAS archive page: author comments on dating and transcription; editorial description of the conjectures and L-group.",
+    "support": "Archive and author comments establish provenance; no full mathematical reading or verification.",
+    "review_cycle": 110
+  },
+  {
+    "id": 176,
+    "bibliographic_entry": "Thomas, Kelly Devine. 2010. “Modern Mathematics and the Langlands Program.” Institute for Advanced Study. https://www.ias.edu/ideas/modern-mathematics-and-langlands-program",
+    "url": "https://www.ias.edu/ideas/modern-mathematics-and-langlands-program",
+    "access": "secondary_selected_passages",
+    "locator": "IAS article, opening and paragraphs on functoriality, automorphic forms and number theory.",
+    "support": "Supports the unifying mathematical framework; does not establish comparative software or agent performance.",
+    "review_cycle": 110
+  },
+  {
+    "id": 177,
+    "bibliographic_entry": "Schumpeter, Joseph A. 1942. *Capitalism, Socialism and Democracy*. Chapter XII, section I, “The Obsolescence of the Entrepreneurial Function.” https://dokumen.pub/capitalism-socialism-and-democracy-0203202058-0203266110-0415107628-9780203202050.html",
+    "url": "https://dokumen.pub/capitalism-socialism-and-democracy-0203202058-0203266110-0415107628-9780203202050.html",
+    "access": "primary_selected_passages",
+    "locator": "Chapter XII, section I, selected passages on routinization of innovation.",
+    "support": "Innovation can itself become organized and depersonalized; no evidence of agent superiority.",
+    "review_cycle": 126
+  },
+  {
+    "id": 178,
+    "bibliographic_entry": "Mao Zedong. 1937. “On Contradiction.” Section IV. *Selected Works*, vol. I. https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+    "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-1/mswv1_17.htm",
+    "access": "primary_selected_passages",
+    "locator": "Section IV, selected passages on changing principal contradiction and aspects.",
+    "support": "Supports changing focal contradiction; no adoption of a universal single principal contradiction.",
+    "review_cycle": 126
+  },
+  {
+    "id": 179,
+    "bibliographic_entry": "Mao Zedong. 1957. “On the Correct Handling of Contradictions Among the People.” Section I. *Selected Works*, vol. V. https://lenin.incn.dev/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
+    "url": "https://lenin.incn.dev/reference/archive/mao/selected-works/volume-5/mswv5_58.htm",
+    "access": "primary_selected_passages",
+    "locator": "Section I, selected passages on recurrence of contradictions and temporary equilibrium.",
+    "support": "Supports recurrence after transformation; no complete theory of continuing revolution or historical validation claimed.",
+    "review_cycle": 126
+  },
+  {
+    "id": 180,
+    "bibliographic_entry": "Marx, Karl. 1859. *A Contribution to the Critique of Political Economy*, Preface. English translation, Progress Publishers, 1977. https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+    "url": "https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm",
+    "access": "primary_selected_passages",
+    "locator": "Preface, paragraph beginning In the social production of their existence and following paragraph on productive forces and relations of production.",
+    "support": "Supports historically specific relations that enable and can constrain productive forces; does not establish firm-level causal prevalence or inevitable supersession.",
+    "review_cycle": 130
+  },
+  {
+    "id": 181,
+    "bibliographic_entry": "US General Accounting Office. 1971. *Acquisition and Use of Software Products for Automatic Data Processing Systems in the Federal Government*. B-115369, June 30. https://www.gao.gov/assets/b-115369-095611.pdf",
+    "url": "https://www.gao.gov/assets/b-115369-095611.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Digest pp. 1–3; chapters 3–4, printed pp. 14–15, 23–24; selected text and digest page image",
+    "support": "Reports restrictive licensing, redundant acquisitions/evaluations, recommendations and limitations on verification of savings. Does not establish aggregate impact or universal supplier intent.",
+    "review_cycle": 135
+  },
+  {
+    "id": 182,
+    "bibliographic_entry": "IBM. 2001. *Annual Report*. Chairman’s letter and services revenue chart. https://www.ibm.com/annualreport/assets/past-reports/2001-ibm-annual-report.pdf",
+    "url": "https://www.ibm.com/annualreport/assets/past-reports/2001-ibm-annual-report.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Chairman’s letter pp. 2–3; PDF page 24 revenue chart inspected",
+    "support": "Corporate report of changed services business and revenue series; not independent causal evaluation or workforce distribution study.",
+    "review_cycle": 135
+  },
+  {
+    "id": 183,
+    "bibliographic_entry": "Amazon Web Services. 2006. “Amazon Web Services Launches.” March 14. https://press.aboutamazon.com/2006/3/amazon-web-services-launches",
+    "url": "https://press.aboutamazon.com/2006/3/amazon-web-services-launches",
+    "access": "primary_selected_passages",
+    "locator": "Launch announcement, opening paragraphs",
+    "support": "Documents S3 service offering and advertised infrastructure access; not verified realized benefits or industry-wide cost.",
+    "review_cycle": 135
+  },
+  {
+    "id": 184,
+    "bibliographic_entry": "Illich, Ivan. 1973. *Tools for Conviviality*. Chapter III, section 2, “Radical Monopoly.” https://o500.org/books/ivan_illich_tools_for_conviviality.pdf",
+    "url": "https://o500.org/books/ivan_illich_tools_for_conviviality.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Chapter III §2, reproduction p. 22, inspected page image",
+    "support": "Direct predecessor for industrial means excluding alternatives and producing dependency. Not adopted wholesale as anthropocentric account; no priority claimed.",
+    "review_cycle": 135
+  },
+  {
+    "id": 185,
+    "bibliographic_entry": "Competition and Markets Authority. 2025. *Cloud Services Market Investigation: Summary of Final Decision*. July 31. https://assets.publishing.service.gov.uk/media/688b20e6ff8c05468cb7b120/summary_of_final_decision.pdf",
+    "url": "https://assets.publishing.service.gov.uk/media/688b20e6ff8c05468cb7b120/summary_of_final_decision.pdf",
+    "access": "primary_selected_passages",
+    "locator": "pp. 2–5, especially paras. 9, 23–28; p. 5 visually inspected",
+    "support": "Reports customer switching frequency and technical/commercial barriers; distinguishes committed spend agreements then found not harmful; scope UK investigation, geographic markets UK+EEA. No individual counterfactual or AI causal claim.",
+    "review_cycle": 135
+  },
+  {
+    "id": 186,
+    "bibliographic_entry": "Arthur, W. Brian. 1989. “Competing Technologies, Increasing Returns, and Lock-In by Historical Events.” *Economic Journal* 99: 116–131. Author’s revised working paper, May 1988. https://sites.santafe.edu/~wbarthur/Papers/EJ.pdf",
+    "url": "https://sites.santafe.edu/~wbarthur/Papers/EJ.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Author draft abstract and introduction, section I",
+    "support": "Model establishes possible lock-in from increasing returns and historical events, without strategic manipulation in initial model. Not empirical proof for software industry.",
+    "review_cycle": 135
+  },
+  {
+    "id": 187,
+    "bibliographic_entry": "US General Accounting Office. 1999. *Year 2000 Computing Challenge: Estimated Costs, Planned Uses of Emergency Funding, and Future Implications*. GAO/T-AIMD-99-214, June 22. https://www.govinfo.gov/content/pkg/GAOREPORTS-T-AIMD-99-214/html/GAOREPORTS-T-AIMD-99-214.htm",
+    "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-T-AIMD-99-214/html/GAOREPORTS-T-AIMD-99-214.htm",
+    "access": "primary_selected_passages",
+    "locator": "Results in Brief; testimony p. 1 and footnote 1 (GovInfo text transcription).",
+    "support": "Explains date representation, reported cost estimates and displacement of other initiatives; not audited actual costs.",
+    "review_cycle": 138
+  },
+  {
+    "id": 188,
+    "bibliographic_entry": "US General Accounting Office. 1998. *Year 2000 Computing Crisis: Status of Efforts To Deal With Personnel Issues*. GAO/AIMD/GGD-99-14, October 22. https://www.govinfo.gov/content/pkg/GAOREPORTS-AIMD-GGD-99-14/html/GAOREPORTS-AIMD-GGD-99-14.htm",
+    "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-AIMD-GGD-99-14/html/GAOREPORTS-AIMD-GGD-99-14.htm",
+    "access": "primary_selected_passages",
+    "locator": "Opening report summary, Results in Brief (GovInfo text transcription).",
+    "support": "Reported personnel and contractor concerns were largely anecdotal; scale and severity unknown.",
+    "review_cycle": 138
+  },
+  {
+    "id": 189,
+    "bibliographic_entry": "US General Accounting Office. 2000. *Year 2000 Computing Challenge: Lessons Learned Can Be Applied to Other Management Challenges*. GAO/AIMD-00-290, September 12. https://www.govinfo.gov/content/pkg/GAOREPORTS-AIMD-00-290/html/GAOREPORTS-AIMD-00-290.htm",
+    "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-AIMD-00-290/html/GAOREPORTS-AIMD-00-290.htm",
+    "access": "primary_selected_passages",
+    "locator": "Results in Brief; Improved Inventories and Configuration Management; agency comments (GovInfo text transcription).",
+    "support": "Documents finite nature of crisis and agency-reported reuse, including HUD; not independent transfer performance evaluation.",
+    "review_cycle": 138
+  },
+  {
+    "id": 190,
+    "bibliographic_entry": "Duranton, Gilles, and Matthew A. Turner. 2011. “The Fundamental Law of Road Congestion: Evidence from US Cities.” *American Economic Review* 101(6): 2616–2652. https://doi.org/10.1257/aer.101.6.2616",
+    "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.101.6.2616",
+    "access": "abstract",
+    "locator": "Publisher abstract; NBER working-paper abstract cross-check.",
+    "support": "Reports proportional interstate travel response and identifies resident driving, commercial traffic and migration as sources; no software elasticity, welfare or causally identified demand-for-engineering claim.",
+    "review_cycle": 139
+  },
+  {
+    "id": 191,
+    "bibliographic_entry": "Marx, Karl. 1857. *Grundrisse*, Introduction, section 2, “Consumption and Production.” Translated by Martin Nicolaus. https://www.marxists.org/archive/marx/works/1857/grundrisse/ch01.htm",
+    "url": "https://www.marxists.org/archive/marx/works/1857/grundrisse/ch01.htm",
+    "access": "primary_selected_passages",
+    "locator": "Section 2, subsection Consumption and Production; paragraphs on mutual mediation and production shaping consumption.",
+    "support": "Production and consumption mutually condition one another; production shapes object, manner and motivation of consumption. Application to engineering demand is the manuscript’s deduction, not a quotation or empirical result.",
+    "review_cycle": 139
+  },
+  {
+    "id": 192,
+    "bibliographic_entry": "Humlum, Anders, and Emilie Vestergaard. 2025, revised March 2026. *Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI*. NBER Working Paper 33777. https://www.nber.org/papers/w33777",
+    "url": "https://www.nber.org/papers/w33777",
+    "access": "abstract",
+    "locator": "Publisher abstract, revision dated March 2026.",
+    "support": "Survey/administrative data from Denmark; reported task reorganization and null effects on recorded hours and earnings, with estimates ruling out effects larger than 2% in stated window. No direct allocation-of-time or software-specific causal inference.",
+    "review_cycle": 140
+  },
+  {
+    "id": 193,
+    "bibliographic_entry": "Dillon, Eleanor W., Sonia Jaffe, Nicole Immorlica, and Christopher T. Stanton. 2025, revised November 2025. *Shifting Work Patterns with Generative AI*. NBER Working Paper 33795. https://www.nber.org/papers/w33795",
+    "url": "https://www.nber.org/papers/w33795",
+    "access": "abstract",
+    "locator": "Publisher abstract, revision dated November 2025.",
+    "support": "Randomized access across 66 firms and 7,137 knowledge workers; abstract reports less email time among treated users and less outside-hours work, with no detectable shift in task quantity or composition. Do not generalize to software or compare effect sizes across studies.",
+    "review_cycle": 140
+  },
+  {
+    "id": 194,
+    "bibliographic_entry": "Modern Control Systems. Lecture 1, “The Basic Types of Control.” Lecture slides hosted by Arizona State University. https://control.asu.edu/Classes/MMAE543/543Lecture01.pdf",
+    "url": "https://control.asu.edu/Classes/MMAE543/543Lecture01.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Slide 13 and adjacent control diagrams.",
+    "support": "Feedback path between output and controller. The boundary and migration diagnostic are applications here.",
+    "review_cycle": 141
+  },
+  {
+    "id": 195,
+    "bibliographic_entry": "Bateson, Gregory. 1972. “The Logical Categories of Learning and Communication.” In *Steps to an Ecology of Mind*. https://www.labster8.net/wp-content/uploads/2015/09/Bateson-Logical-Categories.pdf",
+    "url": "https://www.labster8.net/wp-content/uploads/2015/09/Bateson-Logical-Categories.pdf",
+    "access": "primary_selected_passages",
+    "locator": "Essay, summary definitions of Zero Learning and Learning I–III.",
+    "support": "Recursive changes to correction and alternatives. No equivalence of learning orders with control topology.",
+    "review_cycle": 141
+  },
+  {
+    "id": 196,
+    "bibliographic_entry": "Tosey, Paul, Max Visser, and Mark N. K. Saunders. 2012. “The origins and conceptualizations of ‘triple-loop’ learning: A critical review.” *Management Learning* 43 (3). https://doi.org/10.1177/1350507611426239",
+    "url": "https://doi.org/10.1177/1350507611426239",
+    "access": "publisher_abstract",
+    "locator": "Abstract, discussion of origins and divergent concepts.",
+    "support": "Multiple interpretations of triple-loop learning. Do not attribute the label to Argyris and Schön.",
+    "review_cycle": 141
+  },
+  {
+    "id": 197,
+    "bibliographic_entry": "Klös, Verena, Thomas Göthel, and Sabine Glesner. 2018. “Comprehensible and dependable self-learning self-adaptive systems.” *Journal of Systems Architecture*. https://doi.org/10.1016/j.sysarc.2018.03.004",
+    "url": "https://doi.org/10.1016/j.sysarc.2018.03.004",
+    "access": "abstract",
+    "locator": "Abstract, extension of the MAPE-K architecture.",
+    "support": "Evaluation of prior adaptations and learning and verification of rules. No software factory performance inference.",
+    "review_cycle": 141
+  },
+  {
+    "id": 198,
+    "bibliographic_entry": "Ray, Partha Pratim. 2026. “Loop Engineering for Agentic Software Systems: LEAF Architecture, Pattern Taxonomy, Use Cases, Evaluation, Challenges and Future Directions.” *Expert Systems* 43, e70442. https://doi.org/10.1111/exsy.70442",
+    "url": "https://doi.org/10.1111/exsy.70442",
+    "access": "publisher_abstract",
+    "locator": "Abstract, list of loop patterns.",
+    "support": "Retry, test-driven and review-driven loops in agentic software engineering. No inference of exhaustive coverage.",
+    "review_cycle": 141
+  },
+  {
+    "id": 199,
+    "bibliographic_entry": "Zong, Qing, et al. 2026. “Co-Evolution in Agentic Systems: Toward Self-Directed Evolution Beyond Human Design.” Preprint, arXiv:2608.10299. https://arxiv.org/abs/2608.10299",
+    "url": "https://arxiv.org/abs/2608.10299",
+    "access": "abstract",
+    "locator": "Abstract, third stage of proposed taxonomy.",
+    "support": "Meta co-evolution as possibility. No claim of demonstrated open-ended evolution.",
+    "review_cycle": 141
+  },
+  {
+    "id": 200,
+    "bibliographic_entry": "Engeström, Yrjö. 2001. “Expansive Learning at Work: toward an activity theoretical reconceptualization.” *Journal of Education and Work* 14 (1). https://doi.org/10.1080/13639080020028747",
+    "url": "https://doi.org/10.1080/13639080020028747",
+    "access": "abstract",
+    "locator": "Abstract, five principles of activity theory.",
+    "support": "Historicity, activity system, contradictions and potential transformation. Application to the merchant is the author's synthesis.",
+    "review_cycle": 141
+  },
+  {
+    "id": 201,
+    "bibliographic_entry": "Romera-Paredes, Bernardino, et al. 2024. “Mathematical discoveries from program search with large language models.” *Nature* 625, 468–475. https://doi.org/10.1038/s41586-023-06924-6",
+    "url": "https://doi.org/10.1038/s41586-023-06924-6",
+    "access": "primary_selected_passages",
+    "locator": "Cap set problem, Fig. 4a–c and accompanying discussion, online 2023.",
+    "support": "LLM search and evaluation, 512 points, priority function and manual simplification. No attribution of subjective understanding.",
+    "review_cycle": 143
+  },
+  {
+    "id": 202,
+    "bibliographic_entry": "Sutherland, Andrew V. 2026. “Verification of the Alpöge–Anonymous–Claude Lean proofs.” MIT, 16 December. https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "access": "primary_selected_passages",
+    "locator": "Opening summary, source and check results, readable edition.",
+    "support": "Reported checks against 41 formal statements following edits for checker compatibility. No audit of historical attribution or mathematical interpretation.",
+    "review_cycle": 143
+  }
+]

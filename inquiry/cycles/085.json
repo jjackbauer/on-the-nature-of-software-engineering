@@ -1,0 +1,118 @@
+{
+  "id": "cycle-085",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Do not preserve compulsory execution as a proxy for autonomy; test whether affected parties can actually act when interests conflict or service fails.",
+  "predecessor": "Arendt’s plurality and action, Illich’s convivial tools, Marcuse’s socially organized technology, plus existing portability and procedural justice principles already address much of this distinction.",
+  "defeat": "No empirical evidence comparing recovery or exit across arrangements, or new theory of freedom; the necessary level of agency depends on the service and legitimate obligations.",
+  "roles": [
+    "pragmatist",
+    "foucauldian",
+    "nietzschean",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "085-a",
+      "role": "pragmatist",
+      "attack": "Freedom from a task may increase practical options; preserving manual competence can itself consume scarce time.",
+      "disposition": "defend",
+      "reason": "Demand effective alternatives and test costs rather than mandate manual practice.",
+      "impact": "Use least burdensome sufficient recovery or exit.",
+      "material": true
+    },
+    {
+      "id": "085-b",
+      "role": "foucauldian",
+      "attack": "Replacing work with dependence can concentrate power even if the service is reliable.",
+      "disposition": "reformulate",
+      "reason": "Measure meaningful exit, access and contestation under adverse interests.",
+      "impact": "Do not count current satisfaction as independence.",
+      "material": true
+    },
+    {
+      "id": "085-c",
+      "role": "nietzschean",
+      "attack": "Treating human self-realization as a universal purpose of all engineering would reinstate anthropocentrism.",
+      "disposition": "limit",
+      "reason": "Arendt and Illich are used for evaluation of social arrangements affecting humans, not technical demarcation or exclusive moral standing.",
+      "impact": "Retain A-004 and A-005.",
+      "material": true
+    },
+    {
+      "id": "085-d",
+      "role": "lakatosian",
+      "attack": "Portability and independent challenge are established ideas; practical novelty not shown.",
+      "disposition": "defer",
+      "reason": "Retain the strongest rival and avoid claiming discovery.",
+      "impact": "Require a matched case comparison.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "foucauldian",
+      "disagreement": "Dependence alone does not establish domination; justified delegation can expand action.",
+      "disposition": "Assess actual options and their costs under conflict, not dependence as a binary label."
+    }
+  ],
+  "progress": {
+    "previous": "Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Compare industrialization not only by task substitution but by the actual allocation of problem formulation, inquiry, evidence and judgment; labor-process theory supplies a direct predecessor. Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival.",
+    "consequence": "Do not preserve compulsory execution as a proxy for autonomy; test whether affected parties can actually act when interests conflict or service fails.",
+    "rival": "Arendt’s plurality and action, Illich’s convivial tools, Marcuse’s socially organized technology, plus existing portability and procedural justice principles already address much of this distinction.",
+    "evidence_class": "Selected source passages, secondary summaries, and same-model manual argument review; no field experiment.",
+    "blocker": "No empirical evidence comparing recovery or exit across arrangements, or new theory of freedom; the necessary level of agency depends on the service and legitimate obligations."
+  },
+  "dependent_review": {
+    "P12": "Independent evidence and authority remain necessary; test effective recovery/exit where these are legitimate requirements, without altering the evaluator-warrant rule.",
+    "P13": "The technical demarcation is performer-neutral; social appraisal may value human agency without exclusively human moral status or a claim of technological salvation."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "7bc294ddb47c58b4e08d366ea925aaaa9f00d4ea4de5f10f73f365329a3c75f3",
+    "arguments/graph.json": "df05eb398503dd2f371d24289a02b3f41aea99adadc566f5937bb77c607e871b",
+    "research/source-notes/cycle-085.md": "970c8d91846edc391be3ff40fa419c9ff26e169d8120676eabf5152029083741",
+    "research/evidence.json": "ee97c4511b2bd52921ba922a71769c780ecda74ee05c74d82d7bb32e0f25db65",
+    "manuscript/references.md": "7b63129b3555e497ff194ca6818506973968eaef3416fb68a37fb84a9c83fd71"
+  },
+  "blockers": [
+    "085-d"
+  ],
+  "review_mode": "Same-model manual adversarial and cross-attack passes using frozen proposition packets, chapter, graph, source extracts and prior records; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/arendt/",
+      "scope": "Section on the vita activa, three activities and political agency",
+      "limit": "Secondary treatment; no adoption of Arendt’s anthropological or political ontology."
+    },
+    {
+      "kind": "source",
+      "locator": "https://www.panarchy.org/illich/conviviality.html",
+      "scope": "Chapter II excerpt on autonomous action, industrial dependence and tool control",
+      "limit": "Selected passages; Illich’s stronger claim about tools working for people is not adopted as a universal technical limit."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/marcuse/",
+      "scope": "Discussion of technics versus technology, including reproduced excerpt of the 1941 essay",
+      "limit": "Secondary interpretation with selected original quotation; no full essay or universal theory of neutrality claimed."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "fca97676c48bc33b5ab0370713d5b0f90ccd3a01",
+  "counterframe": {
+    "rival": "Arendt’s plurality and action, Illich’s convivial tools, Marcuse’s socially organized technology, plus existing portability and procedural justice principles already address much of this distinction.",
+    "steelman": "The strongest existing account can distinguish productive capacity, political economy and the consequences of technical design without a novel vocabulary.",
+    "incumbent_advantage": "Makes the distinction explicit within the book’s engineering demarcation and directs comparison toward justified ends and actual social consequences; no demonstrated superiority.",
+    "discriminator": "Test two equally capable services when the provider withdraws access or rejects a correction; measure usable recovery, portability, independent challenge, and costs without presupposing manual competence.",
+    "verdict": "Clarifies a material distinction; no claim of philosophical priority or empirical superiority.",
+    "stop": "No empirical evidence comparing recovery or exit across arrangements, or new theory of freedom; the necessary level of agency depends on the service and legitimate obligations."
+  }
+}

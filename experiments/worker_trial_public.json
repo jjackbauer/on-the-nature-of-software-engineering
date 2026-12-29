@@ -1,0 +1,24 @@
+[
+  {
+    "outputs": [
+      "settle",
+      "refund"
+    ],
+    "task": "A settlement is eligible only if verified, not disputed, not refunded, and authorized if cross-border or high-value. A refund is eligible only if verified, not disputed, refunded, and authorized if cross-border or high-value."
+  },
+  {
+    "outputs": [
+      "settle",
+      "refund"
+    ],
+    "task": "New policy: the high-value authorization rule now applies only to settlements; cross-border authorization still applies to both. All other obligations remain."
+  },
+  {
+    "outputs": [
+      "settle",
+      "refund",
+      "payout"
+    ],
+    "task": "Add payout eligibility: verified, not disputed, not refunded, authorized, and not high-value. Keep all earlier decisions unchanged."
+  }
+]

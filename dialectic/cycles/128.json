@@ -1,0 +1,29 @@
+{
+  "cycle": "cycle-128",
+  "baseline_commit": "49f2933e3e782fadd432e38cea21043fb4ae2104",
+  "end": "A coherent critique of software engineering, not a collection of disconnected extensions.",
+  "historical_warrant": "Six parts and successive chapter additions were useful while developing distinct arguments.",
+  "intervention": "Reorganize existing chapter sequence into three dependent movements, recast preface and add inferential bridges.",
+  "changed_condition": "The core propositions have matured enough to distinguish the criterion of appraisal, its historical conditions and its application to the institution itself.",
+  "mechanism": "The accumulation of successful extensions obscures dependencies and invites repetition; a single running case exposes the differences among the three dimensions.",
+  "tension": "The book can become less philosophically intelligible as its individual arguments improve.",
+  "competing_tension": "Some distinctions and evidence need room; compression can make claims ambiguous.",
+  "causal_rival": "Reader difficulty could arise from terminology or inadequate exposition rather than part structure.",
+  "retained_obligation": "Retain all sources, chapter identifiers, decisions, historical evidence limits, and empirical counterexamples.",
+  "successor_tension": "A three-part framework could be treated as an untouchable taxonomy rather than a reader-facing organization.",
+  "discriminator": "Compare actual transition and dependency statements, citation and anchor preservation; independent reader comprehension remains to be tested.",
+  "rival": "Existing six-part structure, a conventional topical monograph, mature instrumental design and institutional learning.",
+  "stopping_condition": "Do not add another philosophical framework merely to increase scope; proceed to targeted redundancy removal and stop.",
+  "authority": "Author authorized reconstruction; no normative decisions or inherited gates changed.",
+  "recovery": "Baseline commit and archived preface in notebook; revert chapter changes independently.",
+  "alternatives": {
+    "retain": "Keep six-part topical sequence.",
+    "revise": "Use three movements with stable chapter order and explicit dependency bridges.",
+    "retire": "Replace entire sequence and renumber chapters; reject for now because existing cross-references and evidence dependencies are useful."
+  },
+  "outcome": "revise",
+  "verdict": "Three movements and shared case integrated; improved conceptual organization is an editorial judgment, not reader-study evidence.",
+  "evidence_class": "conceptual",
+  "causal_status": "hypothesis",
+  "evaluator_change": false
+}

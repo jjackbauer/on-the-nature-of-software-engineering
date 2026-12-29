@@ -1,0 +1,3 @@
+# Cycle 003 source notes
+
+2026-12-07. See evidence.json entries 15 and 34–38 for URLs, locators, access limits and claim-level support. Merton's university-hosted reprint and Simon's publisher excerpt were examined; Kerr p. 769 and Campbell reprint p. 35 were also visually checked. Goodhart and Boettger/Greer are abstract-level. Campbell's accessible reprint is 2011, not the original 1979 pagination. The 1976 report and 1975 original Goodhart formulation were not read. No quotations beyond titles used in the new text. The taxonomy and the comparative diagnostic are the manuscript's proposed synthesis. Full text and a wider organizational-literature review are required for publication.

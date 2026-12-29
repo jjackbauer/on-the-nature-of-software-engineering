@@ -1,0 +1,97 @@
+{
+  "id": "cycle-053",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Separate record-only transfer from transfer supported by situated acquisition, and test whether withdrawn premises change dependent recommendations.",
+  "predecessor": "Naur, Polanyi’s tacit knowing and Brandom’s inferential commitments; Wittgensteinian correction already in the manuscript.",
+  "defeat": "If matched successor arms perform equivalently and cope with revised premises, the extra situated resources have not demonstrated marginal benefit for that task.",
+  "roles": [
+    "polanyian",
+    "brandomian",
+    "wittgensteinian"
+  ],
+  "objections": [
+    {
+      "role": "polanyian",
+      "attack": "A record can communicate instructions without transferring the competence to recognize their application; learners contribute practical knowledge.",
+      "disposition": "reformulate",
+      "reason": "Separate record-only transfer, guided practice and live feedback; compare marginal contribution.",
+      "impact": "Do not certify total knowledge transfer from record integrity.",
+      "material": true,
+      "id": "053-a"
+    },
+    {
+      "role": "brandomian",
+      "attack": "A successor can imitate a justification without inheriting the consequences of the commitments it undertakes.",
+      "disposition": "reformulate",
+      "reason": "Require dependent recommendation withdrawal when its sole warrant is defeated, and retention if independent support remains.",
+      "impact": "Evaluate reasoning under premise change, not merely fluent justification.",
+      "material": true,
+      "id": "053-b"
+    },
+    {
+      "role": "wittgensteinian",
+      "attack": "A bookkeeping model of entitlement does not establish participation in the practice that confers meaning.",
+      "disposition": "defend",
+      "reason": "Treat these as bounded task probes, not definitions of conceptual understanding.",
+      "impact": "No general semantic or consciousness claim.",
+      "material": true,
+      "id": "053-c"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "polanyian",
+      "target": "brandomian",
+      "disagreement": "An explicit dependency graph cannot exhaust practical recognition and skilled action.",
+      "disposition": "Separate situated performance from warrant bookkeeping."
+    },
+    {
+      "challenger": "brandomian",
+      "target": "polanyian",
+      "disagreement": "Failure to verbalize expertise does not show that its implications cannot be tested or corrected.",
+      "disposition": "Test consequences without demanding exhaustive verbalization."
+    }
+  ],
+  "progress": {
+    "previous": "Successor transfer and legitimate correction under novel changes.",
+    "consequence": "Ablate records, guided practice and live feedback; distinguish correct retraction from blind propagation when independent support remains.",
+    "rival": "Existing knowledge-transfer and belief-revision protocols",
+    "evidence_class": "specified comparative protocol, not executed",
+    "blocker": "Real transfer experiment with matched systems and independent adjudication."
+  },
+  "dependent_review": {
+    "P12": "Evaluator revision must track unsupported downstream conclusions and independent warrants; no assumption complete explicit representation.",
+    "P13": "Human and computational competence remain bounded and empirically assessable; no moral inference."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "5fa2f0941d764c5b2af7052a6964e3fdef8cd2b38349fb33faa2b0c9fa1b1bf6",
+    "arguments/graph.json": "a71e0274a1152c5b1e8ac596f8ca56a704e0122cef5d5397cd967b2285bb31f6",
+    "manuscript/references.md": "01b25f9294a7ac024696f9bf32e761b1bc11cb40094f742339703466002765ee",
+    "research/evidence.json": "029da56803fd2ff0848dd4c878926c2844763e5bfa30e7469501b71bde779f1a"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manually recorded cross-attacks; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://tacit-knowledge-architecture.com/object/the-tacit-dimension-excerpt/",
+      "scope": "primary_excerpt; Excerpt labelled pp. 4–13, online lines 31–45.",
+      "limit": "Recognition, practical instruction and the contribution of the learner beyond explicit statements; no claim of computational impossibility."
+    },
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1007/s10982-022-09467-5",
+      "scope": "secondary_excerpt; Indexed excerpt, subsection Commitments, Entitlements, and Incompatibility.",
+      "limit": "Secondary account of Brandom’s commitments, entitlement and inferential practice; not a reading of the entire Making It Explicit."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "2ee646d8124027bb2a2fb2b3a1b3522102c86653"
+}

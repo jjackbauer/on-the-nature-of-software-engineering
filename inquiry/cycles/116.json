@@ -1,0 +1,106 @@
+{
+  "id": "cycle-116",
+  "targets": [
+    "P07",
+    "P12"
+  ],
+  "decision": "Treat the means of domain inquiry as an architectural design variable, with revisable representation and independent acceptance.",
+  "predecessor": "P04/P06/P11; cycles 114–115 show query parity and shared-policy error.",
+  "defeat": "Matched trial shows equal or lower total cost and equal or better domain competence for conventional code, or candidate fails recovery or assurance.",
+  "roles": [
+    "pragmatist",
+    "cyberneticist",
+    "marxist",
+    "empiricist"
+  ],
+  "objections": [
+    {
+      "id": "116-1",
+      "role": "pragmatist",
+      "attack": "Maintaining a second model may cost more than querying code directly.",
+      "disposition": "limit",
+      "reason": "Permit one representation or ordinary code; test total lifecycle cost.",
+      "impact": "P07, P12",
+      "material": true
+    },
+    {
+      "id": "116-2",
+      "role": "cyberneticist",
+      "attack": "Agent revision of domain criteria could undermine control.",
+      "disposition": "limit",
+      "reason": "Isolate proposal, external criteria and acceptance; no new operational authority.",
+      "impact": "P07, P12",
+      "material": true
+    },
+    {
+      "id": "116-3",
+      "role": "marxist",
+      "attack": "Access to machine-queryable structures can still be privately controlled; lower costs do not liberate labor.",
+      "disposition": "limit",
+      "reason": "Retain A-008 and measure control and worker outcomes separately.",
+      "impact": "P07, P12",
+      "material": true
+    },
+    {
+      "id": "116-4",
+      "role": "empiricist",
+      "attack": "The experiment contains no human or model participants, so cannot rank actual maintenance arrangements.",
+      "disposition": "limit",
+      "reason": "Make crossed field protocol prospective; no agent superiority claim.",
+      "impact": "P07, P12",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P10": "Access and effective contestation, not ownership prescription.",
+    "P08": "Measure resource use and scarcity migration.",
+    "P11": "No performer privileged; actual successor capacity must be tested.",
+    "P09": "Keep distribution and worker outcomes distinct from efficiency.",
+    "P13": "Historical form of maintenance is contingent, central thesis unchanged."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "d0c308827528f94ff0b7be365561a58b764d93c56ffc7d3705a60d7db57367b8",
+    "manuscript/appendices.md": "655dbfe39131472236f49e76ddab81c09ed6abcd7ad54d9f6a45c555a6ff4b28",
+    "manuscript/preface.md": "b4767b80cec103c113b71891d1ac1921ff9d82499faf8db20dff5d011d835d1e",
+    "arguments/graph.json": "f958bafcbcc5082bfb8073730b0c77e9557660a6c07d42863ecf97de496621f7"
+  },
+  "blockers": [],
+  "review_mode": "Manual same-model adversarial reasoning; no external model runner or independent reviewers.",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/machine_addressable_fixture.py",
+      "scope": "Candidate design and prospective comparison derived from finite fixture and inherited arguments.",
+      "limit": "No field trial, model comparison or measured lifecycle cost; no new authorial commitment."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "ea1e3df0d18e265b53b195321c1684fe2b624fc4",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "cyberneticist",
+      "disagreement": "A representation property and its demonstrated engineering utility are different propositions; the rival must receive equivalent evidence and query access.",
+      "disposition": "Preserve the comparison result and limit the practical claim to the tested mechanism and scope."
+    }
+  ],
+  "progress": {
+    "previous": "P04/P06/P11; cycles 114–115 show query parity and shared-policy error.",
+    "consequence": "Treat the means of domain inquiry as an architectural design variable, with revisable representation and independent acceptance.",
+    "rival": "Mature code analysis, requirements engineering, domain models and independent assurance with equivalent resources.",
+    "evidence_class": "Candidate design and prospective comparison derived from finite fixture and inherited arguments.",
+    "blocker": "No field trial, model comparison or measured lifecycle cost; no new authorial commitment."
+  },
+  "counterframe": {
+    "rival": "Mature code analysis, requirements engineering, domain models and independent assurance with equivalent resources.",
+    "steelman": "Mature centralized policy with explicit requirements, event retention, equivalent queries, independent acceptance and recovery tests; no deliberately weak baseline.",
+    "incumbent_advantage": "Makes explicit which interfaces and representations are available for machine inquiry rather than treating readability as a proxy.",
+    "discriminator": "Matched trial shows equal or lower total cost and equal or better domain competence for conventional code, or candidate fails recovery or assurance.",
+    "verdict": "Architectures should support warranted inquiry and revision, not compulsory human-scale decomposition or compulsory formalization; practical superiority remains open.",
+    "stop": "No field trial, model comparison or measured lifecycle cost; no new authorial commitment."
+  }
+}

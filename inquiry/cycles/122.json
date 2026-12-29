@@ -1,0 +1,106 @@
+{
+  "id": "cycle-122",
+  "targets": [
+    "P06",
+    "P08"
+  ],
+  "decision": "Allocate durable investment to recoverable capacities; include retirement/reconstruction in prospective lifecycle comparison rather than privileging preservation.",
+  "predecessor": "P01 instrumental demarcation; P06 conditional architecture; P08 changing relative costs; cycle 121 reconstructibility.",
+  "defeat": "An independent obligation to preserve historical form, unavailable evidence, unsafe transition, or total successor costs exceeding retention defeats a particular recommendation to replace; a fully mature comparator can reach the same decision.",
+  "roles": [
+    "pragmatist",
+    "cyberneticist",
+    "mind",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "id": "122-1",
+      "role": "pragmatist",
+      "attack": "Replacement analysis and evolutionary design already compare costs and reversibility; no novel arithmetic.",
+      "disposition": "limit",
+      "reason": "Explicitly recognize overlap; derive consequence for preservation as an institutional default, not novelty of the method.",
+      "impact": "P06, P08",
+      "material": true
+    },
+    {
+      "id": "122-2",
+      "role": "cyberneticist",
+      "attack": "A free generator cannot eliminate transition risk or preserve state and unknown obligations.",
+      "disposition": "limit",
+      "reason": "Condition on admissible successors and include transition, assurance, residual liabilities and operations. Free generation can fail the comparison.",
+      "impact": "P06, P08",
+      "material": true
+    },
+    {
+      "id": "122-3",
+      "role": "mind",
+      "attack": "Code may contain unique knowledge that cannot be recovered from documentation.",
+      "disposition": "limit",
+      "reason": "Retirement is contingent on demonstrated preservation of capacities; treat the artifact as a possible irreplaceable evidence carrier.",
+      "impact": "P06, P08",
+      "material": true
+    },
+    {
+      "id": "122-4",
+      "role": "marxist",
+      "attack": "Preserving a valuable historical investment may be economically attractive as a matter of institutional identity even after equivalent alternatives become cheaper.",
+      "disposition": "defend",
+      "reason": "Past expenditure alone cannot justify future spending relative to the same end. Actual remaining value, separate ends and distribution must be counted.",
+      "impact": "P06, P08",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P07": "Prospective inquiry and evaluation costs included; no productivity proxy substituted.",
+    "P09": "Private lifecycle comparison is not a social ranking; address distribution separately.",
+    "P10": "Retireability requires actual decision rights and access, not only technical permission.",
+    "P11": "No species-specific competence or moral-status inference.",
+    "P12": "Recovery and replacement require independent warrants; no compulsory regeneration.",
+    "P13": "Historical necessity is defeasible even for unchanged artifacts; no new normative commitment."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/06.md": "bd668924f9e30f8ccb46f0f093f64e3023e54af8431db680f7967d460e441d24",
+    "manuscript/chapters/08.md": "84dc18783eb0ad5cb5dc831b6d88e41b647030a5931a9781866850fed6e09ba8",
+    "arguments/graph.json": "63ee1fa32e116feff0fd0365b39aacdaaf9cbacdd4aeb2b95675d99818e890c0"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial lenses; no independent review or external worker.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "manuscript/chapters/06.md",
+      "scope": "Conceptual argument and stipulated scalar inequality with three worked cases; no observed comparative data.",
+      "limit": "No evidence of general falling reconstruction costs, measured lifecycle advantage, or priority over replacement analysis; no new external sources."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "875a2c965c4205ad4df3af08046e582a9f36c82f",
+  "cross_attacks": [
+    {
+      "challenger": "cyberneticist",
+      "target": "pragmatist",
+      "disagreement": "Conventional cost models can omit unobserved obligations; standard terminology cannot certify an actual comparison.",
+      "disposition": "Require admissibility before monetary comparison; identify independently binding obligations and preserve uncertain evidence."
+    }
+  ],
+  "progress": {
+    "previous": "P01 instrumental demarcation; P06 conditional architecture; P08 changing relative costs; cycle 121 reconstructibility.",
+    "consequence": "A contingent cost change can make preservation irrational even without code deterioration; retireability is a candidate architectural objective, conditional on binding obligations and full prospective cost.",
+    "rival": "Mature lifecycle costing, incremental evolution, replacement analysis and real-options reasoning.",
+    "evidence_class": "Conceptual argument and stipulated scalar inequality with three worked cases; no observed comparative data.",
+    "blocker": "No evidence of general falling reconstruction costs, measured lifecycle advantage, or priority over replacement analysis; no new external sources."
+  },
+  "counterframe": {
+    "rival": "Mature lifecycle costing, incremental evolution, replacement analysis and real-options reasoning.",
+    "steelman": "A mature organization already compares future costs, migration risks, option value, and actual service continuity; it need not preserve sunk investment.",
+    "incumbent_advantage": "Existing software may be the cheapest, most trustworthy carrier of knowledge and live state.",
+    "discriminator": "An independent obligation to preserve historical form, unavailable evidence, unsafe transition, or total successor costs exceeding retention defeats a particular recommendation to replace; a fully mature comparator can reach the same decision.",
+    "verdict": "A contingent cost change can make preservation irrational even without code deterioration; retireability is a candidate architectural objective, conditional on binding obligations and full prospective cost.",
+    "stop": "No evidence of general falling reconstruction costs, measured lifecycle advantage, or priority over replacement analysis; no new external sources."
+  }
+}

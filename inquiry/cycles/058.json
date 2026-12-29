@@ -1,0 +1,95 @@
+{
+  "id": "cycle-058",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Reject the proposed stronger historical claim that scarcity alone constitutes the identity of the engineer. Keep the narrower anti-exceptionalism argument.",
+  "predecessor": "Abbott, Freidson, Wittgenstein, Marx, Luhmann; inherited unresolved rival comparison.",
+  "defeat": "A longitudinal study that distinguishes capability cost, professional jurisdiction, legal duties and institutional reproduction across settings could support a narrower causal claim.",
+  "roles": [
+    "lakatosian",
+    "luhmannian",
+    "wittgensteinian",
+    "abbottian"
+  ],
+  "objections": [
+    {
+      "role": "lakatosian",
+      "attack": "The new truth table is a consequence of stipulated rules and supplies no excess empirical content.",
+      "disposition": "defer",
+      "reason": "No independent comparative observation; do not upgrade novelty or empirical progress.",
+      "impact": "Require an external case comparison.",
+      "material": true,
+      "id": "058-a"
+    },
+    {
+      "role": "luhmannian",
+      "attack": "Changing scarcity does not alone explain the reproduction of organizational decision premises.",
+      "disposition": "defend",
+      "reason": "The manuscript does not assert scarcity as a sufficient cause; retain conditional historical explanation.",
+      "impact": "Reject monocausal historical narrative.",
+      "material": true,
+      "id": "058-b"
+    },
+    {
+      "role": "wittgensteinian",
+      "attack": "Occupational identity may track varied practices and institutions rather than one scarce capacity.",
+      "disposition": "defend",
+      "reason": "A-007 is analytic demarcation, not lexical essence; no stronger claim added.",
+      "impact": "Keep historical and analytic claims separate.",
+      "material": true,
+      "id": "058-c"
+    },
+    {
+      "role": "abbottian",
+      "attack": "Jurisdiction can persist through technological change because it concerns control of work, not task exclusivity.",
+      "disposition": "defend",
+      "reason": "No prediction of disappearance of profession is warranted.",
+      "impact": "Distinguish task automation from professional displacement.",
+      "material": true,
+      "id": "058-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "abbottian",
+      "target": "luhmannian",
+      "disagreement": "Organizational reproduction does not alone explain settlement of jurisdiction among professions.",
+      "disposition": "Do not collapse levels of analysis."
+    },
+    {
+      "challenger": "lakatosian",
+      "target": "abbottian",
+      "disagreement": "A familiar sociological distinction is not a new explanatory theory merely by applying it to software.",
+      "disposition": "Keep novelty blocker open."
+    }
+  ],
+  "progress": {
+    "previous": "Historical identity is not constitutive of engineering; novelty unresolved.",
+    "consequence": "No expansion: reject monocausal scarcity claim and record rival-relative limits.",
+    "rival": "Sociology of professions plus organizational learning and design science.",
+    "evidence_class": "Internal adversarial argument audit; no empirical corroboration.",
+    "blocker": "No independent comparative evidence or demonstrated rival-relative originality."
+  },
+  "dependent_review": {},
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [
+    "058-a"
+  ],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo5965590.html",
+      "scope": "Publisher description and contents",
+      "limit": "Not a full-text comparison or empirical study."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "41471d5ce1c39f6850996edf1db22e1155b05e93"
+}

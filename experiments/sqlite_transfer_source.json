@@ -1,0 +1,31 @@
+{
+  "sqlite_version": "3.46.1",
+  "context": {
+    "fk": true,
+    "unique": true,
+    "nocase": true,
+    "check": true
+  },
+  "claims": {
+    "foreign_key": true,
+    "exact_unique": true,
+    "case_unique": true,
+    "nonnegative": true
+  },
+  "dependencies": {
+    "foreign_key": [
+      "fk"
+    ],
+    "exact_unique": [
+      "unique"
+    ],
+    "case_unique": [
+      "unique",
+      "nocase"
+    ],
+    "nonnegative": [
+      "check"
+    ]
+  },
+  "probe_count": 4
+}

@@ -1,0 +1,92 @@
+{
+  "id": "cycle-100",
+  "targets": [
+    "P12",
+    "P13"
+  ],
+  "decision": "Separate reflexive principles from implementation detail and preserve adverse findings",
+  "predecessor": "Full presentation of every fixture in the main book",
+  "defeat": "Independent reader identifies lost material premise, unsupported claim, or altered author decision; restore from baseline.",
+  "roles": [
+    "empiricist",
+    "longinoian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "100-a",
+      "role": "empiricist",
+      "attack": "A condensed benchmark may make probe counts sound like measured productivity.",
+      "disposition": "limit",
+      "reason": "Retain counts, errors, metadata, shared oracle and absence of cost measurements. Preserve the documented follow-up caveat and benchmark retirement example.",
+      "impact": "No empirical superiority claim.",
+      "material": true
+    },
+    {
+      "id": "100-b",
+      "role": "longinoian",
+      "attack": "Removing technical details may obscure common evidence dependence.",
+      "disposition": "defend",
+      "reason": "Retain false-premise example and comparison limitations.",
+      "impact": "Independence remains an end-to-end property.",
+      "material": true
+    },
+    {
+      "id": "100-c",
+      "role": "lakatosian",
+      "attack": "A cleaner conclusion could conceal previous defeats.",
+      "disposition": "defend",
+      "reason": "Explicitly retain Experience Factory precedence and B+ equivalence.",
+      "impact": "No priority claim.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "empiricist",
+      "target": "longinoian",
+      "disagreement": "Concision is not sufficient if it conceals a distinct limitation or an adverse result.",
+      "disposition": "Retain the logical qualification in the reader-facing text; archive detailed procedures and preserve the negative result."
+    }
+  ],
+  "progress": {
+    "previous": "The reflexivity chapter interleaves conceptual inferences and detailed fixtures.",
+    "consequence": "Make the inference visible while keeping experimental details accessible in the companion.",
+    "rival": "Full presentation of every fixture in the main book",
+    "evidence_class": "Editorial reconstruction of existing manuscript and recorded evidence; same-model manual review.",
+    "blocker": "No independent reader evaluation or new empirical evidence."
+  },
+  "dependent_review": {},
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "3024c398662f545d6a33b224a74fe11671cbf30cc2b6895c6b1f219b2714be82",
+    "manuscript/research-notebook.md": "68044e01844ce20110335e376e0b588447be0564438c38961d748b1b63808f96",
+    "arguments/graph.json": "2709f37584a6aafa4b6346c60b035ea6e7782b723441ce0e50ae3918e31bda2f",
+    "manuscript/chapters/13.md": "cb93519a42f3d27ef71cac3fa19e53b3d3460871cefd0dda6cd956ef0e3e99f0",
+    "manuscript/order.json": "6c7cc735934583e8e65d7ca134256eb313e8a875fb1c9561bc8af252e87191d4"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial lens passes over frozen source; no independent agent or external runner.",
+  "evidence": [
+    {
+      "kind": "editorial",
+      "locator": "8aef8455f29fa7eb8f451a17563f2eee1446bf70",
+      "scope": "Baseline manuscript and previously recorded source/experiment limitations.",
+      "limit": "No new research, independent assessment, or measured readership effect."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "8aef8455f29fa7eb8f451a17563f2eee1446bf70",
+  "counterframe": {
+    "rival": "Full presentation of every fixture in the main book",
+    "steelman": "Retaining every qualification in the main text maximizes local access to evidence and avoids making readers depend on the supplement.",
+    "incumbent_advantage": "Separates philosophical argument from implementation detail without destroying the latter.",
+    "discriminator": "Compare the retained counts and conditions with the executable records; check that no negative result was removed.",
+    "verdict": "Editorial compression only; existing empirical limits unchanged.",
+    "stop": "Stop before deleting a distinct premise or claim."
+  }
+}

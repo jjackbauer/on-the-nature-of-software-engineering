@@ -1,0 +1,103 @@
+{
+  "id": "cycle-070",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Reject a universal historical law of self-abolition; retain the existing synthesis without further prose.",
+  "predecessor": "Hegel immanent critique; Bhaskar open systems and social reproduction; Whitehead process; strongest composite rival of cycle 067.",
+  "defeat": "A universal assertion is defeated by plausible cases where successful automation creates more independently warranted professional work or preserves justified authority.",
+  "roles": [
+    "hegelian",
+    "bhaskarian",
+    "whiteheadian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "hegelian",
+      "attack": "If the contradiction is internal, the profession must eventually negate itself.",
+      "disposition": "abandon",
+      "reason": "No logical transition establishes a contingent social outcome. The finite countermodel includes increased required professional hours.",
+      "impact": "Withdraw inference from internal tension to inevitable disappearance.",
+      "material": true,
+      "id": "070-a"
+    },
+    {
+      "role": "bhaskarian",
+      "attack": "In open systems, the mechanism may be opposed by other mechanisms; causal history requires independent evidence.",
+      "disposition": "defend",
+      "reason": "P12 now distinguishes endogenous and external demand; the existing synthesis treats its historical sequence as conditional.",
+      "impact": "No additional synthesis prose needed.",
+      "material": true,
+      "id": "070-b"
+    },
+    {
+      "role": "whiteheadian",
+      "attack": "The account may still privilege a stable category of engineering while adopting process language.",
+      "disposition": "limit",
+      "reason": "The author has ratified a criterion of objective-accountable intervention, not a full metaphysics of entities. Distinguish analytic continuity from ontological necessity.",
+      "impact": "No change of ratified commitments.",
+      "material": true,
+      "id": "070-c"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Historical focus does not escape prior Marxian and critical realist accounts of changing conditions of production.",
+      "disposition": "defer",
+      "reason": "A stronger historical rival can absorb the mechanism; no longitudinal comparison or novel corroboration.",
+      "impact": "Retain unresolved originality question.",
+      "material": true,
+      "id": "070-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "bhaskarian",
+      "target": "hegelian",
+      "disagreement": "Logical determination cannot identify what will happen under competing causal powers.",
+      "disposition": "Reject historical inevitability."
+    },
+    {
+      "challenger": "lakatosian",
+      "target": "whiteheadian",
+      "disagreement": "A process description can be a relabeling of an already understood mechanism.",
+      "disposition": "No novelty credited to the vocabulary."
+    }
+  ],
+  "progress": {
+    "previous": "The synthesis proposes a historicity of engineering and refuses a universal history.",
+    "consequence": "No change; explicitly reject the self-abolition prediction as an unsupported inference.",
+    "rival": "Marxian political economy plus critical realism, professional sociology and mature engineering.",
+    "evidence_class": "Conceptual comparison with the cycle-068 constructed countermodel.",
+    "blocker": "No independent historical study or rival-relative advantage."
+  },
+  "dependent_review": {},
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [
+    "070-d"
+  ],
+  "review_mode": "same-model internal role-lens passes; manual counterframe and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/endogenous_conditions_fixture_result.json",
+      "scope": "Contrasting adoption scenarios",
+      "limit": "Logical countermodel to inference, not employment forecast."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "12ac7f30886412de6a47b8dd9786bd40c4e50e43",
+  "counterframe": {
+    "rival": "Historical materialism and critical realist institutional explanation",
+    "steelman": "Can already distinguish changes in productive forces, relations, causal mechanisms and professional jurisdiction.",
+    "incumbent_advantage": "Focuses these on objective-accountability of engineering without human exceptionalism.",
+    "discriminator": "Compare documented longitudinal histories, including cases of role growth and preservation.",
+    "verdict": "No proof of priority or necessary historical outcome.",
+    "stop": "Do not add a universal theory of history; gather historical evidence or retain blocker."
+  }
+}

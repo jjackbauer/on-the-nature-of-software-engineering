@@ -1,0 +1,102 @@
+{
+  "id": "cycle-055",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Do not claim that adding lenses establishes the originality of the synthesis; retain the existing conclusion and unresolved comparison.",
+  "predecessor": "Luhmann, Simon, Merton, Wieringa, Argyris, Feenberg; Lakatos-inspired audit.",
+  "defeat": "A documented comparison showing a practical decision that existing approaches cannot already adequately warrant, with an independently examined case, could justify a stronger claim.",
+  "roles": [
+    "lakatosian",
+    "luhmannian",
+    "pragmatist",
+    "simondonian"
+  ],
+  "objections": [
+    {
+      "role": "lakatosian",
+      "attack": "New language and finite examples do not establish excess empirical content relative to competing programmes.",
+      "disposition": "defer",
+      "reason": "The pilot has specified distinctions but no independent comparative evidence.",
+      "impact": "Block empirical progress and originality certification.",
+      "material": true,
+      "id": "055-a"
+    },
+    {
+      "role": "luhmannian",
+      "attack": "Reproduction through decision premises explains the newly proposed institutional mechanism without a novel ontology.",
+      "disposition": "defend",
+      "reason": "The book offers a diagnostic synthesis, not priority over the mechanism.",
+      "impact": "Retain limited synthesis; no expansion.",
+      "material": true,
+      "id": "055-b"
+    },
+    {
+      "role": "pragmatist",
+      "attack": "Existing design science and organizational learning might already entail every recommended decision.",
+      "disposition": "defer",
+      "reason": "Need explicit rival-by-rival comparison and empirical cases, not another restatement.",
+      "impact": "Retain novelty blocker 046 and current objection.",
+      "material": true,
+      "id": "055-c"
+    },
+    {
+      "role": "simondonian",
+      "attack": "The technical-milieu example remains compatible with conventional lifecycle costing.",
+      "disposition": "defend",
+      "reason": "The example establishes a limited conditional consequence only.",
+      "impact": "Do not assert originality of the model.",
+      "material": true,
+      "id": "055-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "lakatosian",
+      "target": "luhmannian",
+      "disagreement": "An explanatory label is insufficient; ask whether it changes a prediction or comparison.",
+      "disposition": "Keep the empirical claim open."
+    },
+    {
+      "challenger": "pragmatist",
+      "target": "simondonian",
+      "disagreement": "The proposed software consequence could follow from existing lifecycle and revisable-goal approaches.",
+      "disposition": "No extra prose unless a discriminating comparison is found."
+    }
+  ],
+  "progress": {
+    "previous": "Open originality question from cycle 046.",
+    "consequence": "No new text; explicitly withhold novelty and empirical-progress verdict.",
+    "rival": "Combined existing design science, organizational learning, systems theory and lifecycle analysis",
+    "evidence_class": "internal adversarial review; no corroboration",
+    "blocker": "Independent philosophical review and comparative field evidence."
+  },
+  "dependent_review": {},
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [
+    "055-a",
+    "055-c"
+  ],
+  "review_mode": "same-model internal role-lens passes; manually recorded cross-attacks; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/lakatos/",
+      "scope": "Discussion of progress and degeneration, online lines 197–206.",
+      "limit": "Methodological analogy; not external review of the book."
+    },
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1002/sres.2683",
+      "scope": "Section 2, paragraphs on decision communications and organizational structures; online lines 124–145.",
+      "limit": "Existing predecessor, not evidence of comparative superiority."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "3adb85b117a6c8bb27f9c04eb2370b775f355304"
+}

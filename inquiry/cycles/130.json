@@ -1,0 +1,135 @@
+{
+  "id": "cycle-130",
+  "targets": [
+    "P08",
+    "P10"
+  ],
+  "decision": "Canonize as a causal concept and make the supplier case a conditional mechanism, not merely an example.",
+  "predecessor": "Changing conditions can invalidate an engineering practice; a recurring-revenue conflict is an illustrative case.",
+  "defeat": "Same final outcome caused by external intervention; residual independent warrant; no feasible better alternative; terms of reproduction no longer block it.",
+  "roles": [
+    "pragmatist",
+    "marxist",
+    "simondonian",
+    "empiricist",
+    "mind",
+    "brandomian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "130-1",
+      "role": "pragmatist",
+      "attack": "Renaming creative destruction risks redundancy.",
+      "disposition": "reformulate",
+      "reason": "Treat a specific warrant and counterfactual causal mechanism, not every novelty. Reformulate; no priority claim.",
+      "impact": "P08, P10",
+      "material": true
+    },
+    {
+      "id": "130-2",
+      "role": "marxist",
+      "attack": "Incentive mismatch can obscure control of productive means and worker subsistence.",
+      "disposition": "reformulate",
+      "reason": "Trace property, access, authorization and livelihood separately from preference. Integrate material obstruction and distinguish privately rational ends.",
+      "impact": "P08, P10",
+      "material": true
+    },
+    {
+      "id": "130-3",
+      "role": "simondonian",
+      "attack": "A successive problem does not prove a transformed contradiction.",
+      "disposition": "reformulate",
+      "reason": "Distinguish residual warrant, generated constraint, external shock and relocated dependence. Retain conditional mechanism; reject universal sequence.",
+      "impact": "P08, P10",
+      "material": true
+    },
+    {
+      "id": "130-4",
+      "role": "empiricist",
+      "attack": "A review eliminated one defect but may still protect other obligations.",
+      "disposition": "limit",
+      "reason": "Assess warrant per function, not entire procedure. Integrate warrant-specific test.",
+      "impact": "P08, P10",
+      "material": true
+    },
+    {
+      "id": "130-5",
+      "role": "mind",
+      "attack": "Before/after performance is not enough to establish causal attribution.",
+      "disposition": "limit",
+      "reason": "Use a matched counterfactual or historical process evidence. Retain evidence limits.",
+      "impact": "P08, P10",
+      "material": true
+    },
+    {
+      "id": "130-6",
+      "role": "brandomian",
+      "attack": "The previous example repeated the thesis without deriving consequences.",
+      "disposition": "limit",
+      "reason": "State the relation directly: technical solution can exist without social means of realizing it. Integrate shorter decisive statement.",
+      "impact": "P08, P10",
+      "material": true
+    },
+    {
+      "id": "130-7",
+      "role": "lakatosian",
+      "attack": "A new term may create paperwork without discovery.",
+      "disposition": "limit",
+      "reason": "Require a discriminator and allow the old vocabulary to win. Use the successor workflow provisionally.",
+      "impact": "P08, P10",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P11": "Targeted dependency review: Technical agency is separate from moral standing, authority and recovery.",
+    "P09": "Targeted dependency review: A-002/A-008 retained; independent social appraisal and material access.",
+    "P12": "Targeted dependency review: Reflexive inquiry retains independent warrant and retirement option.",
+    "P13": "Targeted dependency review: Conclusion explicitly distinguishes concepts, retained obligations, and evidence classes."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/08.md": "16f7cc3717740faea91fd8babdb06b55388a69463ce36f84c9d2471271afef85",
+    "manuscript/chapters/10.md": "e3ca1a013b32698816636ccb50428a80694a73f28919b67fedd14004217fd660",
+    "manuscript/references.md": "4769af277788254060802d7c31e1a4626cbf50d2d37a3ec3076729da56b50ecc",
+    "research/evidence.json": "7c7a639e87c219bbc2fbbe4e2fc8dd863f8ab058840112fbe81953f3d34ed3e9"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual lenses; grouped integration against shared v0.52 baseline; not independent.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "synthesis/reviews/composite-rival.md",
+      "scope": "Constructed mature-rival comparison; see source notes and phase record.",
+      "limit": "Constructed cases and selected source passages, not observed causal history. No prevalence claim."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "35fea108576989b33887efc59358aa7a886a55f3",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "Renaming creative destruction risks redundancy.; materialist alternative: Trace property, access, authorization and livelihood separately from preference.",
+      "disposition": "Composite can match all judgments. The contribution is an explicit relation between causal warrant defeat and power; exclusive explanatory superiority rejected."
+    }
+  ],
+  "progress": {
+    "previous": "Changing conditions can invalidate an engineering practice; a recurring-revenue conflict is an illustrative case.",
+    "consequence": "Separates causal origin, technical obsolescence, and institutional obstruction; yields different explanations for equal product retirements. Rejects inference from chronology to occupational extinction.",
+    "rival": "Schumpeterian innovation, lifecycle decision analysis, principal-agent theory, Marxian political economy and institutional learning combined.",
+    "evidence_class": "Conceptual argument; not independent empirical evidence",
+    "blocker": "External process evidence and comparative scholarship needed to establish additional explanatory power."
+  },
+  "counterframe": {
+    "rival": "Schumpeterian innovation, lifecycle decision analysis, principal-agent theory, Marxian political economy and institutional learning combined.",
+    "steelman": "Composite can match all judgments. The contribution is an explicit relation between causal warrant defeat and power; exclusive explanatory superiority rejected.",
+    "incumbent_advantage": "Mature existing theory and conventional practices can address the same cases without extra vocabulary or procedures.",
+    "discriminator": "Same final outcome caused by external intervention; residual independent warrant; no feasible better alternative; terms of reproduction no longer block it.",
+    "verdict": "Separates causal origin, technical obsolescence, and institutional obstruction; yields different explanations for equal product retirements. Rejects inference from chronology to occupational extinction.",
+    "stop": "External process evidence and comparative scholarship needed to establish additional explanatory power."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "cycle": "cycle-123",
+  "baseline_commit": "a103661f8a4d86b7cda393f0250d195ec1b48eee",
+  "consequences": [
+    {
+      "id": "C123-1",
+      "targets": [
+        "P09",
+        "P10",
+        "P13"
+      ],
+      "frozen": "If implementation becomes relatively replaceable, control of the productive capacity to reconstruct and authorize substitutes remains a separate political-economic question; preserving an avoidable exit barrier for revenue does not make that barrier an engineering necessity.",
+      "premises": "A-008 appropriation distinction; P09 social appraisal and effective access; P10 production closure and decision rights; P13 historical defeasibility; cycle 122 comparative lifecycle costs.",
+      "decision": "Assess actual control of replacement capacity and authorize consideration of retirement; distinguish justified continuing service from avoidable enforced dependence.",
+      "rival": "Mature switching-cost economics, contract governance, commons arrangements, lifecycle decision analysis, and the existing Hirschman/Illich/Marx lenses.",
+      "defeat": "Continuing charges may fund necessary work, scarce resources or risk; an exit barrier may be proportionate to binding duties, legitimate contracts or shared infrastructure. Actual substitute must satisfy independent obligations and be accessible. No inference of universal lock-in or zero price.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "Reduced cost of software production does not distribute the capacity to replace it. When a dependence is avoidable at proportionate cost, preserving it solely for private revenue is not a necessity of engineering relative to the customer's independent end; it is a conflict of ends requiring political-economic judgment.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Cheap implementation does not entail low price, shared access, or any particular ownership regime. The owner of scarce generation and assurance inputs may gain power.",
+          "reason": "Keep appropriation independent; name the material capacity and distinguish price, use and cost; no new ownership doctrine."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Switching-cost analysis and mature procurement already distinguish value-adding services from avoidable lock-in. Contractual commitment may enable specialized investment.",
+          "reason": "Explicit overlap; include independently warranted contracts and continuing services. Claim connection to defeasibility of means, not novel economics."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A nominal alternative may not restore state, observability, authority or actual service; an open format alone does not prove exit.",
+          "reason": "Require actual exercisable recovery and substitution under continuing obligations; compare proportionate costs and authority."
+        },
+        {
+          "kind": "resistance",
+          "disposition": "defend",
+          "attack": "An institution or team can value the identity of an implementation and regard replacement as a loss of identity.",
+          "reason": "Recognize genuine cultural or preservation purposes separately; attachment alone cannot establish technical necessity for a stipulated service end."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/09.md",
+          "text": "A firm can make the production of software cheap without making the capacity to dispense with its software available to others."
+        },
+        {
+          "path": "manuscript/chapters/10.md",
+          "text": "The decision to retain a system is a decision to continue an intervention."
+        },
+        {
+          "path": "manuscript/chapters/13.md",
+          "text": "This changes the object of maintenance without changing the object of responsibility."
+        }
+      ]
+    },
+    {
+      "id": "C123-2",
+      "targets": [
+        "P09",
+        "P13"
+      ],
+      "frozen": "If code becomes cheap to produce, software prices and economic dependence must disappear.",
+      "premises": "Counterproposal extending cycle 122 beyond its comparative cost claim.",
+      "decision": "Do not infer market price, social access, or supplier independence from cheaper implementation.",
+      "rival": "Scarce complements, ongoing service costs and exclusive control over essential evidence.",
+      "defeat": "A service with inexpensive generated code but scarce authoritative data or exclusive authorization still supports priced access and dependence.",
+      "evidence_class": "conceptual",
+      "outcome": "rejected",
+      "final_claim": "The unconditional disappearance of software prices and dependence does not follow.",
+      "objections": [
+        {
+          "kind": "refutation",
+          "disposition": "abandon",
+          "attack": "A necessary scarce complement can sustain exclusion even with zero reproduction cost of code.",
+          "reason": "The premise concerns a single production input, not the total capacity or the market relation."
+        }
+      ],
+      "anchors": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Cycles 114–116 — Machine-addressable inquiry | v0.45-research
+
+Baseline v0.44 (`f599fd2`), branch `research-machine-addressable-domain`. Operating contract, constitution, alignment decisions via packets, gates, graph, cycle 113 retrospective and relevant chapter sections consulted. Baseline structural, inquiry and consequence checks passed. All eight authorial decisions unchanged. Targeted dependency review, not a full reread.
+
+## Cycle 114: interrogate the domain rather than inspect only source text
+
+Frozen protocol committed before first execution (`experiments/machine_addressable_protocol.md`). Stipulated settlement approval policy, six Boolean observations, 64 states, two policy versions, 384 directed single-variable counterfactual queries per version. Recursive artifact evaluator, bottom-up set evaluator and mature centralized conventional Python all return 64/64 correct for both versions. Two decisions change across versions; high-value sensitivity changes from 2 to 6 directed flips, authorization from 6 to 10. Mature conventional code yields identical query results; no exclusive DSL benefit. A regression demonstrates that a variable mentioned in a tautology need not affect its truth. Chapter 4 and Appendix A.22 integrate the bounded result. A machine-queryable domain interface is a candidate architectural capacity, not a new universal notation or demonstrated agent advantage.
+
+## Cycle 115: portability is not independent warrant
+
+Four deliberate faults in V2: bypass dispute (7 wrong approvals), bypass cross-border (1 wrong approval), stale refund rule (2 wrong rejections), overbroad refund rule (2 wrong approvals). Recursive and set evaluators agree on all 64 cases for every fault. Equivalent conventional policy faults produce the same wrong decisions. A separately written imperative oracle evaluates the stipulated rules, but was constructed in the same research session, not by independent domain experts. The successor uses a different evaluation algorithm on the same serialized artifact; no actual provider loss, independent social review or model participant. Chapters 6 and 11 distinguish execution recovery, external domain warrant and successor competence. Fault parity is preserved.
+
+## Cycle 116: architectural research program
+
+Chapter 12 and Appendix B.3 propose an architecture separating observations/provenance, authorized obligations, queryable relations, executable projections, independently grounded acceptance, and controlled deployment. The representation is revisable by proposal; authorization is not. Conventional code with equivalent analysis can satisfy the same obligations. Compare conventional, fixed machine-addressable and revisable machine-addressable representations crossed with performer type where feasible. Hold evidence, budgets, obligations, recovery and acceptance standards fixed. Include held-out policy changes, common-origin errors, provider withdrawal and control of access. Record lifecycle costs and worker outcomes separately. Reject mandatory duplication, universal DSL, actual agent-superiority and full domain-understanding claims. This is a prospective design, not an executed comparative architecture trial.
+
+## Review and stopping decision
+
+Manual same-model adversarial lenses and cross-attacks were recorded; no independent reviewer or external agent runner. Scope objections retain mature rivals, separate formal agreement from correspondence, and preserve A-008. No new external literature, sources or normative commitments. The fixture was executed and regression tested, but no empirical maintainer trial or measured cost. The next discriminating study requires independently authored domain obligations and held-out changes, real distinct maintainer arrangements and measured cost/recovery. Stop rather than present synthetic results as a performance comparison. G2–G8 and publication approval remain outstanding.

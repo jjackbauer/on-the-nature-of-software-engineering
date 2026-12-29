@@ -1,0 +1,131 @@
+{
+  "id": "cycle-106",
+  "targets": [
+    "P04",
+    "P05",
+    "P06",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13"
+  ],
+  "decision": "Separate the philosophical argument, experimental demonstration and contingent institutional implementation; redistribute productive-power arguments to the political-economic part.",
+  "predecessor": "v0.38 reconstruction and the author’s explicit request for organic balance and experimental appendices.",
+  "defeat": "A relocated section is required to understand the main inference; negative evidence or ratified limits are lost; or the new narrative merely disguises length.",
+  "roles": [
+    "marxist",
+    "empiricist",
+    "nietzschean",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "106-1",
+      "role": "marxist",
+      "attack": "Removing the factory as a standalone subject could detach productive capacity from the relations organizing it.",
+      "disposition": "reformulate",
+      "reason": "Move the institutional arguments about conception, jurisdiction, exit and agency to chapter 10, which now follows the political economy chapter.",
+      "impact": "Production organization is a philosophical subject; the factory remains a contingent application.",
+      "material": true
+    },
+    {
+      "id": "106-2",
+      "role": "empiricist",
+      "attack": "Relocating experiments can hide unfavorable outcomes and create an unsupported appearance of generality.",
+      "disposition": "limit",
+      "reason": "Retain the central result and empirical qualification where inference depends on it, including incomplete dependency and source audit errors, shared oracle and identical mature comparator. Detailed results are in Appendix A.",
+      "impact": "No new empirical claim; preserve negative evidence and raw results.",
+      "material": true
+    },
+    {
+      "id": "106-3",
+      "role": "nietzschean",
+      "attack": "A shorter account of the human performer could reduce nonhuman standing to technical capability or erase the unresolved refusal case.",
+      "disposition": "defend",
+      "reason": "Retain the direct moral-standing, precaution, perspectivism and refusal argument; move institutional power and experimental detail instead.",
+      "impact": "No change to eight decisions.",
+      "material": true
+    },
+    {
+      "id": "106-4",
+      "role": "lakatosian",
+      "attack": "Moving text to an appendix can disguise unchanged total length or simulate conceptual progress.",
+      "disposition": "limit",
+      "reason": "Report main argument and appendix counts separately. Remove redundant passages only where the remaining argument retains the distinction.",
+      "impact": "Editorial gain only; no novelty, empirical or independent review claim.",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P07": "Reviewed the unchanged governing proposition against the redistribution; dependencies and substantive commitments remain unchanged."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "arguments/graph.json": "7fc12fc3aa732b8b4e256f2b0c18e6c2c26c65be71b8e69261e8bba1414a934e",
+    "manuscript/chapters/04.md": "4e12b4930cb1e79a68ef77fa7273bc0345868a45c4e2451cef3fdb78ec573bc6",
+    "manuscript/chapters/05.md": "866a9c8aee09fbad0659be3d4790a836339c97fa8fa38cc7ddd4bb774f0ef4c3",
+    "manuscript/chapters/06.md": "e681c7268f9e16922cacf7fd89219c7f01b41876c74c682978eb5f8181db84b3",
+    "manuscript/chapters/08.md": "92e235f514c667da3b87b9b38972245252905e05db2c27c3cee127072e716066",
+    "manuscript/chapters/09.md": "cc3529450e150d7c9de40fe971d3ca20d7686b0db029d85ae681d70feefd2728",
+    "manuscript/chapters/10.md": "b5954adea82311c42fffdbf5c2859dcab9cb01f98ab075ab400edb3be5a42879",
+    "manuscript/chapters/11.md": "793d61a0de99f11a0799ca27b31fd4ad4c2b9674646f9b8ce17edd59489021dc",
+    "manuscript/chapters/12.md": "7785e6c0af87a33e91e5f1373947758855e32210ccbdaa271ac6e01b6644e3e3",
+    "manuscript/chapters/13.md": "6ca1ee8c62fbd80385377353f814be2b5cc3902285f710d71759c45df8d45203",
+    "manuscript/order.json": "409c107c22ed2be09f4ba9272f27c03a6bd999180113be316038944a23adc519",
+    "manuscript/preface.md": "2454ebf4f6d7a981d381c096198ce9e7bc84e402cdb7570643dcf829b9750066",
+    "manuscript/research-notebook.md": "f82707a7b66c65c49f2b1aef135adb6942ffbf899c512e94e7ac6ad8f0c09d7c",
+    "manuscript/appendices.md": "68434c96eced48958385b83f3ae6ada77e10c53bd0e4bf425d643fbcb2e9b370"
+  },
+  "blockers": [],
+  "review_mode": "same-model manual editorial adversarial review; four lenses, no independent runner",
+  "evidence": [
+    {
+      "kind": "text",
+      "locator": "manuscript/appendices.md",
+      "scope": "relocated previously documented examples, limitations and proposed studies",
+      "limit": "not a new empirical result"
+    },
+    {
+      "kind": "text",
+      "locator": "inquiry/retrospective-106.md",
+      "scope": "editorial comparison and allocation rationale",
+      "limit": "reader comprehension not independently measured"
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "1991b23",
+  "cross_attacks": [
+    {
+      "challenger": "empiricist",
+      "target": "lakatosian",
+      "disagreement": "A leaner main argument is not necessarily an evidentially adequate one.",
+      "disposition": "Keep decisive empirical qualifications in the main text and detailed procedures in appendices."
+    },
+    {
+      "challenger": "marxist",
+      "target": "nietzschean",
+      "disagreement": "Removing professional identity from technical demarcation does not settle who holds productive power.",
+      "disposition": "Separate the institutional and moral inquiries without subordinating either."
+    }
+  ],
+  "progress": {
+    "previous": "Chapters 11 and 12 combine several distinct argumentative and methodological functions.",
+    "consequence": "Chapter 10 gains institutional argument; 11 focuses on competence and standing; 12 on reflexivity; optional methods and detailed demonstrations move to appendices.",
+    "rival": "Keep the complete methodological and philosophical material in the same linear sequence.",
+    "evidence_class": "Textual restructuring and deterministic regressions only.",
+    "blocker": "Independent reader comparison and field trials remain outstanding."
+  },
+  "counterframe": {
+    "rival": "Retain 13 chapters with an integral interleaving of evidence and philosophical exposition, or merge short chapters solely to match lengths.",
+    "steelman": "Keeping evidence adjacent prevents unsupported abstraction; merges can reduce interruption.",
+    "incumbent_advantage": "Selective relocation keeps the central inference and adverse outcomes visible while preserving detailed results for audit.",
+    "discriminator": "Readers should reconstruct the argument without opening the appendix and recover the evidence and limits when needed.",
+    "verdict": "Adopt the selective relocation. Keep short chapters where their argumentative role is distinct; no uniform length target.",
+    "stop": "No further restructuring justified solely by length. Test with independent readers."
+  }
+}

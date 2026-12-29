@@ -1,0 +1,98 @@
+{
+  "id": "cycle-087",
+  "targets": [
+    "P09"
+  ],
+  "decision": "Distinguish useful capacity from its historically remunerated form through the general intellect.",
+  "predecessor": "Marx’s own account of fixed capital, social cooperation and disposable time; existing software economics and institutional critique.",
+  "defeat": "No independent labor-market evidence or theory-of-value resolution; no priority established.",
+  "roles": [
+    "marxist",
+    "bhaskarian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "marxist",
+      "attack": "Reducing general intellect to a model or knowledge base erases its social genesis and its relation to fixed capital.",
+      "disposition": "reformulate",
+      "reason": "Locate the concept in productive power embodied in machinery and social cooperation; use software as application, not identification.",
+      "impact": "Trace upstream and continuing social labor.",
+      "material": true,
+      "id": "087-a"
+    },
+    {
+      "role": "bhaskarian",
+      "attack": "Less direct labor per task does not identify aggregate employment, profitability or an inevitable historical transition.",
+      "disposition": "limit",
+      "reason": "Use a conditional example of one unchanged obligation, with alternative contracts; no deterministic prediction.",
+      "impact": "Separate observed technical change from economic mechanisms.",
+      "material": true,
+      "id": "087-b"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Marx already articulates the contradiction; no novel theory of value or historical priority is demonstrated.",
+      "disposition": "defer",
+      "reason": "Retain explicit antecedent; investigate whether the engineering diagnosis improves decisions beyond existing political economy.",
+      "impact": "No priority or superiority claim.",
+      "material": true,
+      "id": "087-c"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "bhaskarian",
+      "target": "marxist",
+      "disagreement": "A historically grounded contradiction is not a causal estimate of employment or a theorem about the disappearance of exchange value.",
+      "disposition": "Restrict the example to demonstrably preserved service capacity and a changed remuneration form."
+    }
+  ],
+  "progress": {
+    "previous": "Social appraisal includes broader costs, distribution and possible nonhuman claims, with independently credible moral uncertainty warranting proportionate precaution. Separate the technical form of software from its contractual and revenue form; a change of price or contract may alter institutional incentives without changing the operation performed. Distinguish savings in purchased skill, total engineering cost, maintenance of competence and social distribution; industrial displacement does not certify improvement. Distinguish the technical reduction in total necessary work for a specified service from the social appropriation of that reduction in time, income and authority. The mode of production mediates distributional harm; a specific artifact may still contribute causally through its design or costs.",
+    "consequence": "Distinguish useful capacity from its historically remunerated form through the general intellect.",
+    "rival": "Marx’s own account of fixed capital, social cooperation and disposable time; existing software economics and institutional critique.",
+    "evidence_class": "Selected source passages or abstracts; same-model manual role-lens review",
+    "blocker": "No independent labor-market evidence or theory-of-value resolution; no priority established."
+  },
+  "dependent_review": {
+    "P10": "Craft comparison must preserve useful capacity and distinguish lost revenue from lost service; no new empirical finding.",
+    "P11": "Knowledge embodiment is not competence transfer by itself; existing recovery and authorization tests stand.",
+    "P12": "Reflexivity includes remuneration incentives without changing acceptance authority.",
+    "P13": "The historical synthesis is consistent with A-008; no prediction of collapse or comprehensive economic doctrine."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/09.md": "976aab79c727e16f84f5ef525dcbf06ee15ce0a49100e91d926ecc0f46b39e99",
+    "arguments/graph.json": "6d7a427304a4c411ee29a400580da1258ca813b59c09a39ba9c907cb82c85f2c",
+    "manuscript/references.md": "d3a078bb01135aaf5df4042450485e2c55b9924a5d6e208bf58531204e4a534d",
+    "research/evidence.json": "e428e4a5dbb77e4bad9bf6649edbdaa5e411a6bc8611b55004c4f84c7771526d",
+    "research/source-notes/cycle-087.md": "d3dcf75cececa735471c6344f74fd140eb904ab5b36aaf94c35fd002f289f09a"
+  },
+  "blockers": [
+    "087-c"
+  ],
+  "review_mode": "Same-model manual adversarial and cross-attack passes using proposition packets, chapter, graph, source extracts and prior records; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://www.marxists.org/archive/marx/works/1857/grundrisse/ch14.htm",
+      "scope": "Chapter 14 in online arrangement, paragraphs on direct labor, general intellect and disposable time",
+      "limit": "Distinguishes socially developed productive powers from direct labor time; the manuscript does not treat this draft as a proof of an inevitable collapse or settle disputes over Marx’s theory of value."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "3c8f6769b687552ff41de7211313ca84dbefa4df",
+  "counterframe": {
+    "rival": "Marx’s own account of fixed capital, social cooperation and disposable time; existing software economics and institutional critique.",
+    "steelman": "The Marxian account already distinguishes the development of productive capacity from the value relation; contract economics explains incentives to retain billable work.",
+    "incumbent_advantage": "Explicitly links the distinction to the engineering institution and its warranted ends; incremental advantage not demonstrated.",
+    "discriminator": "Compare matched service obligations and total resource costs under hour-based versus outcome-based contracts, including verification, demand and income effects.",
+    "verdict": "Clarification and actionable diagnostic; no priority or comparative superiority established.",
+    "stop": "No independent labor-market evidence or theory-of-value resolution; no priority established."
+  }
+}

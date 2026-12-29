@@ -1,0 +1,57 @@
+{
+  "cycle": "cycle-124",
+  "baseline_commit": "d50cedf3c3c2a7fdf7c60da44e7c8b013ac65765",
+  "consequences": [
+    {
+      "id": "C124-1",
+      "targets": [
+        "P09",
+        "P10"
+      ],
+      "frozen": "Two arrangements can deliver the same warranted service at the same current cost while leaving radically different future productive capacities to the recipient; ownership of the product cannot settle the comparison.",
+      "premises": "P09 social appropriation and common-capacity reproduction; P10 effective access; cycles 121–123 recoverability and substitution.",
+      "decision": "Appraise procurement over both current service and future independently exercisable capacity; compare shared provision and separate acquisition rather than requiring universal self-sufficiency.",
+      "rival": "Mature total-cost-of-ownership and make-or-buy analysis, switching-cost governance, capability and commons approaches.",
+      "defeat": "If the alleged alternative cannot meet binding obligations, cost comparison is invalid; if capacity is irrelevant to foreseeable needs or disproportionately costly, transfer need not be purchased; if common provision imposes larger costs or exclusive veto, its claimed advantage fails.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "A product transaction can deliver equivalent present service while redistributing the ability to produce its successor; evaluate that second result, including feasible shared access, rather than treating possession or initial price as sufficient.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Cheaper exit is a private benefit; shared provision can transfer burdens or concentrate authority.",
+          "reason": "Separate social distribution and financing from private cost; common institution is a candidate, not a guaranteed emancipation."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A competent procurement team already performs lifecycle and exit analysis; an extra transfer obligation may be wasteful.",
+          "reason": "No novelty claimed for arithmetic; probability reversal explicitly shows when transfer does not pay. The contribution is its place in the philosophical critique of the product as end."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A nominal replacement may lack the state or observations needed to operate.",
+          "reason": "Require a viable warranted alternative and independently exercisable evidence; binding exit duties enter admissibility."
+        },
+        {
+          "kind": "resistance",
+          "disposition": "defend",
+          "attack": "Possessing the actual implementation may be preferred as a matter of confidence even when access to an alternative capacity is established.",
+          "reason": "Confidence alone does not establish technical superiority; justified operational confidence and cultural ends remain relevant."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/09.md",
+          "text": "A software transaction has at least two results:"
+        },
+        {
+          "path": "manuscript/chapters/09.md",
+          "text": "The abundance of products does not establish the abundance of productive power."
+        }
+      ]
+    }
+  ]
+}

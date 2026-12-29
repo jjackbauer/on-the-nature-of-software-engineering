@@ -1,0 +1,71 @@
+{
+  "id": "cycle-046",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Do not market the synthesis as an unprecedented philosophy without a stronger literature comparison.",
+  "predecessor": "Wieringa goal-oriented design, Argyris double-loop learning, Naur theory building and Feenberg critical theory; inherited comparison and limited publisher access.",
+  "defeat": "A predecessor or synthesis already entails the same institutional tests at the same scope; no discriminating decision remains.",
+  "roles": [
+    "pragmatist",
+    "marxist",
+    "nietzschean"
+  ],
+  "objections": [
+    {
+      "id": "046-a",
+      "role": "pragmatist",
+      "attack": "An institution combining design science and double-loop learning might satisfy all proposed tests without adopting the book’s vocabulary.",
+      "disposition": "defer",
+      "reason": "This is a genuine unresolved novelty objection; the present source access cannot establish irreplaceability.",
+      "impact": "No claim of originality beyond proposed synthesis.",
+      "material": true
+    },
+    {
+      "id": "046-b",
+      "role": "marxist",
+      "attack": "The proposed ability to reject tasks has no force if ownership determines what success means.",
+      "disposition": "defend",
+      "reason": "The existing text already distinguishes declared objectives, authority and distributive conflict; a further paragraph would repeat the premise.",
+      "impact": "No change.",
+      "material": true
+    },
+    {
+      "id": "046-c",
+      "role": "nietzschean",
+      "attack": "A new label is not a new philosophy; genealogy may explain the historical profession without determining normative legitimacy.",
+      "disposition": "defend",
+      "reason": "The existing synthesis explicitly separates historical explanation and moral legitimacy.",
+      "impact": "No new doctrine or prose.",
+      "material": true
+    }
+  ],
+  "dependent_review": {},
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [
+    "046-a",
+    "External scholarly comparison and independent review"
+  ],
+  "review_mode": "same-model internal role-lens passes; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://link.springer.com/book/10.1007/978-3-662-43839-8",
+      "scope": "publisher overview",
+      "limit": "Cannot settle overlap or priority."
+    },
+    {
+      "kind": "source",
+      "locator": "https://www.sciencedirect.com/science/article/pii/0165607485900328",
+      "scope": "publisher abstract",
+      "limit": "Cannot settle comprehensive philosophical novelty."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "8497bf85150a9c753a17c6c8857ca6af490f2cb6"
+}

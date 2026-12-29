@@ -1,0 +1,84 @@
+{
+  "id": "cycle-047",
+  "targets": [
+    "P03"
+  ],
+  "decision": "Distinguish ordinary classification from the analytic condition of objective-accountability; retain A-007.",
+  "predecessor": "Wittgenstein PI §§65–67, later method; selected excerpts and SEP.",
+  "defeat": "A consequential objective-accountability judgment cannot be made by the criterion, or the criterion excludes warranted action solely because its warrant is inherited.",
+  "roles": [
+    "wittgensteinian",
+    "pragmatist",
+    "mind"
+  ],
+  "objections": [
+    {
+      "id": "047-a",
+      "role": "wittgensteinian",
+      "attack": "The same noun covers heterogeneous practices; the book mistakes a proposed definition for an essence.",
+      "disposition": "limit",
+      "reason": "Explicitly delimit analytic demarcation; retain the independently identifiable objective as ratified.",
+      "impact": "No lexical exclusion of ordinary professional practice.",
+      "material": true
+    },
+    {
+      "id": "047-b",
+      "role": "pragmatist",
+      "attack": "A definition with no discriminating practical consequence is an idle stipulation.",
+      "disposition": "defend",
+      "reason": "The independent criterion exposes retrospective certification regardless of label.",
+      "impact": "Require counterevidence rather than title.",
+      "material": true
+    },
+    {
+      "id": "047-c",
+      "role": "mind",
+      "attack": "Routine repair can be engineering without a new explicit investigation.",
+      "disposition": "reformulate",
+      "reason": "Warrants can be inherited; application under changed conditions requires relevant warrant.",
+      "impact": "Do not demand fresh inquiry in every routine case.",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P04": "Warranted understanding remains an evaluative requirement of instrumental work, not a definition of every activity called programming.",
+    "P05": "Diagnosis of method displacement relies on an independently identifiable end, not on excluding practices from the ordinary term engineering.",
+    "P06": "Proportionate warrant can be inherited; no universal demand for new experiments for routine practice.",
+    "P07": "Instrumental progress remains assessed against an identifiable end; ordinary descriptions of progress are not being regulated.",
+    "P08": "Lifecycle comparison unchanged; material costs are not linguistic conventions alone.",
+    "P09": "Social legitimacy remains separate from both technical success and ordinary professional classification.",
+    "P10": "Production closure is a diagnosis at the problem-level decision boundary, not a linguistic test of whether a department deserves its name.",
+    "P11": "Anti-exceptionalism concerns the capacity to satisfy the analytic criterion, not proof of every ordinary use of engineer for machines.",
+    "P12": "Reflexive review evaluates warrants for practices; the criterion does not itself authorize rule revision.",
+    "P13": "Read the synthesis as a proposed criterion of objective-accountable engineering rather than a discovered invariant essence."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/03.md": "bd8b24872906445b7ac8685895e6012054066ec5bf6e2785a5a28efc861d081c",
+    "arguments/graph.json": "b286ea032b5a6d92856e8d1bfc3a2e5195285d676c8e9e2dde1b67904fe910b8",
+    "research/evidence.json": "ffa543893c1671773e14ddb3beafd1e0a07ddb06bff3fdba74c5b36c515de7b9",
+    "manuscript/references.md": "848483750a4b447abec16682e70dfdfc9b8c260a3fb15667ee5df2cf69f69076"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://investigatingwittgenstein.observablehq.cloud/investigating-wittgenstein/investigations",
+      "scope": "selected excerpts, compilation items 33–39 corresponding to PI §§65–67, 199–202, 206",
+      "limit": "Excerpt compilation, not full critical edition; no attribution of the book’s engineering extension to Wittgenstein."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/wittgenstein/",
+      "scope": "secondary overview §§3.3–3.7, including discussions of PI §§43, 65–67, 109, 201–202, 241–242",
+      "limit": "Interpretive overview; competing readings exist, no exhaustive exegesis."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "70ac08f9cc349938dfd9a59fc81201b3009887b9"
+}

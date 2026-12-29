@@ -1,0 +1,11 @@
+# Validation — v0.56 (working draft)
+
+- Baseline 2855d5a; branch research-productive-demand. Baseline and final `book`, `inquiry`, `consequence`, `dialectic`, `synthesis` checks passed (13 chapters, 13 propositions, 190 sources, 97 inquiry records, 20 consequence records, 4 dialectic records, 4 synthesis records). One historical anchor was accidentally removed by editing and restored before the final checks. No checker weakened. Authorial constitution and decisions unchanged.
+- Test rerun: synthesis 9 tests, process exit 0; consequence 7 and dialectic 9 reported OK but process timed out (exit 124). Other unit suites and structural corruption regression timed out before completion. This is not a complete clean regression run. No test or experiment implementation changed.
+- Markdown build succeeded. Original PDF build timed out; PDF status recorded separately if a subsequent build completes.
+- Main text (preface and 13 chapters, whitespace words): 42,260 -> 42,467 (+207, +0.49%). Ch. 8: 3,316 -> 2,979; Ch. 9: 4,957 -> 5,151; Ch. 10: 4,963 -> 5,227; Ch. 12: 3,279 -> 3,360; Ch. 13: 985 -> 990. Targeted compression reduced repeated resource/factory discussion but did not produce net compression. No complete manuscript reread. Baseline retained in Git.
+- Internal same-model analysis, selected Marx primary passages and transportation publisher abstract. No independent reviewer, new live model study, measured software elasticity, or complete historical evidence of obstruction. No publication certification. Bounded integration, not a demonstrated plateau.
+
+## Sequential retry and rendered release
+- Sequential retry completed with process exit 0: inquiry 29, consequence 7, dialectic 9, synthesis 9, conceptual agency 6, machine addressable 4, reconstruction 9, worker trial 7 = 80 unit tests. Cumulative-factory suite remained incomplete (exit 124). Structural corruption command printed all four cases as rejected, but exited 124; record the output, not a clean command completion. Raw initial and retry logs preserved. No implementation changes.
+- Original combined PDF command timed out; separate Pandoc-to-LaTeX and two XeLaTeX passes each completed. PDF 145 pages, 6.8 × 9.6 inches. Sampled cover and pages 51, 62, 82, 98, 108, 145 rendered and inspected; no obvious clipping or overlap. Not a comprehensive proofread.

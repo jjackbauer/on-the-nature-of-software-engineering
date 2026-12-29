@@ -1,0 +1,98 @@
+{
+  "id": "cycle-114",
+  "targets": [
+    "P04"
+  ],
+  "decision": "Make domain relations queryable rather than treating source readability as the sole interface to maintenance.",
+  "predecessor": "P04/P11 and cycle 111: retained distinctions are necessary but do not themselves establish practical knowledge.",
+  "defeat": "A conventional implementation exposes the same queries or the cost of an additional representation exceeds its benefit.",
+  "roles": [
+    "pragmatist",
+    "wittgensteinian",
+    "empiricist"
+  ],
+  "objections": [
+    {
+      "id": "114-1",
+      "role": "pragmatist",
+      "attack": "A centralized function can be queried as a black box; the DSL is not necessary.",
+      "disposition": "limit",
+      "reason": "Retain the interface criterion and report exact parity.",
+      "impact": "P04",
+      "material": true
+    },
+    {
+      "id": "114-2",
+      "role": "wittgensteinian",
+      "attack": "A queryable formalism may fail to correspond to business usage; syntactic mention is not semantic dependence.",
+      "disposition": "limit",
+      "reason": "Keep external obligation table and the counterexample to syntactic relevance.",
+      "impact": "P04",
+      "material": true
+    },
+    {
+      "id": "114-3",
+      "role": "empiricist",
+      "attack": "Exhaustive finite query counts do not estimate agent competence or cost.",
+      "disposition": "limit",
+      "reason": "Restrict the conclusion to a constructed discriminator.",
+      "impact": "P04",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P05": "No mandated notation or process; familiar methods may satisfy the criterion.",
+    "P13": "Contingent necessity of historical practices remains the axis.",
+    "P09": "No distribution conclusion.",
+    "P07": "Query availability does not establish cost savings.",
+    "P11": "Query access is not successor competence; cycle 115 tests separation.",
+    "P10": "No claim of new institutional form or closure prevalence.",
+    "P12": "Inquiry interface is a candidate mechanism, not deployment authority.",
+    "P08": "Compute and storage scarcity remain.",
+    "P06": "Queries expose conditional properties, not external validity."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/04.md": "e95f54dd1b99997f6cf9a579a486ef3169a261467e38713fadff46e3162821e8",
+    "manuscript/appendices.md": "ac37e30c6309ee37c83f0ede7fb71dfa8421beabad80a40a4a7ee3c45c7abb9d",
+    "arguments/graph.json": "9ed761c4dac8387d6666d1f2cf0237578f9ffb72711bd27a2db51e1d741cd94e"
+  },
+  "blockers": [],
+  "review_mode": "Manual same-model adversarial reasoning; no external model runner or independent reviewers.",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/machine_addressable_fixture.py",
+      "scope": "Exhaustive deterministic finite policy fixture: 64 states, two versions, 384 directed flips per version; parity.",
+      "limit": "No empirical model trial or timing; external correspondence is stipulated."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "f986c06249bff2329e0b1891e283d610f5fc6400",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "wittgensteinian",
+      "disagreement": "A representation property and its demonstrated engineering utility are different propositions; the rival must receive equivalent evidence and query access.",
+      "disposition": "Preserve the comparison result and limit the practical claim to the tested mechanism and scope."
+    }
+  ],
+  "progress": {
+    "previous": "P04/P11 and cycle 111: retained distinctions are necessary but do not themselves establish practical knowledge.",
+    "consequence": "Make domain relations queryable rather than treating source readability as the sole interface to maintenance.",
+    "rival": "Mature centralized domain policy with executable queries.",
+    "evidence_class": "Exhaustive deterministic finite policy fixture: 64 states, two versions, 384 directed flips per version; parity.",
+    "blocker": "No empirical model trial or timing; external correspondence is stipulated."
+  },
+  "counterframe": {
+    "rival": "Mature centralized domain policy with executable queries.",
+    "steelman": "Mature centralized policy with explicit requirements, event retention, equivalent queries, independent acceptance and recovery tests; no deliberately weak baseline.",
+    "incumbent_advantage": "Makes explicit which interfaces and representations are available for machine inquiry rather than treating readability as a proxy.",
+    "discriminator": "A conventional implementation exposes the same queries or the cost of an additional representation exceeds its benefit.",
+    "verdict": "Machine-addressable domain inquiry is an architectural capacity, not a special advantage of a notation; the finite conventional rival matches it.",
+    "stop": "No empirical model trial or timing; external correspondence is stipulated."
+  }
+}

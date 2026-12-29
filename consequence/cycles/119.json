@@ -1,0 +1,46 @@
+{
+  "cycle": "cycle-119",
+  "baseline_commit": "52485a7c5ba496bb268a98efbde0d7eef29aef07",
+  "consequences": [
+    {
+      "id": "C119-1",
+      "targets": [
+        "P12"
+      ],
+      "frozen": "Representational freedom may permit useful conceptual compression but compression alone does not establish economical maintenance.",
+      "premises": "Cycle 118 matches mature conventional retention; actual model comparisons remain prospective.",
+      "decision": "Add a frozen-case worker trial and retain the mixed artifact counts without claiming superiority; enable external model adapters.",
+      "rival": "Mature conventional code with shared concepts, independent evidence and equivalent retention; restricted flat arm is not that comparator.",
+      "defeat": "Any accepted wrong decision, oracle mutation, claim of independent worker performance or identification of syntactic counts with costs defeats the relevant claim.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "The same-session pilot passed 448 comparisons in each arm; fewer cumulative expression nodes coexisted with more named-root changes and slightly more bytes. Treat this as feasibility and a counterexample to equating artifact metrics, not evidence of comparative agent productivity.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "The flat expression arm excludes ordinary shared functions and is weaker than mature conventional code.",
+          "reason": "Retain only a bounded representation comparison; require an additional mature conventional arm for a superiority claim."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Both proposals and oracle originate in one model context; counts of nodes and bytes are not actual costs.",
+          "reason": "Disclose non-independent same-session pilot, retain all counts and no model performance inference."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A local adapter could access oracle files and provider token settings may not be enforced.",
+          "reason": "Packet separation is not isolation; require external worker boundary and provider usage records for live claims."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/12.md",
+          "text": "The freedom to change a conceptual instrument is not an obligation to change it."
+        }
+      ]
+    }
+  ]
+}

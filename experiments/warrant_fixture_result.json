@@ -1,0 +1,9 @@
+{
+  "traces": 720,
+  "no_prior_verification": 360,
+  "fresh_warrant": 144,
+  "stale_warrant": 216,
+  "boolean_false_admissions": 216,
+  "bound_false_admissions": 0,
+  "bound_false_rejections": 0
+}

@@ -1,0 +1,134 @@
+{
+  "id": "cycle-107",
+  "targets": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P06",
+    "P11",
+    "P12",
+    "P13"
+  ],
+  "decision": "Allocate primary argumentative homes; remove repeated proofs and keep necessary local consequences.",
+  "predecessor": "v0.39 cycle 106 structural reconstruction.",
+  "defeat": "A removed passage is a unique premise, material limitation, source attribution, or needed transition.",
+  "roles": [
+    "wittgensteinian",
+    "marxist",
+    "nietzschean",
+    "empiricist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "107-1",
+      "role": "wittgensteinian",
+      "attack": "Removal can hide criteria and make demarcation stipulative.",
+      "disposition": "limit",
+      "reason": "Keep Chapter 3 demarcation limits and Chapter 4 recovery examples.",
+      "impact": "Chapter 11 uses rather than repeats the criterion.",
+      "material": true
+    },
+    {
+      "id": "107-2",
+      "role": "marxist",
+      "attack": "A compressed historical argument may confuse labor displacement with technical redundancy.",
+      "disposition": "defend",
+      "reason": "Leave Chapters 8–10 intact and retain distinction between transfer and elimination in Chapter 13.",
+      "impact": "Political economy remains independently grounded.",
+      "material": true
+    },
+    {
+      "id": "107-3",
+      "role": "nietzschean",
+      "attack": "The loss of repeated moral qualifications can collapse standing into technical ability.",
+      "disposition": "limit",
+      "reason": "Retain the full ethical argument in 11 and institutional consequence in 12.",
+      "impact": "A-004–A-006 preserved.",
+      "material": true
+    },
+    {
+      "id": "107-4",
+      "role": "empiricist",
+      "attack": "Removing duplicated passages can obscure negative evidence.",
+      "disposition": "defend",
+      "reason": "Preserve explicit SQLite comparator, errors, oracle dependence and costs; unchanged appendices.",
+      "impact": "No new comparative claim.",
+      "material": true
+    },
+    {
+      "id": "107-5",
+      "role": "lakatosian",
+      "attack": "Reduced prose is not progress against a rival philosophical framework.",
+      "disposition": "limit",
+      "reason": "Classify as editorial ablation and retain the mature rival.",
+      "impact": "Independent reader test remains outstanding.",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P05": "Reviewed argument ownership and unchanged primary claim; no proposition or dependency modification.",
+    "P07": "Reviewed argument ownership and unchanged primary claim; no proposition or dependency modification.",
+    "P08": "Reviewed argument ownership and unchanged primary claim; no proposition or dependency modification.",
+    "P09": "Reviewed argument ownership and unchanged primary claim; no proposition or dependency modification.",
+    "P10": "Reviewed argument ownership and unchanged primary claim; no proposition or dependency modification."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/01.md": "75f803da29cc9f280a96185369429b10065fb0f3cd01440338f15accc71144c6",
+    "manuscript/chapters/02.md": "c94d5702262fd11309cca9f1200f574cb9f54aea43e1b3e1c53675cce74cb93d",
+    "manuscript/chapters/03.md": "7b5aec4dea15f5532f9e615d0f3dda9d4ed2f15360e4d903d2da25a3bb8bcdb2",
+    "manuscript/chapters/04.md": "2767059d79fe3161ff31693e9af1c0334b15d9fbad4028a741ad4207854d873d",
+    "manuscript/chapters/06.md": "f7213ba2511f1a39fcb80318e513aa4fde5d57db5e97f121d4e57cc9b960f492",
+    "manuscript/chapters/11.md": "cd75a670fa3c1e0167f811c9de37f98f0568940052871fa282bbc1595d35aed7",
+    "manuscript/chapters/12.md": "0305e6dbe03c3ae10a06e787770a7cc0e90d34e7c11f2fa421f3f2f1c1bc12e0",
+    "manuscript/chapters/13.md": "fcee7e766441441883e63e293becc3b26d0715ae71b92f7a2ca156dd479b6ae1",
+    "manuscript/preface.md": "07ce0eaf4023b708e98cc1f0971109edd46dc733d20a7b8d4851b178e8deb604",
+    "manuscript/research-notebook.md": "30bb830c782c917221ea91fe552553b6068983457757aca2ae69913fbf47a754"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual textual ablation; five lenses, no independent runner",
+  "evidence": [
+    {
+      "kind": "text",
+      "locator": "inquiry/retrospective-107.md",
+      "scope": "Textual comparison and argument ownership map",
+      "limit": "No independent comprehension or novel empirical evidence"
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "0e9f6d52547d6a1fe2d88984d31240f5950f939a",
+  "cross_attacks": [
+    {
+      "challenger": "empiricist",
+      "target": "lakatosian",
+      "disagreement": "Economical exposition must not hide evidentiary defects.",
+      "disposition": "Keep local negative results and appendix evidence."
+    },
+    {
+      "challenger": "marxist",
+      "target": "nietzschean",
+      "disagreement": "Moral standing and political control require separate reasoning.",
+      "disposition": "Keep primary arguments in chapters 9–11 and distinct applications."
+    }
+  ],
+  "progress": {
+    "previous": "Repeated demarcation, transfer example, ethics and conclusion.",
+    "consequence": "Primary argument homes and shorter applications.",
+    "rival": "Standalone chapter defenses or radical merger.",
+    "evidence_class": "Textual comparison only",
+    "blocker": "Independent reader reconstruction not tested."
+  },
+  "counterframe": {
+    "rival": "Merge chapters or keep each self-contained.",
+    "steelman": "Merging can reduce structural breaks; repetition enables standalone reading.",
+    "incumbent_advantage": "Cumulative reasoning with local consequential limits.",
+    "discriminator": "Reader reconstructs thesis and locates grounds without re-proving each premise.",
+    "verdict": "Bounded ablation; no forced merger.",
+    "stop": "Test with independent readers before further large deletion."
+  }
+}

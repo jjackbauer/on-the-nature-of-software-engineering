@@ -1,0 +1,119 @@
+{
+  "id": "cycle-089",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Distinguish distribution of knowledge representations from effective engineering powers.",
+  "predecessor": "Knowledge commons, capability approach, existing portability and distributed-competence research; OSI is a technical precedent.",
+  "defeat": "No empirical provider withdrawal study, cost estimates, new property doctrine or priority claim.",
+  "roles": [
+    "polanyian",
+    "simondonian",
+    "longinoian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "polanyian",
+      "attack": "The ability to obtain or modify representations does not establish the tacit competence to apply them.",
+      "disposition": "reformulate",
+      "reason": "Retain tests of recovery under unfamiliar domain change, not merely availability.",
+      "impact": "Assess actual successor capacity.",
+      "material": true,
+      "id": "089-a"
+    },
+    {
+      "role": "simondonian",
+      "attack": "The artifact depends on its associated milieu: processors, infrastructure and complementary technical conditions are not optional.",
+      "disposition": "defend",
+      "reason": "The revised diagnostic explicitly tests material execution and domain evidence separately.",
+      "impact": "Do not confuse a legal permission with operational autonomy.",
+      "material": true,
+      "id": "089-b"
+    },
+    {
+      "role": "longinoian",
+      "attack": "An independently operable model may still depend on an authority able to withhold decisive evidence.",
+      "disposition": "limit",
+      "reason": "Require effective correction authority and evidence access, proportionate to the obligation.",
+      "impact": "Avoid blanket insistence on every user reproducing a system.",
+      "material": true,
+      "id": "089-c"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Knowledge commons, capability theory, portability and the existing transfer protocol already imply the test.",
+      "disposition": "defer",
+      "reason": "Use explicit precedents and leave independent comparative advantage unresolved.",
+      "impact": "No claim of new property theory or originality.",
+      "material": true,
+      "id": "089-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "longinoian",
+      "target": "polanyian",
+      "disagreement": "Recovery may fail for institutional reasons despite sufficient practical competence; conversely permission does not supply competence.",
+      "disposition": "Distinguish legal, material, epistemic and jurisdictional conditions in the test."
+    }
+  ],
+  "progress": {
+    "previous": "Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Compare industrialization not only by task substitution but by the actual allocation of problem formulation, inquiry, evidence and judgment; labor-process theory supplies a direct predecessor. Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival. Distinguish freedom from obligatory execution from effective access, exit, recovery and contestation. Evaluate loss of agency as an institutional and design consequence, not as an intrinsic result of labor-saving capacity.",
+    "consequence": "Distinguish distribution of knowledge representations from effective engineering powers.",
+    "rival": "Knowledge commons, capability approach, existing portability and distributed-competence research; OSI is a technical precedent.",
+    "evidence_class": "Selected source passages or abstracts; same-model manual role-lens review",
+    "blocker": "No empirical provider withdrawal study, cost estimates, new property doctrine or priority claim."
+  },
+  "dependent_review": {
+    "P12": "Preserve independent access to evidence across evaluator changes; no relaxation of gates or authority.",
+    "P13": "The distinction is compatible with the post-anthropocentric and political-economic synthesis; no new moral-status claim."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "be37600bc8ca86664c119b8e83e54a003d16caf7c5fcb4b7033b75e2c9262863",
+    "arguments/graph.json": "0e84a8db49b6f8a688ae278ffa729ed82d3eb9d4f0cf34a3ebb4dd560c14ec26",
+    "manuscript/references.md": "d4b7f3871dd0a4fc4203b7c6529c4662e54ff3c8dc39b2afc3b030e680c82428",
+    "research/evidence.json": "e527d75a6146fccad0e7cd4156315262c9640aadccec042af9dbca27d42880dc",
+    "research/source-notes/cycle-089.md": "d8e19cf3e8fce59e1cb92ab5cdbb8c99fe52e32057216d9c195a0e1cc41b351b",
+    "manuscript/preface.md": "c2ac71730cffce345da8e30f8a1753ce494102e2f0f04bc412f039f8381f2590"
+  },
+  "blockers": [
+    "089-d"
+  ],
+  "review_mode": "Same-model manual adversarial and cross-attack passes using proposition packets, chapter, graph, source extracts and prior records; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://mitpress.mit.edu/9780262516037/understanding-knowledge-as-a-commons/",
+      "scope": "Publisher description of digital access, restrictions and governance",
+      "limit": "Knowledge-commons research precedes the proposed diagnostic; no general claim that one property regime is optimal."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/capability-approach/",
+      "scope": "Section 2.4, conversion factors and the relationship of resources to effective capabilities",
+      "limit": "Sen-inspired capability approach distinguishes resources from real opportunities; the book does not adopt a complete capability theory or transfer human moral categories to machines."
+    },
+    {
+      "kind": "source",
+      "locator": "https://opensource.org/ai/open-source-ai-definition",
+      "scope": "Preferred form for modification; data information, code, parameters and open-source models and weights",
+      "limit": "The definition calls for information about training data, code and parameters; it does not require all raw data to be distributable or establish actual affordability or competence."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "77e16e1bf5e93a6e5740b789dd31fdc137c32440",
+  "counterframe": {
+    "rival": "Knowledge commons, capability approach, existing portability and distributed-competence research; OSI is a technical precedent.",
+    "steelman": "A mature engineering institution can distinguish access, infrastructure, transfer and governance through existing methods; the book adds an explicit link to social appraisal, not proven superiority.",
+    "incumbent_advantage": "Explicitly links the distinction to the engineering institution and its warranted ends; incremental advantage not demonstrated.",
+    "discriminator": "Compare matched arrangements on withdrawal, changed terms and changed domain cases; record which conditions fail, total cost and whether recovery is required.",
+    "verdict": "Clarification and actionable diagnostic; no priority or comparative superiority established.",
+    "stop": "No empirical provider withdrawal study, cost estimates, new property doctrine or priority claim."
+  }
+}

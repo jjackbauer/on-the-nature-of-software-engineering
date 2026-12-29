@@ -1,0 +1,51 @@
+{
+  "nature": "synthetic uniform-price enumeration, not a market estimate or welfare ranking",
+  "assumptions": {
+    "willingness_to_pay": [
+      10,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "marginal_cost": 1,
+    "fixed_cost": 10,
+    "prices": "integer 1\u201310; a grant is a transfer with financing costs omitted; capacity known; fixed costs already committed in this decision; identical quality; no external effects"
+  },
+  "results": {
+    "profit_max_capacity_10": {
+      "price": 6,
+      "served": 5,
+      "unserved": 5,
+      "idle_capacity": 5,
+      "balance": 15
+    },
+    "coverage_cost_recovery_capacity_10": {
+      "price": 3,
+      "served": 8,
+      "unserved": 2,
+      "idle_capacity": 2,
+      "balance": 6
+    },
+    "coverage_grant_10_capacity_10": {
+      "price": 1,
+      "served": 10,
+      "unserved": 0,
+      "idle_capacity": 0,
+      "balance": 0
+    },
+    "coverage_grant_10_capacity_3": {
+      "price": 1,
+      "served": 3,
+      "unserved": 7,
+      "idle_capacity": 0,
+      "balance": 0
+    }
+  },
+  "interpretation": "different objectives change coverage at fixed technical capacity; real physical limits and financing remain distinct; no claim that maximum coverage is always socially superior"
+}

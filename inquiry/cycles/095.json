@@ -1,0 +1,89 @@
+{
+  "id": "cycle-095",
+  "targets": [
+    "P12"
+  ],
+  "decision": "Reject mandatory centralization or universal elimination of duplicated inquiry; retain independent inquiry when its evidential contribution warrants its cost.",
+  "predecessor": "Experience Factory, independent verification and distributed knowledge.",
+  "defeat": "No measured marginal value of independent replication or proof that a particular sharing topology is preferable.",
+  "roles": [
+    "cyberneticist",
+    "longinoian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "cyberneticist",
+      "attack": "Central learning can amplify stale observations and overload correction channels.",
+      "disposition": "defend",
+      "reason": "Existing common dependency and local applicability arguments already address this.",
+      "impact": "No mandatory shared repository.",
+      "material": true,
+      "id": "095-a"
+    },
+    {
+      "role": "longinoian",
+      "attack": "Independently constituted evidence can justify duplicated work even when the original finding was correct.",
+      "disposition": "defend",
+      "reason": "Cycle 094 explicitly distinguishes repeated conclusion from independent confirmation.",
+      "impact": "Preserve independent reproduction when justified.",
+      "material": true,
+      "id": "095-b"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Another paragraph defending a conditional thesis would be a degenerative editorial repair.",
+      "disposition": "defer",
+      "reason": "Further progress needs a real comparison, not another caveat.",
+      "impact": "Retain open field protocol and stop text expansion.",
+      "material": true,
+      "id": "095-c"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "longinoian",
+      "target": "cyberneticist",
+      "disagreement": "A decentralized store can still share an erroneous upstream premise; topology does not establish epistemic independence.",
+      "disposition": "Preserve independent evidence by origin and challengeability rather than node count."
+    }
+  ],
+  "progress": {
+    "previous": "Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators. Compare peer and hierarchical production by integration, evidence, maintenance and actual authority; shared method contributions require independent warrants. Compare shared and independent inquiry on full problem-to-warrant cost and shared-origin failure, against established Experience Factory practice; distinguish local applicability from source validity.",
+    "consequence": "Reject mandatory centralization or universal elimination of duplicated inquiry; retain independent inquiry when its evidential contribution warrants its cost.",
+    "rival": "Experience Factory, independent verification and distributed knowledge.",
+    "evidence_class": "Selected documentary evidence and same-model reasoning; finite fixture only where explicitly identified.",
+    "blocker": "No measured marginal value of independent replication or proof that a particular sharing topology is preferable."
+  },
+  "dependent_review": {
+    "P13": "No new authorial commitment or authority; applicability, independent acceptance and social appraisal remain necessary. No welfare ranking or prediction follows."
+  },
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [
+    "095-c"
+  ],
+  "review_mode": "Same-model manual role-lens and cross-attack passes using proposition packets; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/learning_reuse_fixture_result.json",
+      "scope": "Common-source false premise contrast",
+      "limit": "Perfect detection and cost assumptions; no claim of actual risk or optimal repetition."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "db6a0f216a187301ea08fd2189085ed86a610196",
+  "counterframe": {
+    "rival": "Experience Factory, independent verification and distributed knowledge.",
+    "steelman": "A mature shared experience system and independent assurance can choose selective repetition without new philosophy.",
+    "incumbent_advantage": "No additional claim beyond cycles 093–094.",
+    "discriminator": "Measure common-source error detection and costs in the prospective held-out comparison.",
+    "verdict": "No change; reject universal inference.",
+    "stop": "No measured marginal value of independent replication or proof that a particular sharing topology is preferable."
+  }
+}

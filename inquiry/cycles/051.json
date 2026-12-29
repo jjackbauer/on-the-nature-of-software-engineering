@@ -1,0 +1,114 @@
+{
+  "id": "cycle-051",
+  "targets": [
+    "P05"
+  ],
+  "decision": "Audit the transition from an accepted no-build decision to the premises of later decisions, not just a single approval.",
+  "predecessor": "Luhmann’s decision premises; Foucault’s examination; existing Kerr and Merton accounts.",
+  "defeat": "If downstream allocation and recognition are independent of artifact output, the proposed reproductive mechanism does not occur; if a separate binding obligation explains the allocation, displacement is not established.",
+  "roles": [
+    "luhmannian",
+    "foucauldian",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "role": "luhmannian",
+      "attack": "A one-time exception may not alter the organizational premises through which subsequent decisions reproduce the original restriction.",
+      "disposition": "reformulate",
+      "reason": "Add a longitudinal diagnostic; permission in one decision and premise for later allocation are different things.",
+      "impact": "Inspect resource and authority renewal after accepted alternatives.",
+      "material": true,
+      "id": "051-a"
+    },
+    {
+      "role": "foucauldian",
+      "attack": "A permission to contest can coexist with disciplinary classification of the dissenter as deficient.",
+      "disposition": "limit",
+      "reason": "Recognition and contestability require evidence; do not infer hidden motives from the metric.",
+      "impact": "Inspect how evaluations affect eligibility and whether they can be challenged.",
+      "material": true,
+      "id": "051-b"
+    },
+    {
+      "role": "marxist",
+      "attack": "Organizational self-reproduction can be explained by ownership and material interests; operational closure is not sufficient causal explanation.",
+      "disposition": "defend",
+      "reason": "Distinguish causal accounts from a test of the decision boundary. No competing explanation is ruled out.",
+      "impact": "Compare ownership, incentives and decision rules before claiming a mechanism.",
+      "material": true,
+      "id": "051-c"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "marxist",
+      "target": "luhmannian",
+      "disagreement": "A sequence of decisions describes how reproduction occurs but does not establish whose material interest governs it.",
+      "disposition": "Retain distinct causal questions; inspect resource allocation."
+    },
+    {
+      "challenger": "luhmannian",
+      "target": "foucauldian",
+      "disagreement": "The classification of a dissenter need not affect further decisions; identify a consequential decision premise.",
+      "disposition": "Require traced consequences, not a label."
+    }
+  ],
+  "progress": {
+    "previous": "Single decision boundary admits or excludes a warranted alternative.",
+    "consequence": "A formally accepted outcome can still be penalized in subsequent allocation; audit longitudinal recognition and resources.",
+    "rival": "Kerr reward mismatch plus decision-premise theory",
+    "evidence_class": "finite constructed counterexample; not empirical corroboration",
+    "blocker": "Originality relative to organizational theory and observed prevalence untested."
+  },
+  "dependent_review": {
+    "P07": "Measurement must include downstream credit and resource allocation; a recorded closure is not sufficient.",
+    "P08": "The costs of subsequent decisions belong to lifecycle appraisal; no scalar resource ranking.",
+    "P09": "If allocation realizes a different material interest, identify the political conflict; no new welfare criterion.",
+    "P10": "A one-time exception is insufficient evidence that production closure is removed at the relevant recurring boundary.",
+    "P11": "No inference from organizational decision recurrence to machine personhood or social autopoiesis.",
+    "P12": "Changing acceptance rules without changing downstream premises can leave the institution unchanged.",
+    "P13": "The synthesis now distinguishes formal permission from durable institutional recognition."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/05.md": "ace2395a18f8737348840890648c9a7432ed26d45d9c3f4e944747ff9497f778",
+    "arguments/graph.json": "d1f5f6fb4698cf970aefbced07f645c29a02bebade5c7368afd5969bf16e70ad",
+    "manuscript/references.md": "2353644fda97b21967e6605ef729fbe4551ddff9843991a3f27952f0f6f23f2c",
+    "research/evidence.json": "25db39606b10d8a3974d485b12c162a4551503b1e2e269b0ed1ab5a4e12a3d4a"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manually recorded cross-attacks; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1017/9781108560672.008",
+      "scope": "metadata; Cambridge chapter landing page and contents, chapter 7.",
+      "limit": "Chapter on decision premises; content not accessed here. Read alongside secondary exposition [91]."
+    },
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1002/sres.2683",
+      "scope": "secondary_selected_passages; Section 2, paragraphs on decision communications and organizational structures; online lines 124–145.",
+      "limit": "Explains decision communications and decisions becoming premises of future decisions; does not establish machine social autopoiesis."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/foucault/",
+      "scope": "secondary_selected_passages; Discussion of Discipline and Punish, online lines 129–139.",
+      "limit": "Discipline through observation, normalization and examination; application to software assurance is ours."
+    },
+    {
+      "kind": "fixture",
+      "locator": "experiments/decision_premises_fixture_result.json",
+      "scope": "All eight binary combinations of stipulated decision premises.",
+      "limit": "Constructed rules; no prevalence or causal identification."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "65e9a1282ca5a632f07ad751247e4741edcb6d3f"
+}

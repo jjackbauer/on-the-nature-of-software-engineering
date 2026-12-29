@@ -1,0 +1,101 @@
+{
+  "id": "cycle-092",
+  "targets": [
+    "P12"
+  ],
+  "decision": "Compare peer and hierarchical production by integration, evidence, maintenance and actual authority; shared method contributions require independent warrants.",
+  "predecessor": "Benkler’s commons-based peer production, existing modularity and organizational learning.",
+  "defeat": "No evidence that peer or agentic arrangements are generally superior.",
+  "roles": [
+    "cyberneticist",
+    "longinoian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "092-a",
+      "role": "cyberneticist",
+      "attack": "Distributed generation can overload integration and assurance; more producers do not imply more usable knowledge.",
+      "disposition": "reformulate",
+      "reason": "Make integrated warranted capacity and full costs the object of comparison.",
+      "impact": "No throughput claim based on candidates.",
+      "material": true
+    },
+    {
+      "id": "092-b",
+      "role": "longinoian",
+      "attack": "The integration authority can exclude justified criticism even if code is shared.",
+      "disposition": "defend",
+      "reason": "Preserve consequential challenge and independently established criteria.",
+      "impact": "Assess admission of evidence, not merely participation.",
+      "material": true
+    },
+    {
+      "id": "092-c",
+      "role": "lakatosian",
+      "attack": "Benkler and mature modular engineering already address integration costs; reflexivity has precedents.",
+      "disposition": "defer",
+      "reason": "No artificial novelty claim and no synthetic fixture to pretend proof.",
+      "impact": "Comparative advantage remains open.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "longinoian",
+      "target": "cyberneticist",
+      "disagreement": "Efficient integration may still censor adverse evidence; inefficient coordination is not the only failure mode.",
+      "disposition": "Distinguish technical integration from institutional authority."
+    }
+  ],
+  "progress": {
+    "previous": "Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators.",
+    "consequence": "Compare peer and hierarchical production by integration, evidence, maintenance and actual authority; shared method contributions require independent warrants.",
+    "rival": "Benkler’s commons-based peer production, existing modularity and organizational learning.",
+    "evidence_class": "Selected primary documents, historical reproduction and author abstract; same-model role passes",
+    "blocker": "No evidence that peer or agentic arrangements are generally superior."
+  },
+  "dependent_review": {
+    "P13": "No change to authorized ends, social appraisal or moral standing; peer production is an alternative, not a mandated institutional form."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "c7478274c31c2f59ea445530c1a4c08190d687457a9310746d84ea50bbe59a64",
+    "arguments/graph.json": "f3954df0623318f2a7b56763d967fa38144cea6b403178665e7c16ce683b128e",
+    "manuscript/references.md": "7a9f3a51f8d039455f66e93fc62da170239b02001a6a16d8cbddf91d64d9c061",
+    "research/evidence.json": "f4a40a5d6f431ec635afd1f3b841e77b47701666d0de05f49d86d0ad185a0391",
+    "research/source-notes/cycle-092.md": "248c6c8d38a9b4a01d6e7970522e66fb54a55f9167dba93a29b1276f7ebf9a5a"
+  },
+  "blockers": [
+    "092-c"
+  ],
+  "review_mode": "Same-model manual adversarial and cross-attack passes using proposition packets, chapter, graph, source extracts and prior records; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://dash.harvard.edu/entities/publication/73120378-c0ba-6bd4-e053-0100007fdf3b",
+      "scope": "Harvard repository abstract on commons-based peer production and integration costs.",
+      "limit": "Third mode of organizing information production alongside markets and managerial hierarchies; no claim that peer production is always cheaper."
+    },
+    {
+      "kind": "source",
+      "locator": "https://cyber.harvard.edu/wealth_of_networks/Sentence-sliced_Text_Chapter_4",
+      "scope": "Chapter 4, pp. 100–101 and discussion of social sharing, integration and quality control.",
+      "limit": "Modularity, granularity and integration affect feasibility; no prediction for contemporary autonomous software agents."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "7a37a4640b52d98a5dc86d20715fbd2d2daf26b9",
+  "counterframe": {
+    "rival": "Benkler’s commons-based peer production, existing modularity and organizational learning.",
+    "steelman": "Peer coordination plus mature independent assurance and modular design already addresses most proposed mechanisms.",
+    "incumbent_advantage": "Connects the institutional allocation of knowledge and its reproduction to objective-accountable engineering; incremental explanatory superiority not established.",
+    "discriminator": "Compare matched peer and hierarchical arrangements for warranted novel-domain changes, adverse evidence uptake, total integration cost and sustained recovery.",
+    "verdict": "Specific application to engineering reflexivity; no comparative field trial.",
+    "stop": "No evidence that peer or agentic arrangements are generally superior."
+  }
+}

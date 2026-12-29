@@ -1,0 +1,118 @@
+{
+  "id": "cycle-080",
+  "targets": [
+    "P12"
+  ],
+  "decision": "Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators.",
+  "predecessor": "Mature technology adoption, model-driven development and lifecycle-cost analysis already provide these evaluation dimensions.",
+  "defeat": "a general explanation of non-adoption or empirical superiority of contemporary agentic factories",
+  "roles": [
+    "kuhnian",
+    "luhmannian",
+    "empiricist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "080-a",
+      "role": "kuhnian",
+      "attack": "The claim that previous abstractions failed ignores success within their intended domains.",
+      "disposition": "abandon",
+      "reason": "Explicitly reject the blanket historical failure narrative.",
+      "impact": "Treat mature MDE as comparator.",
+      "material": true
+    },
+    {
+      "id": "080-b",
+      "role": "luhmannian",
+      "attack": "Owning a tool is not the same as incorporating it into decision-making.",
+      "disposition": "reformulate",
+      "reason": "Distinguish procurement, routine use and warranted institutional effect.",
+      "impact": "Evaluate the actual practice.",
+      "material": true
+    },
+    {
+      "id": "080-c",
+      "role": "empiricist",
+      "attack": "Selected organizational cases do not establish success rates or causal mechanisms.",
+      "disposition": "limit",
+      "reason": "Report what authors observed and mark selection and abstract-only access.",
+      "impact": "No causal or prevalence estimates.",
+      "material": true
+    },
+    {
+      "id": "080-d",
+      "role": "lakatosian",
+      "attack": "A whole-lifecycle cost test is standard engineering evaluation.",
+      "disposition": "defer",
+      "reason": "Require rival-relative evaluation instead of claiming a new metric.",
+      "impact": "Originality unresolved.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "empiricist",
+      "target": "kuhnian",
+      "disagreement": "Positive selected cases rebut universal failure but do not identify the conditions sufficient for success.",
+      "disposition": "Keep comparison bounded and collect cases of non-adoption."
+    }
+  ],
+  "progress": {
+    "previous": "P12 assessed evaluator change and inquiry but lacked direct contrast with CASE, 4GL and MDE adoption history.",
+    "consequence": "Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators.",
+    "rival": "Mature technology adoption, model-driven development and lifecycle-cost analysis already provide these evaluation dimensions.",
+    "evidence_class": "Historical text and published research summaries; internal role-lens analysis.",
+    "blocker": "a general explanation of non-adoption or empirical superiority of contemporary agentic factories"
+  },
+  "dependent_review": {
+    "P13": "Reviewed Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical consequence: Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example. The new result concerns Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators. It does not establish a general explanation of non-adoption or empirical superiority of contemporary agentic factories Existing objective, authority and verification conditions remain unchanged."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "4ae43e480fd83106b3f1bc6bf3f56dc7336504d2a18f289d259a84866a101b4a",
+    "research/evidence.json": "ea492f3c46ed0be37a89e83a67b6abeef1927308cea1f1a08acbf852b6163f5f",
+    "manuscript/references.md": "91b244393a7191e378c2206057093009ebd468ee0dfb545dcefe7de2bcbf7fb2",
+    "arguments/graph.json": "c5b9c15a52b819fe0531e1f2d6932db3c32292171f4fda272d27c9efdaaba348",
+    "research/source-notes/cycle-080.md": "b46200caa492072236e4ababd3c6284e1212c553621ee06063e372e9e9c67f74",
+    "manuscript/preface.md": "aa3458b90b90bdda186572b96c43d6eae1f1da280cdd7dd7803a26dc58266c93"
+  },
+  "blockers": [
+    "080-d"
+  ],
+  "review_mode": "Same-model manual role-lens and cross-attack analysis using frozen proposition packets; no external runner or independent review.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1109/52.17798",
+      "scope": "IEEE indexed abstract; author names cross-checked against bibliographic index.",
+      "limit": "Indexed abstract establishes motivation and information-system case; results not asserted, full article not read."
+    },
+    {
+      "kind": "source",
+      "locator": "https://aisel.aisnet.org/jit/vol8/iss2/2/",
+      "scope": "Association for Information Systems article abstract.",
+      "limit": "Abstract describes mailing to 2,740 departments, procurement and use distinction. Mailing count not response count; no response-rate inference."
+    },
+    {
+      "kind": "source",
+      "locator": "https://research.monash.edu/en/publications/model-driven-engineering-practices-in-industry-social-organizatio/",
+      "scope": "University publication record, DOI 10.1016/j.scico.2013.03.017; abstract and metadata.",
+      "limit": "Abstract reports survey and four selected organizational case studies, three describing success and associated conditions. Selection precludes prevalence estimate or causal proof."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "a36c3578b9c12ce7e51f0dd8eecdd45860e7c4b9",
+  "counterframe": {
+    "rival": "Mature technology adoption, model-driven development and lifecycle-cost analysis already provide these evaluation dimensions.",
+    "steelman": "Existing historical and engineering accounts explain the observed mechanisms without requiring a new philosophical system.",
+    "incumbent_advantage": "Connects the economics of production to a revisable warrant and institutional authority; incremental value not demonstrated.",
+    "discriminator": "Matched problem-to-warrant cost comparison with mature reuse/MDE and held-out problems requiring a changed representation.",
+    "verdict": "A bounded clarification is supported; incremental predictive or practical advantage over the rival is not demonstrated.",
+    "stop": "a general explanation of non-adoption or empirical superiority of contemporary agentic factories"
+  }
+}

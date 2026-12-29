@@ -1,0 +1,107 @@
+{
+  "id": "cycle-071",
+  "targets": [
+    "P04"
+  ],
+  "decision": "Manual encoding can be delegated without assuming that domain correctness is delegated; establish translation obligations separately.",
+  "predecessor": "Compiler abstraction and economics of programming already explain this transition.",
+  "defeat": "Fortran case is participant evidence of a task relocation, not an occupational census.",
+  "roles": [
+    "bhaskarian",
+    "wittgensteinian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "071-a",
+      "role": "bhaskarian",
+      "attack": "An author-selected success case cannot establish an industry-wide transition mechanism.",
+      "disposition": "limit",
+      "reason": "Restrict to the documented implementation and original motivation.",
+      "impact": "No prevalence, employment or causal effect-size claim.",
+      "material": true
+    },
+    {
+      "id": "071-b",
+      "role": "wittgensteinian",
+      "attack": "The same word programming can refer to different practices; compiler translation does not establish semantic judgment.",
+      "disposition": "reformulate",
+      "reason": "Distinguish instruction translation from selecting and correcting the numerical problem.",
+      "impact": "Add a historically grounded boundary to P04.",
+      "material": true
+    },
+    {
+      "id": "071-c",
+      "role": "lakatosian",
+      "attack": "Compiler history is a known precedent, not a novel empirical prediction.",
+      "disposition": "defend",
+      "reason": "Credit the case as corroboration of compatibility with earlier technology only.",
+      "impact": "No original priority or superiority claim.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "wittgensteinian",
+      "target": "bhaskarian",
+      "disagreement": "Even if adoption were widespread, instruction translation would not establish equivalence of domain judgment.",
+      "disposition": "Distinguish the semantic scope of delegation independently of prevalence."
+    }
+  ],
+  "progress": {
+    "previous": "Conditional historical transformation argument in v0.27.",
+    "consequence": "Manual encoding can be delegated without assuming that domain correctness is delegated; establish translation obligations separately.",
+    "rival": "Compiler abstraction and economics of programming already explain this transition.",
+    "evidence_class": "Documented historical sources with explicit access limits; manual comparative analysis.",
+    "blocker": "Fortran case is participant evidence of a task relocation, not an occupational census."
+  },
+  "dependent_review": {
+    "P05": "Reviewed existing claim: A method loses instrumental warrant when its continued preference is governed by subordinate requirements or rewards despite credible comparative evidence against its contribution to the declared end. Distinguish procedural, incentive and evidential displacement from legitimate goal revision or competing objectives. Formal permission and one-time acceptance need not change the premises governing subsequent recognition and allocation; trace decisions over the relevant horizon. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P06": "Reviewed existing claim: Engineering claims need proportionate, claim-specific warrants; artifact validity, environmental correspondence, instrumental effectiveness and comparative justification are distinct. Proof and experiment are complementary where their scopes differ. An internally determinate rule can have an unsettled domain interpretation; a discriminating case must be resolved against the relevant domain commitment, not additional tests generated from the same ambiguity. Settlement, termination for cost and epistemic warrant are distinct: record the discriminating observation and unresolved warrant. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P07": "Reviewed existing claim: Progress is improvement relative to a declared end or a warranted increase in capacity to intervene. Indicators may cease to track ends when incentives change available interventions; output and nonproduction are equally subject to verification. Inquiry itself is instrumental: additional information is justified by its decision value, costs, reusable benefits and mandatory constraints. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P08": "Reviewed existing claim: Lower input costs are not sufficient evidence of progress; wider lifecycle resource consequences and value must be considered. Compare the technical conditions created by an intervention and their effects on subsequent feasible changes, not only immediate consumption. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P09": "Reviewed existing claim: Social appraisal includes broader costs, distribution and possible nonhuman claims, with independently credible moral uncertainty warranting proportionate precaution. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P10": "Reviewed existing claim: Factory designs should be compared at outcome level against simpler arrangements; do not assume simulated human roles or agent counts establish competence. Production closure excludes better warranted non-producing outcomes at the problem-level decision boundary; specialization is not sufficient evidence of closure. The authority to admit an already warranted alternative is distinct from the economic decision to search for one; expanded admissibility does not warrant compulsory inquiry. Mature systems decision analysis already recognizes inaction and revisable criteria; the proposed diagnostic tests actual authority and outcome recognition, not whether a methodology names the option. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P11": "Reviewed existing claim: Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P12": "Reviewed existing claim: Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition.",
+    "P13": "Reviewed existing claim: Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical boundary: Fortran case is participant evidence of a task relocation, not an occupational census. No change needed to this dependent proposition."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/04.md": "fe0588a55fd6ef60b2ab208bdf973dfb0bdacf1a7395b7588ef9cbebe96ab4aa",
+    "research/evidence.json": "435b1d725999b75dca270bbb72201205bda0563ef81168f006d1e43d17092996",
+    "manuscript/references.md": "bcf0c0823164c4c1f25427284b769a515695d4433ba09f64c74e48ce094bb870",
+    "arguments/graph.json": "f37bb9722af842cc58d8b6f25a8341bc5e486cdac880ca026078267178bbd144",
+    "research/source-notes/cycle-071.md": "7e1f8b9ce2f7d3de2697df847cf9ae0e34033a3c06d982939cdf0f739b0aa28f"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual role-lens and cross-attack passes; existing frozen packet and deterministic checks; no independent model runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://softwarepreservation.computerhistory.org/FORTRAN/paper/BackusEtAl-FortranAutomaticCodingSystem-1957.pdf",
+      "scope": "Opening page of paper (printed p. 188); title/reprint cover inspected.",
+      "limit": "Original design objective and author-selected programming example; estimated manual comparison, not a controlled study."
+    },
+    {
+      "kind": "source",
+      "locator": "https://research.ibm.com/publications/the-history-of-fortran-i-ii-and-iii",
+      "scope": "IBM Research publication abstract.",
+      "limit": "Participant retrospect describes early machine constraints and the technical creativity needed to work around them. Not representative labor history."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "294a25e5915d25e81d5f4aa6c0ae64c926711fd2",
+  "counterframe": {
+    "rival": "Compiler abstraction and economics of programming already explain this transition.",
+    "steelman": "Existing mature engineering and institutional accounts can distinguish the documented changes without adopting the new philosophy.",
+    "incumbent_advantage": "Common analytic separation of objective, technical capacity, bearer and obligation; incremental utility not established.",
+    "discriminator": "Compare longitudinal cases with equivalent obligations and evidence of actual authority and lifecycle outcomes.",
+    "verdict": "Compatible historical evidence; no rival-relative superiority demonstrated.",
+    "stop": "Do not infer more than the source scope or inflate novelty; further longitudinal evidence required."
+  }
+}

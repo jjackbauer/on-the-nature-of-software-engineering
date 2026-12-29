@@ -1,0 +1,131 @@
+{
+  "id": "cycle-131",
+  "targets": [
+    "P09"
+  ],
+  "decision": "Canonize reproductive independence as a relational, demonstrable capability.",
+  "predecessor": "Delivery may preserve or diminish productive capacity; viable exit matters.",
+  "defeat": "A necessary resource remains exclusively controlled by incumbent; a supposed independent option is unaffordable or unauthorized; common provision can meet withdrawal conditions.",
+  "roles": [
+    "pragmatist",
+    "marxist",
+    "simondonian",
+    "empiricist",
+    "mind",
+    "brandomian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "131-1",
+      "role": "pragmatist",
+      "attack": "Independence is already discussed as exit and capability.",
+      "disposition": "reformulate",
+      "reason": "Index the productive relation to successor obligations and feasible conditions. Retain as synthesis, not priority.",
+      "impact": "P09",
+      "material": true
+    },
+    {
+      "id": "131-2",
+      "role": "marxist",
+      "attack": "Formal rights may leave material control untouched.",
+      "disposition": "reformulate",
+      "reason": "Identify compute, evidence, labor and decision rights as necessary conditions. Integrate material distinction.",
+      "impact": "P09",
+      "material": true
+    },
+    {
+      "id": "131-3",
+      "role": "simondonian",
+      "attack": "A cooperative successor can concentrate veto power.",
+      "disposition": "reformulate",
+      "reason": "Treat independence as relational and revisable, not a final property. Retain successor contradiction.",
+      "impact": "P09",
+      "material": true
+    },
+    {
+      "id": "131-4",
+      "role": "empiricist",
+      "attack": "Self-sufficiency can waste resources and reduce reliability.",
+      "disposition": "limit",
+      "reason": "Permit shared provision and specialization under viable recovery. Reject universal duplication.",
+      "impact": "P09",
+      "material": true
+    },
+    {
+      "id": "131-5",
+      "role": "mind",
+      "attack": "Knowledge files do not establish successor competence.",
+      "disposition": "limit",
+      "reason": "Require novel prediction, correction and recovery under a defined resource envelope. Preserve performance and independent evidence conditions.",
+      "impact": "P09",
+      "material": true
+    },
+    {
+      "id": "131-6",
+      "role": "brandomian",
+      "attack": "The term risks sounding like a synonym for portability.",
+      "disposition": "limit",
+      "reason": "Use concrete contrast: owner unable to recover versus nonowner able to act. Integrate explicit contrast.",
+      "impact": "P09",
+      "material": true
+    },
+    {
+      "id": "131-7",
+      "role": "lakatosian",
+      "attack": "The concept could become another certification checklist.",
+      "disposition": "limit",
+      "reason": "Treat the index as scope of claim, not universal gate. Keep the workflow replaceable.",
+      "impact": "P09",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P11": "Targeted dependency review: Technical agency is separate from moral standing, authority and recovery.",
+    "P10": "Targeted dependency review: Distinguish instrumental and economic ends; no prevalence inference.",
+    "P12": "Targeted dependency review: Reflexive inquiry retains independent warrant and retirement option.",
+    "P13": "Targeted dependency review: Conclusion explicitly distinguishes concepts, retained obligations, and evidence classes."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/09.md": "b51cf73a02505770be8e0be5ad9f4dda5e064da44b65690b8ef48a14085fcea9"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual lenses; grouped integration against shared v0.52 baseline; not independent.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "synthesis/reviews/composite-rival.md",
+      "scope": "Constructed mature-rival comparison; see source notes and phase record.",
+      "limit": "Conceptual and stipulated cases; no evidence of market concentration, exit costs or actual recovery under provider loss."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "35fea108576989b33887efc59358aa7a886a55f3",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "Independence is already discussed as exit and capability.; materialist alternative: Identify compute, evidence, labor and decision rights as necessary conditions.",
+      "disposition": "Composite already diagnoses both cases; new term joins recovery, authority and transformation rather than inventing exit."
+    }
+  ],
+  "progress": {
+    "previous": "Delivery may preserve or diminish productive capacity; viable exit matters.",
+    "consequence": "Different judgments for formally open but materially dependent arrangements and shared capacity with viable alternatives; independence is not ownership or self-sufficiency.",
+    "rival": "Hirschman exit and voice, contract and institutional economics, distributed cognition, knowledge transfer and lifecycle assurance.",
+    "evidence_class": "Conceptual argument; not independent empirical evidence",
+    "blocker": "Requires observed withdrawal, independent recovery and comparative scholarship; no additional hypothetical examples necessary."
+  },
+  "counterframe": {
+    "rival": "Hirschman exit and voice, contract and institutional economics, distributed cognition, knowledge transfer and lifecycle assurance.",
+    "steelman": "Composite already diagnoses both cases; new term joins recovery, authority and transformation rather than inventing exit.",
+    "incumbent_advantage": "Mature existing theory and conventional practices can address the same cases without extra vocabulary or procedures.",
+    "discriminator": "A necessary resource remains exclusively controlled by incumbent; a supposed independent option is unaffordable or unauthorized; common provision can meet withdrawal conditions.",
+    "verdict": "Different judgments for formally open but materially dependent arrangements and shared capacity with viable alternatives; independence is not ownership or self-sufficiency.",
+    "stop": "Requires observed withdrawal, independent recovery and comparative scholarship; no additional hypothetical examples necessary."
+  }
+}

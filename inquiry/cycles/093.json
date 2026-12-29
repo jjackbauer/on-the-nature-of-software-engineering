@@ -1,0 +1,112 @@
+{
+  "id": "cycle-093",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Treat the object of transfer as a situated capacity, not a conclusion detached from its conditions.",
+  "predecessor": "Hayek, Polanyi, Hutchins and existing theory-building accounts.",
+  "defeat": "No observed transfer study or proof that distributed cognition implies machine competence.",
+  "roles": [
+    "polanyian",
+    "brandomian",
+    "marxist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "polanyian",
+      "attack": "A record of a successful investigation omits the situated capacity to recognize its applicability.",
+      "disposition": "reformulate",
+      "reason": "Separate source result, local premises and practical recognition; retain guided practice and feedback.",
+      "impact": "Do not require blind adoption from a repository.",
+      "material": true,
+      "id": "093-a"
+    },
+    {
+      "role": "brandomian",
+      "attack": "A conclusion is not transferable if its commitments and defeaters are omitted.",
+      "disposition": "defend",
+      "reason": "The existing account of inference already requires independent surviving support; apply it to transfer.",
+      "impact": "Record which premises travel and which require local observation.",
+      "material": true,
+      "id": "093-b"
+    },
+    {
+      "role": "marxist",
+      "attack": "Central ownership of a shared repository can preserve dependency and make local information unavailable.",
+      "disposition": "limit",
+      "reason": "Sharing information does not imply transferring governance; preserve local authority and reciprocal correction.",
+      "impact": "Acknowledge costs and powers independently of access.",
+      "material": true,
+      "id": "093-c"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Situated and distributed cognition already supply the central distinction.",
+      "disposition": "defer",
+      "reason": "No claim of priority or demonstrated improvement.",
+      "impact": "Compare actual recipient competence against mature experience reuse.",
+      "material": true,
+      "id": "093-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "brandomian",
+      "target": "polanyian",
+      "disagreement": "Failure to transfer some knowledge does not show that explicit conditional warrants cannot reduce inquiry.",
+      "disposition": "Separate the recoverable claim from the capacity to recognize applicability."
+    }
+  ],
+  "progress": {
+    "previous": "Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Compare industrialization not only by task substitution but by the actual allocation of problem formulation, inquiry, evidence and judgment; labor-process theory supplies a direct predecessor. Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival. Distinguish freedom from obligatory execution from effective access, exit, recovery and contestation. Evaluate loss of agency as an institutional and design consequence, not as an intrinsic result of labor-saving capacity. Distinguish legal availability of knowledge, material execution, warranted domain use and effective correction authority; objectification does not imply distribution of productive capacity. Distinguish legal forkability from actual successor capacity and compare the institutional organization of intellectual functions, not counts of contributors.",
+    "consequence": "Treat the object of transfer as a situated capacity, not a conclusion detached from its conditions.",
+    "rival": "Hayek, Polanyi, Hutchins and existing theory-building accounts.",
+    "evidence_class": "Selected documentary evidence and same-model reasoning; finite fixture only where explicitly identified.",
+    "blocker": "No observed transfer study or proof that distributed cognition implies machine competence."
+  },
+  "dependent_review": {
+    "P12": "No new authorial commitment or authority; applicability, independent acceptance and social appraisal remain necessary. Transfer economics do not establish general competence or novelty.",
+    "P13": "No new authorial commitment or authority; applicability, independent acceptance and social appraisal remain necessary. No welfare ranking or prediction follows."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "ebbb9c4be20fdc463a45dd75b79ad507ae0d241ec12e274d7e7b972d7f375181",
+    "arguments/graph.json": "4a2f86b1c096fa9e89fa30321e1001260293005091fc8f11b29f41976c652575",
+    "manuscript/references.md": "a29ff42d23100d35f09f6094036c8bdeb4046c80f6bc36c47aab6a4852188f93",
+    "research/evidence.json": "80defc1c41d151f65e2155e183804263cce1c6d6586a45d67b186edd5e0fb4a3",
+    "research/source-notes/cycle-093.md": "17efd45db907edae6945af4c9fa83dec2801cbbdbf8e7d90509b97e00528b932"
+  },
+  "blockers": [
+    "093-d"
+  ],
+  "review_mode": "Same-model manual role-lens and cross-attack passes using proposition packets; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://dev.oll.libertyfund.org/titles/hayek-the-use-of-knowledge-in-society-1945/read",
+      "scope": "Sections I–V, dispersed knowledge, local circumstances, limits of statistical abstraction and coordination.",
+      "limit": "The local knowledge problem is distinct from accepting Hayek’s political-economic solution."
+    },
+    {
+      "kind": "source",
+      "locator": "https://mitpress.mit.edu/9780262581462/cognition-in-the-wild/",
+      "scope": "Publisher description of navigation and system-level cognition, existing reference [52]",
+      "limit": "Not full text or evidence of nonhuman competence."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "0bd770535528f80e994ba8f2becfbe22b83b4604",
+  "counterframe": {
+    "rival": "Hayek, Polanyi, Hutchins and existing theory-building accounts.",
+    "steelman": "Existing situated cognition and software theory building can already distinguish records from situated application.",
+    "incumbent_advantage": "Separates the distribution of evidence from authority over its application; not established as unique.",
+    "discriminator": "Test transfer in unfamiliar settings where a source premise holds or fails, with independent adjudication.",
+    "verdict": "Conceptual application, untested.",
+    "stop": "No observed transfer study or proof that distributed cognition implies machine competence."
+  }
+}

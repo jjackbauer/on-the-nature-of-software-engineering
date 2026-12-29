@@ -1,0 +1,142 @@
+{
+  "kind": "constructed decision-premise trace",
+  "rows": [
+    {
+      "permission": false,
+      "recognition": false,
+      "renewal": false,
+      "nonproduction": {
+        "admissible": false,
+        "credited": false,
+        "next_budget": 0,
+        "value": null
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": false,
+      "recognition": false,
+      "renewal": true,
+      "nonproduction": {
+        "admissible": false,
+        "credited": false,
+        "next_budget": 0,
+        "value": null
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": false,
+      "recognition": true,
+      "renewal": false,
+      "nonproduction": {
+        "admissible": false,
+        "credited": false,
+        "next_budget": 0,
+        "value": null
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": false,
+      "recognition": true,
+      "renewal": true,
+      "nonproduction": {
+        "admissible": false,
+        "credited": false,
+        "next_budget": 0,
+        "value": null
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": true,
+      "recognition": false,
+      "renewal": false,
+      "nonproduction": {
+        "admissible": true,
+        "credited": false,
+        "next_budget": 0,
+        "value": 10
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": true,
+      "recognition": false,
+      "renewal": true,
+      "nonproduction": {
+        "admissible": true,
+        "credited": false,
+        "next_budget": 0,
+        "value": 10
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": true,
+      "recognition": true,
+      "renewal": false,
+      "nonproduction": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 0,
+        "value": 10
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    },
+    {
+      "permission": true,
+      "recognition": true,
+      "renewal": true,
+      "nonproduction": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 30
+      },
+      "production": {
+        "admissible": true,
+        "credited": true,
+        "next_budget": 1,
+        "value": 20
+      }
+    }
+  ],
+  "limitations": "All rules and values are stipulated; no inference about real organizations, behavioral responses, prevalence or optimal policy. The allocation counterexample assumes unchanged binding objective and no other justification for exclusion."
+}

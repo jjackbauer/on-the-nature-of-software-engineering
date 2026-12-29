@@ -1,0 +1,82 @@
+{
+  "cycle": "cycle-125",
+  "baseline_commit": "1fbfc855a1fe69ac8d2aa699a8663508310b554b",
+  "consequences": [
+    {
+      "id": "C125-1",
+      "targets": [
+        "P10",
+        "P12",
+        "P13"
+      ],
+      "frozen": "An institution committed to a customer’s independently established end must admit a warranted intervention that eliminates demand for its own product or services, even if this conflicts with the institution’s commercial reproduction; accumulating capacity can be a distinct productive achievement, not a reason to manufacture new work.",
+      "premises": "P01 instrumental end; P09/A-008 social appropriation; P10 production closure; P12 reflexive warrant; cycle 124 product versus capacity.",
+      "decision": "Recognize elimination of demand as eligible success, provide an authorized independent route for such evidence, and test accumulation by transfer and subtraction rather than artifact count.",
+      "rival": "Mature outcome-based procurement, agency and incentive analysis, Experience Factory and organizational learning, lifecycle review.",
+      "defeat": "If elimination fails an obligation or is more costly, it is not warranted. Outcome compensation may distort reporting or shift risk; shared capacity can be worth financing without demanding more artifacts. A reconstruction test can fail or be disproportionate.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "An institution cannot justify the necessity of its products by its own need to sell them. Where eliminating demand better serves the authorized end, the evidence must be eligible for independent consideration; continued institutional existence remains justified by continuing useful capacity rather than compulsory production.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A self-liquidating contract can shift income and risk to workers without altering the organization of subsistence.",
+          "reason": "Separate engineering success and distributive appraisal; A-008 does not establish a compensation or ownership regime."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Outcome-based payment can be gamed; specialized capacity needs stable funding. Mature contracting already recognizes these conflicts.",
+          "reason": "Present outcome compensation only as candidate; establish independent warrant, financing and risk separately; no novelty in contractual mechanism."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A test that withholds the incumbent can be infeasible or can reward a copied answer rather than competence.",
+          "reason": "Retain obligations, state, authority and independent novel cases; costs and risk bound subtraction; no live evidence asserted."
+        },
+        {
+          "kind": "resistance",
+          "disposition": "defend",
+          "attack": "A contractor may regard eliminating its own remit as failure by definition.",
+          "reason": "That is a commercial or identity objective, not a rebuttal of success relative to the customer’s stipulated end."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/10.md",
+          "text": "In this case the most valuable engineering result destroys the occasion for the sale."
+        },
+        {
+          "path": "manuscript/chapters/12.md",
+          "text": "An institution that claims to accumulate productive capacity should expose that claim to subtraction as well as repetition."
+        }
+      ]
+    },
+    {
+      "id": "C125-2",
+      "targets": [
+        "P10",
+        "P12"
+      ],
+      "frozen": "Every successful engineering firm should eliminate its own revenue and dissolve, or require customers to internalize all production capacity.",
+      "premises": "Overextension of P10 and the self-elimination argument.",
+      "decision": "Reject compulsory dissolution and universal internalization.",
+      "rival": "Continuing service, specialization and collectively financed scarce capacity.",
+      "defeat": "A continuing security or infrastructure obligation can warrant a durable institution; independent alternatives may be more expensive or unsafe.",
+      "evidence_class": "conceptual",
+      "outcome": "rejected",
+      "final_claim": "The obligation to admit warranted elimination does not imply an obligation to dissolve or duplicate all productive means.",
+      "objections": [
+        {
+          "kind": "refutation",
+          "disposition": "abandon",
+          "attack": "A continuing obligation may have no superior non-producing intervention and may warrant collective provision indefinitely.",
+          "reason": "The instrumental criterion warrants preserving a means while its necessity remains; self-reproduction is not intrinsically a failure."
+        }
+      ],
+      "anchors": []
+    }
+  ]
+}

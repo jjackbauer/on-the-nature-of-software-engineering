@@ -1,0 +1,117 @@
+{
+  "id": "cycle-082",
+  "targets": [
+    "P10"
+  ],
+  "decision": "Separate artifact quality, capability reproduction and intrinsic value of activity; do not infer either technical necessity or dispensability from authorship alone.",
+  "predecessor": "Ruskin, Morris and the manifesto already make substantive claims about quality and valuable work; objective-based engineering and human factors can express the distinction.",
+  "defeat": "Comparative evidence of learning and quality across production methods, and the actual distribution of freed time, remain absent.",
+  "roles": [
+    "nietzschean",
+    "wittgensteinian",
+    "polanyian",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "id": "082-a",
+      "role": "nietzschean",
+      "attack": "The producer can value work as an end; an instrumental critique cannot abolish that value.",
+      "disposition": "defend",
+      "reason": "Preserve plural ends; reject only unlicensed inference to a distinct commissioned end.",
+      "impact": "Do not impose a universal morality of labor savings.",
+      "material": true
+    },
+    {
+      "id": "082-b",
+      "role": "wittgensteinian",
+      "attack": "Craft is a family of practices and the manifesto does not reject machines.",
+      "disposition": "abandon",
+      "reason": "Reject attributing an anti-automation thesis to the manifesto; compare its actual commitments.",
+      "impact": "No invented historical genealogy.",
+      "material": true
+    },
+    {
+      "id": "082-c",
+      "role": "polanyian",
+      "attack": "Manual participation can be a means of maintaining knowledge not captured in a record.",
+      "disposition": "reformulate",
+      "reason": "Separate training and recovery capability from the act of production; test alternative training arrangements.",
+      "impact": "Manual work can be justified instrumentally.",
+      "material": true
+    },
+    {
+      "id": "082-d",
+      "role": "marxist",
+      "attack": "Freed time may accrue to an owner rather than a worker; dismissal of craft can disguise coercion.",
+      "disposition": "limit",
+      "reason": "Social appraisal must account for control and distribution; lower effort alone is not a verdict.",
+      "impact": "No automatic social superiority.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "wittgensteinian",
+      "target": "nietzschean",
+      "disagreement": "The meanings of craft in this movement include quality and professional relations, not just pleasure in doing.",
+      "disposition": "Read the manifesto directly; distinguish its commitments and the hypothetical claim of manual necessity."
+    }
+  ],
+  "progress": {
+    "previous": "Factory designs should be compared at outcome level against simpler arrangements; do not assume simulated human roles or agent counts establish competence. Production closure excludes better warranted non-producing outcomes at the problem-level decision boundary; specialization is not sufficient evidence of closure. The authority to admit an already warranted alternative is distinct from the economic decision to search for one; expanded admissibility does not warrant compulsory inquiry. Mature systems decision analysis already recognizes inaction and revisable criteria; the proposed diagnostic tests actual authority and outcome recognition, not whether a methodology names the option. A production system for recurring problems and an institution able to recognize and investigate novel ones are distinct capacities; historical factories give a precedent and a comparator, not a limit theorem.",
+    "consequence": "Separate artifact quality, capability reproduction and intrinsic value of activity; do not infer either technical necessity or dispensability from authorship alone.",
+    "rival": "Ruskin, Morris and the manifesto already make substantive claims about quality and valuable work; objective-based engineering and human factors can express the distinction.",
+    "evidence_class": "Selected primary textual passages and constructed contrasts; same-model role analysis.",
+    "blocker": "Comparative evidence of learning and quality across production methods, and the actual distribution of freed time, remain absent."
+  },
+  "dependent_review": {
+    "P11": "Reviewed against 11: Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Compare industrialization not only by task substitution but by the actual allocation of problem formulation, inquiry, evidence and judgment; labor-process theory supplies a direct predecessor. The present change does not revise objectives, authority, evidence standards or moral standing. Separate artifact quality, capability reproduction and intrinsic value of activity; do not infer either technical necessity or dispensability from authorship alone. This does not establish comparative evidence of learning and quality across production methods, and the actual distribution of freed time, remain absent.",
+    "P12": "Reviewed against 12: Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators. The present change does not revise objectives, authority, evidence standards or moral standing. Separate artifact quality, capability reproduction and intrinsic value of activity; do not infer either technical necessity or dispensability from authorship alone. This does not establish comparative evidence of learning and quality across production methods, and the actual distribution of freed time, remain absent.",
+    "P13": "Reviewed against 13: Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical consequence: Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example. The present change does not revise objectives, authority, evidence standards or moral standing. Separate artifact quality, capability reproduction and intrinsic value of activity; do not infer either technical necessity or dispensability from authorship alone. This does not establish comparative evidence of learning and quality across production methods, and the actual distribution of freed time, remain absent."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/10.md": "0d25c54f872315e4438ff299516afd78a9483d0aed68157c317f81efde16720f",
+    "arguments/graph.json": "1d20a4dc6e9a5f2b268aa110200348d6d97680654c2947783bffdd0db3f7ef1d",
+    "research/evidence.json": "405c75bf71ddf5a2a5bf1b64b39e6f3b9cc7939ff06cd97724e41308d2814be8",
+    "manuscript/references.md": "77184744c5b474c0e2003ae62f624a508bd1122037ed7dc484d1fd9fb4fae973",
+    "research/source-notes/cycle-082.md": "b92f8ba23cdce33f838c279fd4d213c0534e7c7eeba91668bd14cd013921bac0"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial reasoning using current chapter, graph, prior records and proposition packets; no independent review or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p196.html",
+      "scope": "Section 16, p. 196; p. 201 at https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol10/vol10p201.html.",
+      "limit": "Critique of fragmented workers and of valuing manual labor for its own sake. Selected pages only; no direct historical lineage to software asserted."
+    },
+    {
+      "kind": "source",
+      "locator": "https://www.marxists.info/archive/morris/works/1884/useful.htm",
+      "scope": "Online transcription of essay; passages on factories, machinery, leisure and variety.",
+      "limit": "Distinguishes useful work from toil, permits collective machinery under changed social conditions, values voluntary handiwork. No full political programme adopted."
+    },
+    {
+      "kind": "source",
+      "locator": "https://manifesto.softwarecraftsmanship.org/",
+      "scope": "Four commitments reproduced in Apprenticeship Patterns, https://www.oreilly.com/library/view/apprenticeship-patterns/9780596806842/preface02.html.",
+      "limit": "Original site yielded title only; contemporary book reproduction supplies actual wording. No claim of universal practitioner beliefs or anti-automation position."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "72553e5779875fc394178535fe0958f0c167998f",
+  "counterframe": {
+    "rival": "Ruskin, Morris and the manifesto already make substantive claims about quality and valuable work; objective-based engineering and human factors can express the distinction.",
+    "steelman": "Existing traditions can recognize the distinctions without committing to a new philosophy; evaluate them at equal capability and authority.",
+    "incumbent_advantage": "Makes the distinction explicit within the book’s objective-accountable and materialist framework; incremental advantage remains unestablished.",
+    "discriminator": "Compare equal artifacts under equivalent service obligations, and separately test later failure recovery and learning; make any authorship or experience end explicit.",
+    "verdict": "Bounded conceptual clarification supported; no priority or practical superiority established.",
+    "stop": "Comparative evidence of learning and quality across production methods, and the actual distribution of freed time, remain absent."
+  }
+}

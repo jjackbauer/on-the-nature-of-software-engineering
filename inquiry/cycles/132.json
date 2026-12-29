@@ -1,0 +1,147 @@
+{
+  "id": "cycle-132",
+  "targets": [
+    "P02",
+    "P03",
+    "P11"
+  ],
+  "decision": "Clarify, not reverse, A-001/A-007; distinguish intellectual achievement, objective formation and deployment authority.",
+  "predecessor": "Ends are discovered and revised; competent arrangements need not be human, but the emphasis remains on interventions.",
+  "defeat": "A new concept is merely renamed success, loses binding distinctions, or works only on familiar cases; pure discovery unrelated to an engineering undertaking does not suffice.",
+  "roles": [
+    "pragmatist",
+    "marxist",
+    "simondonian",
+    "empiricist",
+    "mind",
+    "brandomian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "132-1",
+      "role": "pragmatist",
+      "attack": "Simon and Dewey already allow representation change and formation of ends.",
+      "disposition": "reformulate",
+      "reason": "Distinguish objective-accountability of undertaking from prior specification of discovery. Clarify ontology, reject exclusive novelty.",
+      "impact": "P02, P03, P11",
+      "material": true
+    },
+    {
+      "id": "132-2",
+      "role": "marxist",
+      "attack": "Nonhuman representation can increase dependence on concentrated compute or assurance.",
+      "disposition": "reformulate",
+      "reason": "Judge material access and ability to contest the representation separately. Integrate authority and independence distinction.",
+      "impact": "P02, P03, P11",
+      "material": true
+    },
+    {
+      "id": "132-3",
+      "role": "simondonian",
+      "attack": "A new conceptual structure is not intrinsically progressive.",
+      "disposition": "reformulate",
+      "reason": "Retain right to abandon abstraction and preserve independently warranted distinctions. Keep nonhuman agency, reject compulsory novelty.",
+      "impact": "P02, P03, P11",
+      "material": true
+    },
+    {
+      "id": "132-4",
+      "role": "empiricist",
+      "attack": "Conventional engineers can already discover invariants and refactor.",
+      "disposition": "limit",
+      "reason": "Give conventional comparator the same tools, evidence and abstraction freedom. Build prospective protocol, no superiority claim.",
+      "impact": "P02, P03, P11",
+      "material": true
+    },
+    {
+      "id": "132-5",
+      "role": "mind",
+      "attack": "Accurate answers may reflect memorization or an opaque oracle.",
+      "disposition": "limit",
+      "reason": "Distinguish warranted claims, novel transfer, counterfactuals, correction and recovery from consciousness. Integrate and retain empirical gap.",
+      "impact": "P02, P03, P11",
+      "material": true
+    },
+    {
+      "id": "132-6",
+      "role": "brandomian",
+      "attack": "Post-anthropocentrism is weakened by repetitive disclaimers.",
+      "disposition": "limit",
+      "reason": "Say directly that cognitive categories have no permanent technical authority; keep a focused distinction for mandatory human intervention. Integrate without moral digression.",
+      "impact": "P02, P03, P11",
+      "material": true
+    },
+    {
+      "id": "132-7",
+      "role": "lakatosian",
+      "attack": "Another synthetic demonstration can masquerade as empirical progress.",
+      "disposition": "limit",
+      "reason": "Run exact oracle selftest only and preserve explicit study requirements. Apparatus verification separate from experiment.",
+      "impact": "P02, P03, P11",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P12": "Targeted dependency review: Reflexive inquiry retains independent warrant and retirement option.",
+    "P13": "Targeted dependency review: Conclusion explicitly distinguishes concepts, retained obligations, and evidence classes.",
+    "P04": "Targeted dependency review: Representation can change without implying cognition or transfer.",
+    "P08": "Targeted dependency review: Costs and causal scope remain conditional.",
+    "P06": "Targeted dependency review: Warrants and transition obligations remain independently assessed.",
+    "P10": "Targeted dependency review: Distinguish instrumental and economic ends; no prevalence inference.",
+    "P09": "Targeted dependency review: A-002/A-008 retained; independent social appraisal and material access.",
+    "P05": "Targeted dependency review: Methods remain conditionally warranted.",
+    "P07": "Targeted dependency review: Inquiry remains objective-accountable; no throughput claim."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/02.md": "daa0611f21127e140e4b44e7a9e98f18ce0e338eaca64d44467d6ccd93af333c",
+    "manuscript/chapters/03.md": "7a714cf609b184ddcc7586a83e6caa60e83a6e2904ae0977d0dd3289ff90a1ff",
+    "manuscript/chapters/11.md": "e35d0e5f3e48b92aa8fa94fcaa6226a2748d95a4dce2b9019995dd2d60885f8a",
+    "manuscript/appendices.md": "e5f19235a3126df40cfa6da5667e192ced8b1e011bbbc41a23afff7ebdbe2f34"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual lenses; grouped integration against shared v0.52 baseline; not independent.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "synthesis/reviews/composite-rival.md",
+      "scope": "Constructed mature-rival comparison; see source notes and phase record.",
+      "limit": "Selected sources and conceptual argument. New synthetic protocol verifies oracles only; no live comparative model data or independent adjudication."
+    },
+    {
+      "kind": "fixture",
+      "locator": "experiments/conceptual_agency_selftest.json",
+      "scope": "Oracle and scoring apparatus verification only.",
+      "limit": "No live model trial; no claim of empirical superiority."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "35fea108576989b33887efc59358aa7a886a55f3",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "Simon and Dewey already allow representation change and formation of ends.; materialist alternative: Judge material access and ability to contest the representation separately.",
+      "disposition": "Mature rival matches. Reject claim that representational discovery is unprecedented; synthesis challenges the unconditional authority of historical cognitive categories."
+    }
+  ],
+  "progress": {
+    "previous": "Ends are discovered and revised; competent arrangements need not be human, but the emphasis remains on interventions.",
+    "consequence": "The object of engineering inquiry includes the conceptual conditions that make alternatives intelligible. Explicitly separates arrangement-level domain competence from human categories of explanation and consciousness.",
+    "rival": "Deweyan inquiry, Simon problem representation, requirements engineering, Hutchins distributed cognition, formal methods and refactorable conventional software.",
+    "evidence_class": "Conceptual argument; not independent empirical evidence",
+    "blocker": "Actual claims of superior nonhuman understanding require unfamiliar domain tasks, independent evidence, recovery and cost measurements."
+  },
+  "counterframe": {
+    "rival": "Deweyan inquiry, Simon problem representation, requirements engineering, Hutchins distributed cognition, formal methods and refactorable conventional software.",
+    "steelman": "Mature rival matches. Reject claim that representational discovery is unprecedented; synthesis challenges the unconditional authority of historical cognitive categories.",
+    "incumbent_advantage": "Mature existing theory and conventional practices can address the same cases without extra vocabulary or procedures.",
+    "discriminator": "A new concept is merely renamed success, loses binding distinctions, or works only on familiar cases; pure discovery unrelated to an engineering undertaking does not suffice.",
+    "verdict": "The object of engineering inquiry includes the conceptual conditions that make alternatives intelligible. Explicitly separates arrangement-level domain competence from human categories of explanation and consciousness.",
+    "stop": "Actual claims of superior nonhuman understanding require unfamiliar domain tasks, independent evidence, recovery and cost measurements."
+  }
+}

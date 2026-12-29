@@ -1,0 +1,112 @@
+{
+  "id": "cycle-063",
+  "targets": [
+    "P12"
+  ],
+  "decision": "Permit bounded inquiry into an excluded family of interventions without permitting an unverified deployment. Compare budget and results before institutionalizing it.",
+  "predecessor": "Kuhn, Feyerabend, existing observability and closure arguments; active learning and hypothesis-space search already motivate the finite model.",
+  "defeat": "If an alternative family adds no warranted candidate or its costs exceed its gains, maintain the incumbent; failure on out-of-family targets must remain visible.",
+  "roles": [
+    "kuhnian",
+    "feyerabendian",
+    "lakatosian",
+    "cyberneticist"
+  ],
+  "objections": [
+    {
+      "role": "kuhnian",
+      "attack": "A successful evaluator can remain confined to the incumbent formulation; changing it may sacrifice useful prior achievements.",
+      "disposition": "reformulate",
+      "reason": "Separate candidate family and acceptance predicate; preserve historical performance.",
+      "impact": "Evaluate an excluded family and retain losses.",
+      "material": true,
+      "id": "063-a"
+    },
+    {
+      "role": "feyerabendian",
+      "attack": "Critics trained in the same admissible vocabulary can never develop an incompatible alternative.",
+      "disposition": "reformulate",
+      "reason": "Authorize a bounded rival inquiry independent of the incumbent method but not exempt from warrants.",
+      "impact": "Provide a counter-formulation lane.",
+      "material": true,
+      "id": "063-b"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "A larger family designed to contain more targets is not novel corroboration.",
+      "disposition": "limit",
+      "reason": "Classify the fixture as constructed scope and budget reasoning only.",
+      "impact": "Do not claim measured superiority or novelty.",
+      "material": true,
+      "id": "063-c"
+    },
+    {
+      "role": "cyberneticist",
+      "attack": "Exploration can exhaust resources or affect real systems if not segregated.",
+      "disposition": "limit",
+      "reason": "Exploratory proposals have no deployment authority; enforce proportional budget and review.",
+      "impact": "Keep acceptance and action separate.",
+      "material": true,
+      "id": "063-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "feyerabendian",
+      "target": "kuhnian",
+      "disagreement": "Waiting for an anomaly inside the incumbent frame may suppress the evidence that would make the anomaly legible.",
+      "disposition": "Allow a bounded alternative before crisis when its expected information justifies cost."
+    },
+    {
+      "challenger": "lakatosian",
+      "target": "feyerabendian",
+      "disagreement": "Proliferation without independent warrant can increase noise rather than knowledge.",
+      "disposition": "Same acceptance obligations; count failures and tradeoffs."
+    }
+  ],
+  "progress": {
+    "previous": "Reflexivity previously emphasized revision of evaluators and observation.",
+    "consequence": "Audit generation constraints as distinct from adjudication; test excluded alternatives with bounded resources.",
+    "rival": "Kuhn, Feyerabend and established hypothesis-space/active-learning reasoning.",
+    "evidence_class": "64 finite cases with exact evaluation, selected secondary passages.",
+    "blocker": "No comparative empirical efficacy or distinctive theoretical priority."
+  },
+  "dependent_review": {
+    "P13": "The synthesis requires reflexive inquiry, now including the search space; the objective and authority constraints survive. No new universal duty to proliferate."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "08a82225fddd842ff0fbb9afcbee288b3f654cfebfa0c14890356ad94fe3d5c2",
+    "manuscript/references.md": "217babf3327a80671c3904f70e5efb778124a2ccc4ff7df372cccb79f6263878",
+    "research/evidence.json": "cb7dfaf44483f070f9ca28ca7caf0fd1fc5a69193d35b9e9a142067a73e6f9d5",
+    "arguments/graph.json": "4870f5c2e940f47bd772e79000dced85a67858d5db73d1a23d43ef333115d0b2"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/hypothesis_space_fixture_result.json",
+      "scope": "Two families, four query budgets, eight targets; 64 combinations",
+      "limit": "Constructed functions, noiseless oracle, not actual harness cost or validation."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/thomas-kuhn/",
+      "scope": "Selected sections 2–4",
+      "limit": "Secondary reading; no direct full text of Kuhn."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/feyerabend/",
+      "scope": "Introduction and selected early work discussion",
+      "limit": "Secondary reading; no full text of Against Method."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "5f9ddec156add10930c44debe04066f64d74f928"
+}

@@ -1,0 +1,314 @@
+{
+  "kind": "finite administrative dependency model",
+  "domains": [
+    "sponsor",
+    "assurance",
+    "external"
+  ],
+  "designs": {
+    "two_reviewers_one_domain": {
+      "paths": [
+        [
+          "sponsor",
+          "sponsor",
+          "sponsor"
+        ],
+        [
+          "sponsor",
+          "sponsor",
+          "sponsor"
+        ]
+      ],
+      "rows": [
+        {
+          "blocked": [],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "external"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        }
+      ],
+      "minimal_cut_sets": [
+        [
+          "sponsor"
+        ]
+      ],
+      "single_domain_failures_survived": 2
+    },
+    "independent_disposition_shared_evidence": {
+      "paths": [
+        [
+          "sponsor",
+          "assurance",
+          "assurance"
+        ]
+      ],
+      "rows": [
+        {
+          "blocked": [],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "external"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        }
+      ],
+      "minimal_cut_sets": [
+        [
+          "sponsor"
+        ],
+        [
+          "assurance"
+        ]
+      ],
+      "single_domain_failures_survived": 1
+    },
+    "independent_end_to_end": {
+      "paths": [
+        [
+          "assurance",
+          "assurance",
+          "assurance"
+        ]
+      ],
+      "rows": [
+        {
+          "blocked": [],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "sponsor"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "external"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        }
+      ],
+      "minimal_cut_sets": [
+        [
+          "assurance"
+        ]
+      ],
+      "single_domain_failures_survived": 2
+    },
+    "two_end_to_end_domains": {
+      "paths": [
+        [
+          "assurance",
+          "assurance",
+          "assurance"
+        ],
+        [
+          "external",
+          "external",
+          "external"
+        ]
+      ],
+      "rows": [
+        {
+          "blocked": [],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "sponsor"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "external"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": true
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external"
+          ],
+          "objection_reaches_disposition": false
+        },
+        {
+          "blocked": [
+            "assurance",
+            "external",
+            "sponsor"
+          ],
+          "objection_reaches_disposition": false
+        }
+      ],
+      "minimal_cut_sets": [
+        [
+          "assurance",
+          "external"
+        ]
+      ],
+      "single_domain_failures_survived": 3
+    }
+  },
+  "challenge_common_upstream": {
+    "paths": [
+      [
+        "sponsor",
+        "assurance",
+        "assurance",
+        "assurance"
+      ],
+      [
+        "sponsor",
+        "external",
+        "external",
+        "external"
+      ]
+    ],
+    "survives_sponsor_block": false
+  },
+  "limits": "Assumes valid objection exists and each path works unless a named domain blocks it; no detection errors, collusion likelihood, costs, delays or legal entitlement. Reachability is not truth, binding veto, or guaranteed remediation. Not empirical data."
+}

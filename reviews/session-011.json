@@ -1,0 +1,18 @@
+{
+  "cycle": 11,
+  "scope": [
+    "01",
+    "04",
+    "06",
+    "11"
+  ],
+  "author_interventions": 0,
+  "pending_alignment": 0,
+  "sources_new": 1,
+  "word_count": 23360,
+  "model_independence": false,
+  "measured_cost": null,
+  "human_time": null,
+  "publication_ready": false,
+  "fixture": "experiments/oracle_fixture_result.json"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "cycle-054",
+  "targets": [
+    "P12"
+  ],
+  "decision": "Require rival-relative, independently specified consequences for claims of general improvement; report defensive repair separately.",
+  "predecessor": "Lakatos’s progressive/degenerating research programmes; existing independent challenge and evaluator-change provisions.",
+  "defeat": "If a revision only handles a known defect, it is repair rather than demonstrated general improvement; if a rival yields the same result, it does not establish distinctive empirical content.",
+  "roles": [
+    "lakatosian",
+    "pragmatist",
+    "empiricist"
+  ],
+  "objections": [
+    {
+      "role": "lakatosian",
+      "attack": "Every defeat can be accommodated by scope changes; survival of the book is not progress.",
+      "disposition": "reformulate",
+      "reason": "Distinguish repair, new discrimination and empirical corroboration against rivals; preserve failure records.",
+      "impact": "Do not award research progress for surviving internal objections.",
+      "material": true,
+      "id": "054-a"
+    },
+    {
+      "role": "pragmatist",
+      "attack": "Conceptual clarification can be progress without empirical prediction; a philosophy is not a scientific research programme in every respect.",
+      "disposition": "limit",
+      "reason": "Apply the empirical criterion only to empirical claims; distinguish inferential and normative advances.",
+      "impact": "Do not force artificial predictions from the definition of engineering.",
+      "material": true,
+      "id": "054-b"
+    },
+    {
+      "role": "empiricist",
+      "attack": "A manufactured fixture cannot corroborate an industry-wide claim or comparative advantage.",
+      "disposition": "defend",
+      "reason": "Treat examples as counterexamples or demonstrations within specified assumptions.",
+      "impact": "Maintain empirical comparison as a release blocker.",
+      "material": true,
+      "id": "054-c"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "lakatosian",
+      "disagreement": "A scientific criterion is not a universal philosophical criterion.",
+      "disposition": "Use distinct evidence classes."
+    },
+    {
+      "challenger": "lakatosian",
+      "target": "empiricist",
+      "disagreement": "Repair and independent corroboration need a before/after and rival comparison, not simply a test label.",
+      "disposition": "Record rival and change in inference explicitly."
+    }
+  ],
+  "progress": {
+    "previous": "Separate known defect correction from new challenge transfer.",
+    "consequence": "Distinguish rival-relative inferential advance, defensive repair, and actual corroboration; audit trajectories of repeated defense.",
+    "rival": "Existing G5/G6, double-loop learning and research programme methodology",
+    "evidence_class": "methodological clarification, no empirical corroboration",
+    "blocker": "Independent adjudication and actual comparative research."
+  },
+  "dependent_review": {
+    "P13": "Final synthesis must not claim empirical progress or originality solely from surviving these cycles."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "fe66802e1153124837459c3938f144dee4867f7e667547230b99a3a43a05b48b",
+    "arguments/graph.json": "c69f8e855b195d25cc09d42e89cf94e7155af63d81f338b1d78bd787a617d025",
+    "manuscript/references.md": "4c5cefde540c6a588845e105bec6500a090a33b6ba081fd76ba031ad93e8c965",
+    "research/evidence.json": "2ce29c6f24a714b9158187bdedf7c7002ce9d009640bbddbfd3bd0ced70c5b91"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manually recorded cross-attacks; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/lakatos/",
+      "scope": "secondary_selected_passages; Discussion of progress and degeneration, online lines 197–206.",
+      "limit": "Theoretical and empirical progress of research programmes; novelty relative to competitors and corroboration; philosophy application is ours."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "6ce0f6ad3e29921e44a22ab99a77a1d7e962b3bc"
+}

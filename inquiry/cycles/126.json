@@ -1,0 +1,96 @@
+{
+  "id": "cycle-126",
+  "targets": [
+    "P09",
+    "P10"
+  ],
+  "decision": "Investigate the changed constraint and admit a warranted successor revision rather than preserving the historical arrangement.",
+  "predecessor": "P09/A-008; P10; Schumpeter [142,177]; Mao [178,179].",
+  "defeat": "No internally generated change, competing cause, continuing independent obligation or superior retention can defeat a particular displacement claim.",
+  "roles": [
+    "marxist",
+    "pragmatist",
+    "hegelian"
+  ],
+  "objections": [
+    {
+      "id": "126-1",
+      "role": "marxist",
+      "attack": "disposition of productive power is not settled by technical succession",
+      "disposition": "limit",
+      "reason": "retain the separation of technical change from social appropriation",
+      "impact": "P09, P10",
+      "material": true
+    },
+    {
+      "id": "126-2",
+      "role": "pragmatist",
+      "attack": "stable methods and mature bottleneck analysis may be justified and already detect shifts",
+      "disposition": "limit",
+      "reason": "no novelty or compulsory disruption; distinguish institutional prohibition from warranted stability",
+      "impact": "P09, P10",
+      "material": true
+    },
+    {
+      "id": "126-3",
+      "role": "hegelian",
+      "attack": "a changed condition can be exogenous and several tensions may coexist",
+      "disposition": "limit",
+      "reason": "constructed mechanism, not a universal causal law; investigate rivals and actual obligations",
+      "impact": "P09, P10",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P12": "Targeted dependency review: changing warrants do not change independent obligations, moral standing, authority or social distribution commitments.",
+    "P13": "Targeted dependency review: changing warrants do not change independent obligations, moral standing, authority or social distribution commitments.",
+    "P11": "Targeted dependency review: changing warrants do not change independent obligations, moral standing, authority or social distribution commitments."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/09.md": "4674a65841135bc367bf84b249ff0cdded51b127add3ddfa82bb6fdaf328ad55",
+    "manuscript/chapters/10.md": "8abf9b4c5c685cd5165eecb5363d55a68941202537592f362b7c4cec2edec8b9",
+    "manuscript/references.md": "a640635d2cb2261fc93e2b97eb24c1c4bb4a9c5584ba9b5b7cf90bb78bbe9f4d",
+    "research/evidence.json": "a009a51e96827073f20584d857498aa7f4bccf20548d2a434bad95b8b2bbb80a",
+    "research/source-notes/cycle-126-127.md": "8c24caf2179f4792edf24db8b07c062f8ca325e3b39ae280f22de3e3a6bfc106",
+    "arguments/graph.json": "2c2adb92261145d86db1a303622941de791fd904fe950eb45f19724080140937"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial perspectives, not independent reviewers.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "manuscript/chapters/09.md",
+      "scope": "Conceptual inference; primary textual access recorded in research/source-notes/cycle-126-127.md.",
+      "limit": "Selected primary passages and conceptual analysis of a constructed mechanism; same-model review, no independent historical, field or live-agent confirmation."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "0f4fe395b1337570b02da14cabb32bd6b502968f",
+  "cross_attacks": [
+    {
+      "challenger": "marxist",
+      "target": "pragmatist",
+      "disagreement": "disposition of productive power is not settled by technical succession",
+      "disposition": "retain the separation of technical change from social appropriation"
+    }
+  ],
+  "progress": {
+    "previous": "P09/A-008; P10; Schumpeter [142,177]; Mao [178,179].",
+    "consequence": "Engineering transformations can change the leading material tension and establish a successor whose own organization becomes contestable; neither role nor method gains immunity from prior success.",
+    "rival": "Mature bottleneck analysis, organizational learning, lifecycle economics.",
+    "evidence_class": "Conceptual conditional argument",
+    "blocker": "Selected primary passages and conceptual analysis of a constructed mechanism; same-model review, no independent historical, field or live-agent confirmation."
+  },
+  "counterframe": {
+    "rival": "Mature bottleneck analysis, organizational learning, lifecycle economics.",
+    "steelman": "A mature rival can already challenge rules and retire justifiedly obsolete means; compare the same obligations and costs.",
+    "incumbent_advantage": "Stable routines can preserve warranted knowledge and reduce inquiry costs.",
+    "discriminator": "No internally generated change, competing cause, continuing independent obligation or superior retention can defeat a particular displacement claim.",
+    "verdict": "Engineering transformations can change the leading material tension and establish a successor whose own organization becomes contestable; neither role nor method gains immunity from prior success.",
+    "stop": "Selected primary passages and conceptual analysis of a constructed mechanism; same-model review, no independent historical, field or live-agent confirmation."
+  }
+}

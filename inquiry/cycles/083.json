@@ -1,0 +1,107 @@
+{
+  "id": "cycle-083",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival.",
+  "predecessor": "Scientific management already codifies and improves methods, including training; mature organizational learning and independent assurance already test authority and adaptation.",
+  "defeat": "No measured performance of matched institutional arrangements or established novelty relative to the combined rival.",
+  "roles": [
+    "foucauldian",
+    "pragmatist",
+    "longinoian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "083-a",
+      "role": "foucauldian",
+      "attack": "An executable planning room can intensify control even if it reduces effort.",
+      "disposition": "defend",
+      "reason": "Distinguish technical function from allocation of power; no presumption of emancipation.",
+      "impact": "Trace who controls the evidence and decision.",
+      "material": true
+    },
+    {
+      "id": "083-b",
+      "role": "pragmatist",
+      "attack": "Standardized instructions and central planning can enhance learning and quality.",
+      "disposition": "limit",
+      "reason": "Taylor explicitly argues this; allow a centralized comparator to win.",
+      "impact": "No blanket rejection of standardization.",
+      "material": true
+    },
+    {
+      "id": "083-c",
+      "role": "longinoian",
+      "attack": "A right to report dissent is insufficient without uptake and protected evidence.",
+      "disposition": "reformulate",
+      "reason": "Specify evidence preservation and consequential adjudication at arrangement level.",
+      "impact": "Test conflicting task premises.",
+      "material": true
+    },
+    {
+      "id": "083-d",
+      "role": "lakatosian",
+      "attack": "The proposed discriminator may be satisfied by established double-loop learning and IV&V.",
+      "disposition": "defer",
+      "reason": "Keep that composite rival in the comparison; no superiority claim.",
+      "impact": "Open incremental utility question.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "foucauldian",
+      "disagreement": "Instruction and planning are not intrinsically disciplinary in the objectionable sense; test consequences and authority.",
+      "disposition": "Allow centralized planning with effective correction; do not mistake a topology for capture."
+    }
+  ],
+  "progress": {
+    "previous": "Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Compare industrialization not only by task substitution but by the actual allocation of problem formulation, inquiry, evidence and judgment; labor-process theory supplies a direct predecessor.",
+    "consequence": "Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival.",
+    "rival": "Scientific management already codifies and improves methods, including training; mature organizational learning and independent assurance already test authority and adaptation.",
+    "evidence_class": "Selected primary textual passages and constructed contrasts; same-model role analysis.",
+    "blocker": "No measured performance of matched institutional arrangements or established novelty relative to the combined rival."
+  },
+  "dependent_review": {
+    "P12": "Reviewed against 12: Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Evaluation of an industrialized engineering arrangement must include problem-to-warrant cost and adoption, not just generation speed; earlier abstraction methods are serious comparators. The present change does not revise objectives, authority, evidence standards or moral standing. Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival. This does not establish no measured performance of matched institutional arrangements or established novelty relative to the combined rival.",
+    "P13": "Reviewed against 13: Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical consequence: Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example. The present change does not revise objectives, authority, evidence standards or moral standing. Compare the authority to revise methods and challenge task premises, not simply the degree of mechanization; Taylorist planning is a serious rival. This does not establish no measured performance of matched institutional arrangements or established novelty relative to the combined rival."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "1d785d339ef61a90b3b25f9e95f88ea4e5976b11967f929541cee87fa7ebc123",
+    "arguments/graph.json": "ee90e9299d53fbce87b49376c107fac70264a92b7bb8e4d15ee75998a728d3b6",
+    "research/evidence.json": "c6a2bee72719fc2a50303cc2a21d6d4f7cfbd2b720ae24aecdf6763384dfee05",
+    "manuscript/references.md": "af3a01b470d3998dc8253eaf6ec1e1bcc29057d2b7d9da9bd5909ebee4cfa9f8",
+    "research/source-notes/cycle-083.md": "ffd36f4f94d44c54b1b8f3300240227ed78b61ed8f2214cb089b2178c477ee7b",
+    "manuscript/preface.md": "dfa7418949926e34558c74281f4eeaca351fdb224a10761869168ef0d753f536"
+  },
+  "blockers": [
+    "083-d"
+  ],
+  "review_mode": "Same-model manual adversarial reasoning using current chapter, graph, prior records and proposition packets; no independent review or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://www.gutenberg.org/cache/epub/6435/pg6435.html",
+      "scope": "Chapter II, four principles, planning room, task idea and comparison to surgical training.",
+      "limit": "Taylor advocates recording worker knowledge, management planning and instruction; his claims of results are not independently verified."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "f7aec7b120a1bf0b61874f25ec95133bf65b23f2",
+  "counterframe": {
+    "rival": "Scientific management already codifies and improves methods, including training; mature organizational learning and independent assurance already test authority and adaptation.",
+    "steelman": "Existing traditions can recognize the distinctions without committing to a new philosophy; evaluate them at equal capability and authority.",
+    "incumbent_advantage": "Makes the distinction explicit within the book’s objective-accountable and materialist framework; incremental advantage remains unestablished.",
+    "discriminator": "Equal-capability held-out premise-conflict tasks under centralized and distributed arrangements with the same acceptance rights; compare recognition, authorized disposition, and cost.",
+    "verdict": "Bounded conceptual clarification supported; no priority or practical superiority established.",
+    "stop": "No measured performance of matched institutional arrangements or established novelty relative to the combined rival."
+  }
+}

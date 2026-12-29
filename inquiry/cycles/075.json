@@ -1,0 +1,132 @@
+{
+  "id": "cycle-075",
+  "targets": [
+    "P03"
+  ],
+  "decision": "Distinguish shortage of capacity from shortage of workers admitted by institutional arrangements; historical professional identity cannot certify necessary competence.",
+  "predecessor": "Social history of computing, gendered labor markets and sociology of professions already explain recognition and exclusion.",
+  "defeat": "Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor.",
+  "roles": [
+    "abbottian",
+    "foucauldian",
+    "bhaskarian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "abbottian",
+      "attack": "A professional boundary is not merely a technical mistake; it may serve jurisdictional purposes.",
+      "disposition": "reformulate",
+      "reason": "Analyze the boundary as an institutionally produced condition of supply, not a capacity test.",
+      "impact": "Adds an intervention distinction to P03.",
+      "material": true,
+      "id": "075-a"
+    },
+    {
+      "role": "foucauldian",
+      "attack": "Recognition itself can constitute who is counted as an expert.",
+      "disposition": "reformulate",
+      "reason": "Use historically documented occupational identity and alternative work arrangements.",
+      "impact": "Distinguish capability and recognition.",
+      "material": true,
+      "id": "075-b"
+    },
+    {
+      "role": "bhaskarian",
+      "attack": "Selected enterprises cannot establish the general cause of shortages.",
+      "disposition": "limit",
+      "reason": "Restrict the case to existence of alternative arrangements and reported recruitment.",
+      "impact": "No population-level or quantitative effect claimed.",
+      "material": true,
+      "id": "075-c"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Social histories already establish that technical expertise is socially constituted.",
+      "disposition": "defer",
+      "reason": "No new historical priority is claimed; incremental diagnostic utility requires comparison.",
+      "impact": "Originality remains open.",
+      "material": true,
+      "id": "075-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "bhaskarian",
+      "target": "foucauldian",
+      "disagreement": "Evidence of a boundary and its effects in selected cases does not establish its contribution to the entire labor market.",
+      "disposition": "Separate demonstrated existence from prevalence and causal magnitude."
+    }
+  ],
+  "progress": {
+    "previous": "P03 distinguished profession from practice but treated the conditions for recognizing expertise mostly abstractly.",
+    "consequence": "Distinguish shortage of capacity from shortage of workers admitted by institutional arrangements; historical professional identity cannot certify necessary competence.",
+    "rival": "Social history of computing, gendered labor markets and sociology of professions already explain recognition and exclusion.",
+    "evidence_class": "Documentary historical comparison with mixed primary, abstract and publisher access; internal analysis.",
+    "blocker": "Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor."
+  },
+  "dependent_review": {
+    "P04": "Reviewed existing claim: For software work directed toward an instrumental end, warranted understanding enables useful behavior and justified change; textual volume and authorship are not adequate measures. Historical consequence: Manual encoding can be delegated without assuming that domain correctness is delegated; establish translation obligations separately. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P05": "Reviewed existing claim: A method loses instrumental warrant when its continued preference is governed by subordinate requirements or rewards despite credible comparative evidence against its contribution to the declared end. Distinguish procedural, incentive and evidential displacement from legitimate goal revision or competing objectives. Formal permission and one-time acceptance need not change the premises governing subsequent recognition and allocation; trace decisions over the relevant horizon. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P06": "Reviewed existing claim: Engineering claims need proportionate, claim-specific warrants; artifact validity, environmental correspondence, instrumental effectiveness and comparative justification are distinct. Proof and experiment are complementary where their scopes differ. An internally determinate rule can have an unsettled domain interpretation; a discriminating case must be resolved against the relevant domain commitment, not additional tests generated from the same ambiguity. Settlement, termination for cost and epistemic warrant are distinct: record the discriminating observation and unresolved warrant. Historical consequence: Distinguish installed verification instruments, actual use, evidential relevance and organizational uptake. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P07": "Reviewed existing claim: Progress is improvement relative to a declared end or a warranted increase in capacity to intervene. Indicators may cease to track ends when incentives change available interventions; output and nonproduction are equally subject to verification. Inquiry itself is instrumental: additional information is justified by its decision value, costs, reusable benefits and mandatory constraints. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P08": "Reviewed existing claim: Lower input costs are not sufficient evidence of progress; wider lifecycle resource consequences and value must be considered. Compare the technical conditions created by an intervention and their effects on subsequent feasible changes, not only immediate consumption. Historical consequence: Separate obligation elimination, delegated execution and organizational accounting transfer. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P09": "Reviewed existing claim: Social appraisal includes broader costs, distribution and possible nonhuman claims, with independently credible moral uncertainty warranting proportionate precaution. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P10": "Reviewed existing claim: Factory designs should be compared at outcome level against simpler arrangements; do not assume simulated human roles or agent counts establish competence. Production closure excludes better warranted non-producing outcomes at the problem-level decision boundary; specialization is not sufficient evidence of closure. The authority to admit an already warranted alternative is distinct from the economic decision to search for one; expanded admissibility does not warrant compulsory inquiry. Mature systems decision analysis already recognizes inaction and revisable criteria; the proposed diagnostic tests actual authority and outcome recognition, not whether a methodology names the option. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P11": "Reviewed existing claim: Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P12": "Reviewed existing claim: Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required.",
+    "P13": "Reviewed existing claim: Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical consequence: Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example. Boundary of cycle: Retrospective testimony and historical abstracts cannot establish prevalence, pay effects or the counterfactual availability of all excluded labor. The new distinction supplements this proposition without changing its warrant or ratified commitments; no dependent text change required."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/03.md": "fda67e1e2ed398325c0b6e1dba44f7e547d0d4679a651f497b239ec495d734f4",
+    "research/evidence.json": "d13b3fe26dda81c2813a034905a63ffe624993ce2f438dd6186a245ea122610c",
+    "manuscript/references.md": "24fde74f10d11db5f34aebe3191a01aeaf492159c1bc70b96334e190f5b83f17",
+    "arguments/graph.json": "3de49a252d98b8b710b04dd0d70ac31d864dea97e7cae71370e9c4fb53ff2c0e",
+    "research/source-notes/cycle-075.md": "f8094fa12f65abf512e225b7c85407e0f3f89ac8ba4aeb2fa5df9d547da3ff53"
+  },
+  "blockers": [
+    "075-d"
+  ],
+  "review_mode": "Same-model manual role-lens and cross-attack analysis, frozen proposition packet; no external runner or independent peer review.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://mitpress.mit.edu/9780262517966/the-computer-boys-take-over/",
+      "scope": "Publisher description of the 2012 paperback of the 2010 book; professionalization chapter abstract indexed separately.",
+      "limit": "History of computing expertise as organizational and professional formation; not a full reading."
+    },
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1086/682955",
+      "scope": "Publisher abstract and article metadata.",
+      "limit": "Author argues that masculine cultural identity became a resource for professional authority; no independent causal estimate."
+    },
+    {
+      "kind": "source",
+      "locator": "https://mitpress.mit.edu/9780262534536/recoding-gender/",
+      "scope": "Publisher description of later paperback; author Q&A at https://mitpress.mit.edu/recoding-gender-and-leaning-in-a-qa-with-janet-abbate/",
+      "limit": "Gendered recruitment, occupational redefinition, and early software entrepreneurs; selected author Q&A also consulted, not the whole book."
+    },
+    {
+      "kind": "source",
+      "locator": "https://ethw.org/Oral-History:Dame_Stephanie_(Steve)_Shirley",
+      "scope": "Interview introduction; formation of company; Finding the Programmers; account of Elsie Shutt.",
+      "limit": "Participant retrospective describing home-based software work and recruitment; no direct quotation; cannot establish relative productivity or prevalence."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "72d123604decb49814e8906c9092f14c3ad8264c",
+  "counterframe": {
+    "rival": "Social history of computing, gendered labor markets and sociology of professions already explain recognition and exclusion.",
+    "steelman": "The existing historical and theoretical accounts identify the mechanism without requiring the book’s terminology.",
+    "incumbent_advantage": "A unified distinction between competence, technical warrant, social recognition and institutional reproduction; incremental explanatory utility unestablished.",
+    "discriminator": "Compare applicants with comparable demonstrated competence under different hiring or work arrangements, while tracing the actual bottleneck and required obligations.",
+    "verdict": "Compatible and more precise historical interpretation, no rival-relative superiority or historical priority established.",
+    "stop": "Do not infer beyond the available documents. Further archival or comparative evidence is required."
+  }
+}

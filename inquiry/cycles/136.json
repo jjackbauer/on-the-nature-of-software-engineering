@@ -1,0 +1,89 @@
+{
+  "id": "cycle-136",
+  "targets": [
+    "P11",
+    "P13"
+  ],
+  "decision": "Adopt a comparative research hypothesis without asserting superior agents. Retain human-accessible reasons when independently required.",
+  "predecessor": "Post-anthropocentrism identifies nonhuman performers but needs a criterion for opportunity cost of representational restrictions.",
+  "defeat": "Conventional refactoring reaches equal inquiry outcomes at lower or equal total cost; representation loses binding distinctions; performance is memorization or oracle dependence.",
+  "roles": [
+    "mind",
+    "pragmatist",
+    "empiricist"
+  ],
+  "objections": [
+    {
+      "id": "136-1",
+      "role": "mind",
+      "attack": "Distributed performance does not establish understanding or consciousness.",
+      "disposition": "limit",
+      "reason": "Require evidence of novel discovery, correction, transfer and successor recovery; keep moral standing separate.",
+      "impact": "P11, P13",
+      "material": true
+    },
+    {
+      "id": "136-2",
+      "role": "pragmatist",
+      "attack": "Mature code can expose domain invariants just as a graph can.",
+      "disposition": "defend",
+      "reason": "Compare viable alternative arrangements, not graph labels, and count full costs.",
+      "impact": "P11, P13",
+      "material": true
+    },
+    {
+      "id": "136-3",
+      "role": "empiricist",
+      "attack": "The Langlands analogy cannot establish software performance.",
+      "disposition": "limit",
+      "reason": "Retain as analogy and preserve existing protocol; no synthetic result claimed as a live trial.",
+      "impact": "P11, P13",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P12": "Targeted dependency review: Retain independent warrants and authority to revise."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "81659480a75b1c96f5048e5f714c2d66e3bc80c13ff42dcf5b7fefb1c7e15ea2"
+  },
+  "blockers": [],
+  "review_mode": "Same-model direct inquiry; four linked topics integrated in one batch against v0.53; not independent cycles.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "research/necessity/theory.md",
+      "scope": "Assess forgone warranted discoveries and interventions relative to a feasible alternative, total cost, correction and transfer; distinguish distributed epistemic competence from consciousness.",
+      "limit": "Same-model direct inquiry, no independent reviewer or live trials; selected passages and targeted dependency review, not complete continuous baseline reread."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "e787c4bfb26c7e50b4b76f219b00c51f5265db78",
+  "cross_attacks": [
+    {
+      "challenger": "mind",
+      "target": "pragmatist",
+      "disagreement": "Distributed performance does not establish understanding or consciousness. / Mature code can expose domain invariants just as a graph can.",
+      "disposition": "The core intellectual precedents are strong. The hypothesis concerns the cost of excluding viable representations; no independent performance comparison was executed."
+    }
+  ],
+  "progress": {
+    "previous": "Post-anthropocentrism identifies nonhuman performers but needs a criterion for opportunity cost of representational restrictions.",
+    "consequence": "Adopt a comparative research hypothesis without asserting superior agents. Retain human-accessible reasons when independently required.",
+    "rival": "Brooks, Simon, Hutchins, mature conventional abstraction and independent assurance.",
+    "evidence_class": "Conceptual deduction and hypothesis; not empirical result",
+    "blocker": "Further historical causal attribution requires additional primary records; empirical agent claims require isolated live execution and independent adjudication. No publication approval."
+  },
+  "counterframe": {
+    "rival": "Brooks, Simon, Hutchins, mature conventional abstraction and independent assurance.",
+    "steelman": "The core intellectual precedents are strong. The hypothesis concerns the cost of excluding viable representations; no independent performance comparison was executed.",
+    "incumbent_advantage": "Mature alternatives explain specific cases without a new terminology or universal theory.",
+    "discriminator": "Conventional refactoring reaches equal inquiry outcomes at lower or equal total cost; representation loses binding distinctions; performance is memorization or oracle dependence.",
+    "verdict": "The core intellectual precedents are strong. The hypothesis concerns the cost of excluding viable representations; no independent performance comparison was executed.",
+    "stop": "Further historical causal attribution requires additional primary records; empirical agent claims require isolated live execution and independent adjudication. No publication approval."
+  }
+}

@@ -1,0 +1,6 @@
+# Contestability and administrative common causes
+
+Run `python experiments/contestability_fixture.py`. Four explicitly specified dependency graphs are evaluated against all eight subsets of three administrative domains. An objection is assumed valid; the outcome is reachability to an authorized disposition, not its truth or uptake. An additional common-upstream challenge checks that nominally separate paths fail together when they share a sponsor-controlled prerequisite. These are logical consequences of stipulated dependencies, not observations of an organization.
+
+## Proposed real-world comparison (not executed)
+Compare matched consequential change reviews using the same seeded defects, assessor and review budget. Pre-register defect truth independently of the principal. Vary the independence of evidence, persistence and disposition separately. Include benign cases, incorrect objections, and a deliberately withheld but authorized evidence channel. Measure detection, preserved unfavorable reports, adjudication quality, unresolved cases, latency and costs. Include a challenge set unavailable when the review procedure is tuned. Do not assume the second route is legally entitled to access every record. A favorable result must not be inferred from the number of dissent reports.

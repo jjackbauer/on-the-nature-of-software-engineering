@@ -1,0 +1,18 @@
+{
+  "unknown_citation": {
+    "rejected": true,
+    "diagnostic": "G1 structural checks: FAIL | 13 chapters | 13 propositions | 138 sources | 0 pending alignment\nERROR: P01: chapter citation inventory mismatch\nG2\u2013G8: semantic review/author approval not certified by this program."
+  },
+  "dependency_cycle": {
+    "rejected": true,
+    "diagnostic": "G1 structural checks: FAIL | 13 chapters | 13 propositions | 138 sources | 0 pending alignment\nERROR: Dependency cycle at P01\nERROR: Dependency cycle at P01\nERROR: Dependency cycle at P01\nERROR: Dependency cycle at P01\nERROR: Dependency cycle at P01\nERROR: Dependency cycle at P01\nG2\u2013G8: semantic review/author approval not certified by this program."
+  },
+  "pending_and_resolved": {
+    "rejected": true,
+    "diagnostic": "G1 structural checks: FAIL | 13 chapters | 13 propositions | 138 sources | 1 pending alignment\nERROR: Alignment simultaneously pending and decided\nG2\u2013G8: semantic review/author approval not certified by this program."
+  },
+  "missing_chapter": {
+    "rejected": true,
+    "diagnostic": "G1 structural checks: FAIL | 13 chapters | 13 propositions | 138 sources | 0 pending alignment\nERROR: Chapter file/order mismatch\nG2\u2013G8: semantic review/author approval not certified by this program."
+  }
+}

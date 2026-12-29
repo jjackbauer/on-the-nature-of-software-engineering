@@ -1,0 +1,127 @@
+{
+  "id": "cycle-088",
+  "targets": [
+    "P09"
+  ],
+  "decision": "Diagnose restricted access separately from material scarcity and cost recovery.",
+  "predecessor": "Veblen’s pecuniary restriction, Perelman’s appropriation critique and standard nonrival/excludable knowledge economics (Romer).",
+  "defeat": "No empirical scarcity attribution, dynamic welfare conclusion or novelty demonstration.",
+  "roles": [
+    "marxist",
+    "pragmatist",
+    "empiricist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "role": "marxist",
+      "attack": "A capacity not used for financial reasons can be invisible to a production metric; demand expressed in prices is not human need.",
+      "disposition": "reformulate",
+      "reason": "Report served and idle capacity independently from private balance and do not equate willingness to pay with need.",
+      "impact": "Expose different objective functions under the same capacity.",
+      "material": true,
+      "id": "088-a"
+    },
+    {
+      "role": "pragmatist",
+      "attack": "Restrictions can finance continuing investment, protect quality, or manage peak load; idle capacity alone cannot identify needless exclusion.",
+      "disposition": "limit",
+      "reason": "Add a cost-recovery constraint and a real physical limit; explicitly exclude dynamic financing from the model.",
+      "impact": "Require comparison of viable arrangements and obligations.",
+      "material": true,
+      "id": "088-b"
+    },
+    {
+      "role": "empiricist",
+      "attack": "The small example is a restatement of standard pricing arithmetic, not evidence that AI infrastructure is withheld.",
+      "disposition": "defend",
+      "reason": "Make assumptions explicit, execute enumeration, report only logical contrast.",
+      "impact": "Require actual demand, cost and capacity records for attribution.",
+      "material": true,
+      "id": "088-c"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Veblen, Perelman and standard innovation economics already explain the main mechanisms.",
+      "disposition": "defer",
+      "reason": "No new theory of scarcity or superiority of the book’s diagnostic established.",
+      "impact": "Use matched cases to test incremental diagnostic utility.",
+      "material": true,
+      "id": "088-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "A profitable restriction can coexist with justified provision and reproduction costs; a static comparison cannot decide dynamic welfare.",
+      "disposition": "Keep cost recovery and physical capacity separate and retain the need to compare financing and other legitimate objectives."
+    }
+  ],
+  "progress": {
+    "previous": "Social appraisal includes broader costs, distribution and possible nonhuman claims, with independently credible moral uncertainty warranting proportionate precaution. Separate the technical form of software from its contractual and revenue form; a change of price or contract may alter institutional incentives without changing the operation performed. Distinguish savings in purchased skill, total engineering cost, maintenance of competence and social distribution; industrial displacement does not certify improvement. Distinguish the technical reduction in total necessary work for a specified service from the social appropriation of that reduction in time, income and authority. The mode of production mediates distributional harm; a specific artifact may still contribute causally through its design or costs. Distinguish the general intellect as socially developed productive power from machine cognition, direct labor hours, Marxian value and commercial revenue; demonstrated labor saving may preserve useful capacity while eliminating billable work.",
+    "consequence": "Diagnose restricted access separately from material scarcity and cost recovery.",
+    "rival": "Veblen’s pecuniary restriction, Perelman’s appropriation critique and standard nonrival/excludable knowledge economics (Romer).",
+    "evidence_class": "Selected source passages or abstracts; same-model manual role-lens review; executed finite enumeration",
+    "blocker": "No empirical scarcity attribution, dynamic welfare conclusion or novelty demonstration."
+  },
+  "dependent_review": {
+    "P10": "A software factory may be production-closed when the effective intervention concerns access; current test still requires warranted comparability.",
+    "P11": "Access to a model does not confer all operational capacities; distinguish material constraints from authorization.",
+    "P12": "Preserve the ability to compare non-production alternatives without presuming economic or policy authority.",
+    "P13": "The anti-determinist synthesis is strengthened; no normative extension beyond A-008."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/09.md": "ef41bbff28f67200db15e6a151b3f0f3a065b1cf98739ebed444047b384aad37",
+    "arguments/graph.json": "4c66cefdbae4f0fc59392b7d917e1466a7d492c498d966ef584cbfa1d1936739",
+    "manuscript/references.md": "6dbc1989d1b7afaca401f88d9081f0c5fb1d5d8324eb290e47d1454c5e474363",
+    "research/evidence.json": "6b3ade12d55f64faf46e725ab96c9e1998b2b9338f4e1e5f8c9e61063f8d6449",
+    "research/source-notes/cycle-088.md": "d66439fa1019ee5c45b36300587de6674b8e153049b931e48d2a6730e80e11d8"
+  },
+  "blockers": [
+    "088-d"
+  ],
+  "review_mode": "Same-model manual adversarial and cross-attack passes using proposition packets, chapter, graph, source extracts and prior records; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://www.gutenberg.org/cache/epub/20694/pg20694-images.html",
+      "scope": "Passages around printed pp. 168–170 on limiting industrial use and pecuniary returns",
+      "limit": "Veblen’s diagnosis of restriction for financial gain is an antecedent; not a claim that every idle resource is socially wasteful."
+    },
+    {
+      "kind": "source",
+      "locator": "https://link.springer.com/book/10.1007/978-1-137-07929-9",
+      "scope": "Publisher overview and table of contents",
+      "limit": "Identifies intellectual property as a contested institution of appropriation; detailed claims and evidence not verified from the book."
+    },
+    {
+      "kind": "source",
+      "locator": "https://www.nber.org/papers/w3210",
+      "scope": "NBER abstract on nonrival, partially excludable technological knowledge and intentional investment",
+      "limit": "A strong rival explaining how knowledge may be nonrival while restrictions and incentives for investment coexist; no empirical estimate or full model evaluation."
+    },
+    {
+      "kind": "fixture",
+      "locator": "experiments/access_fixture_result.json",
+      "scope": "Four constructed scenarios, ten uniform prices per scenario; profit versus maximum coverage subject to cost recovery",
+      "limit": "Not empirical, no welfare ranking or dynamic investment response; fixed cost and willingness to pay stipulated."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "a458b402e9d872ef2fff5e8f5e9f722c8d950e61",
+  "counterframe": {
+    "rival": "Veblen’s pecuniary restriction, Perelman’s appropriation critique and standard nonrival/excludable knowledge economics (Romer).",
+    "steelman": "Existing industrial organization and innovation economics can predict the quantity differences without the book; it may also explain a restriction as financing innovation.",
+    "incumbent_advantage": "Explicitly links the distinction to the engineering institution and its warranted ends; incremental advantage not demonstrated.",
+    "discriminator": "Collect capacity, offered quantity, actual costs, eligibility, demand and obligations; compare feasible access changes against further production under a specified end.",
+    "verdict": "Clarification and actionable diagnostic; no priority or comparative superiority established.",
+    "stop": "No empirical scarcity attribution, dynamic welfare conclusion or novelty demonstration."
+  },
+  "editorial_followup": "Shortened table labels and defined them in adjacent prose after PDF inspection; numerical results and argument unchanged."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "cycle-090",
+  "targets": [
+    "P09"
+  ],
+  "decision": "Distinguish financing reproduction of shared productive capacity from charging for permission to use it; include upstream maintenance and assurance without preserving unnecessary work.",
+  "predecessor": "Knowledge commons, innovation economics and mature lifecycle costing.",
+  "defeat": "No longitudinal causal evidence or comparative funding analysis.",
+  "roles": [
+    "marxist",
+    "pragmatist",
+    "empiricist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "090-a",
+      "role": "marxist",
+      "attack": "A common license does not abolish wage relations or private appropriation.",
+      "disposition": "reformulate",
+      "reason": "Survey shows paid labor among reporting organizations; license, production relations and funding are distinct.",
+      "impact": "No inference of a post-capitalist economy from open licensing.",
+      "material": true
+    },
+    {
+      "id": "090-b",
+      "role": "pragmatist",
+      "attack": "Funding may be useful regardless of access rules, and a service fee can sustain maintenance.",
+      "disposition": "defend",
+      "reason": "Compare feasible lifecycle arrangements under the same obligations.",
+      "impact": "No general prohibition of fees.",
+      "material": true
+    },
+    {
+      "id": "090-c",
+      "role": "empiricist",
+      "attack": "The survey is selected and retrospective funding is not causal evidence about the security incident.",
+      "disposition": "limit",
+      "reason": "Identify scope and do not infer prevention or global proportion.",
+      "impact": "No causal security claim.",
+      "material": true
+    },
+    {
+      "id": "090-d",
+      "role": "lakatosian",
+      "attack": "Commons economics and maintenance funding theory already entail the distinction.",
+      "disposition": "defer",
+      "reason": "Precedents remain substantial; no matched study.",
+      "impact": "No claim of priority.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "Paid labor inside a shared project does not alone identify the effects of its governance.",
+      "disposition": "Separate labor relation, access and financing; assess actual consequences."
+    }
+  ],
+  "progress": {
+    "previous": "Social appraisal includes broader costs, distribution and possible nonhuman claims, with independently credible moral uncertainty warranting proportionate precaution. Separate the technical form of software from its contractual and revenue form; a change of price or contract may alter institutional incentives without changing the operation performed. Distinguish savings in purchased skill, total engineering cost, maintenance of competence and social distribution; industrial displacement does not certify improvement. Distinguish the technical reduction in total necessary work for a specified service from the social appropriation of that reduction in time, income and authority. The mode of production mediates distributional harm; a specific artifact may still contribute causally through its design or costs. Distinguish the general intellect as socially developed productive power from machine cognition, direct labor hours, Marxian value and commercial revenue; demonstrated labor saving may preserve useful capacity while eliminating billable work. Distinguish physical capacity limits, institutionally restricted access and costs of reproducing capacity; compare technical expansion with changes to access where coverage is the authorized end.",
+    "consequence": "Distinguish financing reproduction of shared productive capacity from charging for permission to use it; include upstream maintenance and assurance without preserving unnecessary work.",
+    "rival": "Knowledge commons, innovation economics and mature lifecycle costing.",
+    "evidence_class": "Selected primary documents, historical reproduction and author abstract; same-model role passes",
+    "blocker": "No longitudinal causal evidence or comparative funding analysis."
+  },
+  "dependent_review": {
+    "P10": "Do not equate zero-priced inputs with the elimination of required work.",
+    "P11": "Exit and autonomy require actual sustained successor capacity.",
+    "P12": "Include lifecycle assurance and upstream obligations in evaluation.",
+    "P13": "Consistent with A-008; no new distributive or ownership rule."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/09.md": "617665c8beb003ce0a8bb2afa26726965c366e001502ca9ee189b4d2f8c05e09",
+    "arguments/graph.json": "1ad8e9e01eef1ca632430ef4d0ac5441b8071449080be39a5d54c4e7f571c99e",
+    "manuscript/references.md": "fc39e29fc6d0a000913ee5a5163e180cea56787b3fd41064f24cd650705aeec3",
+    "research/evidence.json": "c8f714128feea2ed9a47feb79fa74afbea6614e93dc759de51e9421732c0ba98",
+    "research/source-notes/cycle-090.md": "489feda5f2b7e7e121d6effdddb2b9f8feed4ed32bc4dfaac750405972d0d971",
+    "manuscript/preface.md": "4930857c5e706c0f39a9f56a887f347edad2173f3794b17b7a40b310f46e91f6"
+  },
+  "blockers": [
+    "090-d"
+  ],
+  "review_mode": "Same-model manual adversarial and cross-attack passes using proposition packets, chapter, graph, source extracts and prior records; no independent model or external runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://opensourcefundingsurvey2024.com/",
+      "scope": "Introduction and Key Findings; survey respondents and extrapolation, methodology assumptions.",
+      "limit": "159 positive-reporting organizations; $1.7 billion in estimated annual contribution value; 86% in paid employee labor. Population extrapolation is assumption-dependent, not a census or estimate of all volunteer work."
+    },
+    {
+      "kind": "source",
+      "locator": "https://openssl-corporation.org/blog/2023-08-08-finances.html",
+      "scope": "Discussion of the 2014 Heartbleed aftermath, Core Infrastructure Initiative and commercial services.",
+      "limit": "Project retrospective reports two full-time workers funded for three years and a security audit; not proof funding alone would have prevented the vulnerability or a current financial audit."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "4eb42c17304847152c11ec66f4d24871ae98fbe2",
+  "counterframe": {
+    "rival": "Knowledge commons, innovation economics and mature lifecycle costing.",
+    "steelman": "A mature total-cost and commons-governance analysis can already identify funding shortfalls and upstream maintenance.",
+    "incumbent_advantage": "Connects the institutional allocation of knowledge and its reproduction to objective-accountable engineering; incremental explanatory superiority not established.",
+    "discriminator": "Compare actual maintenance capacity, failure recovery and full lifecycle resources for alternative funding and access arrangements under matched obligations.",
+    "verdict": "Clarification with documentary counterexamples; no superiority claim.",
+    "stop": "No longitudinal causal evidence or comparative funding analysis."
+  }
+}

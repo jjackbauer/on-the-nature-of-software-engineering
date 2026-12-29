@@ -1,0 +1,68 @@
+{
+  "nature": "synthetic arithmetic example; not evidence of actual costs or welfare",
+  "scenarios": {
+    "baseline": {
+      "producer_net": 0,
+      "users_net": 0,
+      "aggregate_net": 0
+    },
+    "uncompensated": {
+      "producer_net": 120,
+      "users_net": -40,
+      "aggregate_net": 80
+    },
+    "compensated": {
+      "producer_net": 65,
+      "users_net": 5,
+      "aggregate_net": 70
+    },
+    "avoidable_waste": {
+      "producer_net": 20,
+      "users_net": -40,
+      "aggregate_net": -20
+    }
+  },
+  "pareto_frontier_relative_to_two_aggregate_groups": [
+    "uncompensated",
+    "compensated"
+  ],
+  "equal_score_user_weight": "11/9",
+  "weighted_scores": {
+    "1/2": {
+      "baseline": "0",
+      "uncompensated": "100",
+      "compensated": "135/2",
+      "avoidable_waste": "0"
+    },
+    "1": {
+      "baseline": "0",
+      "uncompensated": "80",
+      "compensated": "70",
+      "avoidable_waste": "-20"
+    },
+    "11/9": {
+      "baseline": "0",
+      "uncompensated": "640/9",
+      "compensated": "640/9",
+      "avoidable_waste": "-260/9"
+    },
+    "2": {
+      "baseline": "0",
+      "uncompensated": "40",
+      "compensated": "75",
+      "avoidable_waste": "-60"
+    },
+    "4": {
+      "baseline": "0",
+      "uncompensated": "-40",
+      "compensated": "85",
+      "avoidable_waste": "-140"
+    }
+  },
+  "assumptions": [
+    "identical service and legally permissible designs",
+    "money-equivalent resource gains and losses stipulated, not measured",
+    "transfer itself consumes no resources; administration costs 10",
+    "two internally homogeneous accounting groups; no intra-group inequalities, nonmonetary harms or rights modeled"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "cycle-141",
+  "targets": [
+    "P12"
+  ],
+  "baseline_commit": "82c04b987ea3992d2b6b3a95657d703a3a006a53",
+  "decision": "Add five distinctions in Chapter 12 and paired migration probes in Appendix B.1. Reject a maturity ladder.",
+  "predecessor": "v0.57 links feedback to warranted control but leaves the first loop implicit.",
+  "defeat": "A report that changes the next migration closes a wider loop. A surviving independent function defeats unconditional retirement.",
+  "roles": [
+    "cyberneticist",
+    "pragmatist",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "id": "141-1",
+      "role": "cyberneticist",
+      "attack": "A fixed regulator corrects without learning.",
+      "disposition": "reformulate",
+      "reason": "Classify a feedback path separately from the object revised.",
+      "impact": "P12",
+      "material": true
+    },
+    {
+      "id": "141-2",
+      "role": "pragmatist",
+      "attack": "A missing input silences the queue.",
+      "disposition": "defend",
+      "reason": "Require independent receipts and interruption tests, preserving recovery.",
+      "impact": "P12",
+      "material": true
+    },
+    {
+      "id": "141-3",
+      "role": "marxist",
+      "attack": "Expansive learning already covers transformation of collective work.",
+      "disposition": "limit",
+      "reason": "Concede overlap. Identify the particular duty, changed cause and command over retirement.",
+      "impact": "P12",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P13": "Checked the merchant and three independent conditions in chapter 13. Replacing duplicate entry defeats one warrant only. The authority and resources to change the work remain distinct from causal defeat and a viable alternative."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "arguments/graph.json": "d69505fb05bd0b228b34c33e9d65782c4849f026bf6510cfe47985aaa14b8d8d",
+    "manuscript/appendices.md": "e294d01b97b0658d1bfb99a08791bcd0359acbbe4245476fe97ad14b75a47c8a",
+    "manuscript/chapters/12.md": "f889025fb103f8569c436ebe169d7b8d24e68499a50e8f6faf2e870fee56eedd",
+    "manuscript/preface.md": "0eb9dbe770cb68736fa6195f8134b286660420662e7082f6f51ef39f02af5827",
+    "manuscript/references.md": "344914afa803373f4bb7018e3bdaa67b62fefcfee1ff1330b78c9a5787ab482c",
+    "research/evidence.json": "1c928e4358ffa3cd61dd0dd5769b1ff64f86e98d6b9f63e095ed6f5f62fa16d5",
+    "research/necessity/inquiry-141.md": "9efe2c59421778388b2cf8f21813023fe61a4903a1ed373700ebdb6e28afde27"
+  },
+  "blockers": [],
+  "review_mode": "Internal direct inquiry, shared model and context. No independent reviewers.",
+  "evidence": [
+    {
+      "kind": "literature",
+      "locator": "research/evidence.json ids 85 and 194–200",
+      "scope": "Selected passages and abstracts, inherited publisher summary for 85.",
+      "limit": "No exhaustive priority assessment."
+    },
+    {
+      "kind": "constructed case",
+      "locator": "Chapter 12 and B.1",
+      "scope": "Shared omission and distinct parity fault.",
+      "limit": "Prospective probes, no field or agent trial."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "cross_attacks": [
+    {
+      "challenger": "marxist",
+      "target": "pragmatist",
+      "disagreement": "Receipt evidence does not confer authority.",
+      "disposition": "Separate showing loss from revising the acceptance policy."
+    }
+  ],
+  "progress": {
+    "previous": "Generic feedback and first-loop remark.",
+    "consequence": "Deny completeness certification after a parity-only pass. Reassess the matcher after the common source replaces dual entry.",
+    "rival": "Expansive learning plus ordinary control and independent audit.",
+    "evidence_class": "Constructed counterexamples and conceptual comparison.",
+    "blocker": "Independent reading and field validation."
+  },
+  "counterframe": {
+    "rival": "Control theory, double-loop and expansive learning together with audit.",
+    "steelman": "These already allow the same migration diagnosis and collective redesign.",
+    "incumbent_advantage": "Existing theories avoid an extra universal hierarchy.",
+    "discriminator": "Does a changed failure alter action, the diagnostic rule, acceptance policy or grounds for the work?",
+    "verdict": "Keep a practical synthesis. No priority or superiority claim.",
+    "stop": "Independent comparative evidence required for stronger conclusions."
+  }
+}

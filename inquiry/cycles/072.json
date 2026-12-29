@@ -1,0 +1,109 @@
+{
+  "id": "cycle-072",
+  "targets": [
+    "P08"
+  ],
+  "decision": "Separate obligation elimination, delegated execution and organizational accounting transfer.",
+  "predecessor": "Cloud service economics, shared responsibility and SRE already contain the operative distinctions.",
+  "defeat": "Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings.",
+  "roles": [
+    "marxist",
+    "abbottian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "072-a",
+      "role": "marxist",
+      "attack": "A local labor saving may conceal provider labor and appropriation.",
+      "disposition": "reformulate",
+      "reason": "The accounting boundary differs from the system boundary.",
+      "impact": "Add a trace of transferred obligations.",
+      "material": true
+    },
+    {
+      "id": "072-b",
+      "role": "abbottian",
+      "attack": "Provider documentation does not demonstrate how professional jurisdiction changed historically.",
+      "disposition": "limit",
+      "reason": "Treat as present allocation, not historical workforce evidence.",
+      "impact": "Do not infer occupation change.",
+      "material": true
+    },
+    {
+      "id": "072-c",
+      "role": "lakatosian",
+      "attack": "SRE already advocates removing the need for an action.",
+      "disposition": "abandon",
+      "reason": "Acknowledge the precedent rather than rebrand it as novel.",
+      "impact": "Reject priority for this practical insight.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "lakatosian",
+      "target": "marxist",
+      "disagreement": "Cost transfer is not the only mechanism: an operational action can genuinely cease to be necessary, as the SRE account explicitly recognizes.",
+      "disposition": "Separate obligation removal from delegated execution; neither is a priority claim."
+    }
+  ],
+  "progress": {
+    "previous": "Conditional historical transformation argument in v0.27.",
+    "consequence": "Separate obligation elimination, delegated execution and organizational accounting transfer.",
+    "rival": "Cloud service economics, shared responsibility and SRE already contain the operative distinctions.",
+    "evidence_class": "Documented historical sources with explicit access limits; manual comparative analysis.",
+    "blocker": "Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings."
+  },
+  "dependent_review": {
+    "P09": "Reviewed existing claim: Social appraisal includes broader costs, distribution and possible nonhuman claims, with independently credible moral uncertainty warranting proportionate precaution. Historical boundary: Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings. No change needed to this dependent proposition.",
+    "P10": "Reviewed existing claim: Factory designs should be compared at outcome level against simpler arrangements; do not assume simulated human roles or agent counts establish competence. Production closure excludes better warranted non-producing outcomes at the problem-level decision boundary; specialization is not sufficient evidence of closure. The authority to admit an already warranted alternative is distinct from the economic decision to search for one; expanded admissibility does not warrant compulsory inquiry. Mature systems decision analysis already recognizes inaction and revisable criteria; the proposed diagnostic tests actual authority and outcome recognition, not whether a methodology names the option. Historical boundary: Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings. No change needed to this dependent proposition.",
+    "P11": "Reviewed existing claim: Technical competence, objective-accountable organization, authority, responsibility and moral standing are distinct. Neither human technical exclusivity nor machine exceptionalism is warranted. A bounded claim of recoverable competence requires transfer under novel domain changes with evaluation independent of the successor, not mere repeated success or plausible documentation. Transfer tests must distinguish continued application from warranted correction and unauthorized instruction; bounded performance is not evidence of consciousness or participation in a human form of life. Separate record-only transfer from practice and domain feedback; test appropriate revision of dependent recommendations with and without independent support. Assess migrations of jurisdiction separately from task substitution: preserve justified protective functions, effective access to evidence and consequential independent contestation rather than occupational identity. Material dependence does not imply epistemic surrender: separate funding limits from the capacity to reach, preserve and communicate adverse warranted conclusions through authorized routes. Compare succession of arrangements by continuity of warranted functions, recoverable knowledge and remaining obligations, rather than persistence of job titles. Historical boundary: Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings. No change needed to this dependent proposition.",
+    "P12": "Reviewed existing claim: Reflexive engineering requires identifiable objectives, warranted regulation and bounded delegation. Control depends on relevant observations, feasible actions and valid acceptance warrants; objectives and evaluators can be revised under authorized conditions. Moral uncertainty does not confer operational authority. Reflexive evaluation requires discrimination that a proposed change to the evaluator cannot erase merely by adoption. Distinguish correction of known defects from transfer to independently specified new cases; record integrity does not establish semantic warrant. Separate defensive repair, discriminating consequences relative to a rival, and empirical corroboration; preserve the claims defeated by revisions. For consequential contested claims, assess end-to-end observation, durable reporting and authorized consideration under common administrative dependencies; nominal reviewer diversity is insufficient. Separate constraints on the generation of alternatives from the standards authorizing acceptance. A justified bounded rival inquiry can challenge the search frame while preserving safety, evidence and authority. Independent technical, managerial and financial assurance has established precedents; recursive evaluator changes require a comparison not invalidated by the change, a condition existing assurance can also meet. The practice can endogenously undermine conditions that once justified its organization; distinguish that mechanism from external change and newly induced obligations. Equal observed output and labor may conceal different counterfactuals. Historical boundary: Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings. No change needed to this dependent proposition.",
+    "P13": "Reviewed existing claim: Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. Neither technological salvation nor humanlike hostility follows from capability; the normative limits of artificial instrumental relationships remain open. The strongest comparator combines design science, double-loop learning, mature decision analysis, independent assurance and social appraisal. Distinguish philosophical coherence, explanatory economy and incremental decision utility; common verdicts cannot establish distinctiveness. Historical boundary: Launch claims and present contract documentation show capability and allocation, not historical employment or net resource savings. No change needed to this dependent proposition."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/08.md": "1e87d44379e00bee265c15f5bb57a82d736ee2be7e54b487a44e03cf12d69edf",
+    "research/evidence.json": "3d1a8067fb37abdcfe1fc3a7b93cce3299567efe990ad0f7e60e7a4bfbf511e1",
+    "manuscript/references.md": "1e5f8b44234f0d51f3d36eb3345602b614eedb165eee84b71a684efc87cf4eab",
+    "arguments/graph.json": "beb72389f637249de5a7b1516e233b0381b2743dbf42c1bcf3ff4a7d37f54708",
+    "research/source-notes/cycle-072.md": "17e8f1502aad87f482448c54d17a84718d955015f29b2a52a0fbb8d2378e3298"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual role-lens and cross-attack passes; existing frozen packet and deterministic checks; no independent model runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://aws.amazon.com/about-aws/whats-new/2006/08/24/announcing-amazon-elastic-compute-cloud-amazon-ec2---beta/",
+      "scope": "Announcement text.",
+      "limit": "Launch announcement describes minutes-scale provisioning and usage-based capacity charging; vendor claim, not an independent outcome evaluation."
+    },
+    {
+      "kind": "source",
+      "locator": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+      "scope": "Understanding the AWS Shared Responsibility Model; AWS and customer responsibilities.",
+      "limit": "Allocates infrastructure security to provider and EC2 guest OS, application, firewall configuration to customer; does not document initial 2006 contracts or workforce outcomes."
+    },
+    {
+      "kind": "source",
+      "locator": "https://sre.google/sre-book/automation-at-google/",
+      "scope": "Opening, The Value of Automation, The Value for Google SRE.",
+      "limit": "Practitioner account explicitly prefers designs that eliminate the operational action over merely automating it; reports uniform environment as enabling condition."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "71047f3b831c6a18a842a357c5f04f3affb57e09",
+  "counterframe": {
+    "rival": "Cloud service economics, shared responsibility and SRE already contain the operative distinctions.",
+    "steelman": "Existing mature engineering and institutional accounts can distinguish the documented changes without adopting the new philosophy.",
+    "incumbent_advantage": "Common analytic separation of objective, technical capacity, bearer and obligation; incremental utility not established.",
+    "discriminator": "Compare longitudinal cases with equivalent obligations and evidence of actual authority and lifecycle outcomes.",
+    "verdict": "Compatible historical evidence; no rival-relative superiority demonstrated.",
+    "stop": "Do not infer more than the source scope or inflate novelty; further longitudinal evidence required."
+  }
+}

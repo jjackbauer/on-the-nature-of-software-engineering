@@ -1,0 +1,1027 @@
+{
+  "arm_order": [
+    "flat",
+    "revisable"
+  ],
+  "arms": {
+    "flat": {
+      "completed": true,
+      "stages": [
+        {
+          "accepted_state_after": {
+            "defs": {},
+            "outputs": {
+              "refund": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                "refunded",
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    [
+                      "or",
+                      "cross_border",
+                      "high_value"
+                    ]
+                  ]
+                ]
+              ],
+              "settle": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                [
+                  "not",
+                  "refunded"
+                ],
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    [
+                      "or",
+                      "cross_border",
+                      "high_value"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "attempts": [
+            {
+              "accepted": true,
+              "changed_roots": 2,
+              "comparisons": 128,
+              "expression_nodes": 23,
+              "packet": {
+                "attempt": 1,
+                "contract": "Return proposal with defs and outputs. Boolean literals, field names, definition names, [not,x], [and,x,y,...], [or,x,y,...]. No code. Definitions must be empty.",
+                "fields": [
+                  "verified",
+                  "disputed",
+                  "cross_border",
+                  "authorized",
+                  "high_value",
+                  "refunded"
+                ],
+                "max_output_tokens": 2048,
+                "previous_rejection_count": null,
+                "prior_accepted": null,
+                "required_outputs": [
+                  "settle",
+                  "refund"
+                ],
+                "task": "A settlement is eligible only if verified, not disputed, not refunded, and authorized if cross-border or high-value. A refund is eligible only if verified, not disputed, refunded, and authorized if cross-border or high-value."
+              },
+              "proposal": {
+                "defs": {},
+                "outputs": {
+                  "refund": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    "refunded",
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        [
+                          "or",
+                          "cross_border",
+                          "high_value"
+                        ]
+                      ]
+                    ]
+                  ],
+                  "settle": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    [
+                      "not",
+                      "refunded"
+                    ],
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        [
+                          "or",
+                          "cross_border",
+                          "high_value"
+                        ]
+                      ]
+                    ]
+                  ]
+                }
+              },
+              "proposal_bytes": 273,
+              "usage_reported": null,
+              "wall_seconds": null,
+              "wrong_decisions": 0
+            }
+          ],
+          "stage": 1
+        },
+        {
+          "accepted_state_after": {
+            "defs": {},
+            "outputs": {
+              "refund": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                "refunded",
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    "cross_border"
+                  ]
+                ]
+              ],
+              "settle": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                [
+                  "not",
+                  "refunded"
+                ],
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    [
+                      "or",
+                      "cross_border",
+                      "high_value"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "attempts": [
+            {
+              "accepted": true,
+              "changed_roots": 1,
+              "comparisons": 128,
+              "expression_nodes": 21,
+              "packet": {
+                "attempt": 1,
+                "contract": "Return proposal with defs and outputs. Boolean literals, field names, definition names, [not,x], [and,x,y,...], [or,x,y,...]. No code. Definitions must be empty.",
+                "fields": [
+                  "verified",
+                  "disputed",
+                  "cross_border",
+                  "authorized",
+                  "high_value",
+                  "refunded"
+                ],
+                "max_output_tokens": 2048,
+                "previous_rejection_count": null,
+                "prior_accepted": {
+                  "defs": {},
+                  "outputs": {
+                    "refund": [
+                      "and",
+                      "verified",
+                      [
+                        "not",
+                        "disputed"
+                      ],
+                      "refunded",
+                      [
+                        "or",
+                        "authorized",
+                        [
+                          "not",
+                          [
+                            "or",
+                            "cross_border",
+                            "high_value"
+                          ]
+                        ]
+                      ]
+                    ],
+                    "settle": [
+                      "and",
+                      "verified",
+                      [
+                        "not",
+                        "disputed"
+                      ],
+                      [
+                        "not",
+                        "refunded"
+                      ],
+                      [
+                        "or",
+                        "authorized",
+                        [
+                          "not",
+                          [
+                            "or",
+                            "cross_border",
+                            "high_value"
+                          ]
+                        ]
+                      ]
+                    ]
+                  }
+                },
+                "required_outputs": [
+                  "settle",
+                  "refund"
+                ],
+                "task": "New policy: the high-value authorization rule now applies only to settlements; cross-border authorization still applies to both. All other obligations remain."
+              },
+              "proposal": {
+                "defs": {},
+                "outputs": {
+                  "refund": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    "refunded",
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        "cross_border"
+                      ]
+                    ]
+                  ],
+                  "settle": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    [
+                      "not",
+                      "refunded"
+                    ],
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        [
+                          "or",
+                          "cross_border",
+                          "high_value"
+                        ]
+                      ]
+                    ]
+                  ]
+                }
+              },
+              "proposal_bytes": 253,
+              "usage_reported": null,
+              "wall_seconds": null,
+              "wrong_decisions": 0
+            }
+          ],
+          "stage": 2
+        },
+        {
+          "accepted_state_after": {
+            "defs": {},
+            "outputs": {
+              "payout": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                [
+                  "not",
+                  "refunded"
+                ],
+                "authorized",
+                [
+                  "not",
+                  "high_value"
+                ]
+              ],
+              "refund": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                "refunded",
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    "cross_border"
+                  ]
+                ]
+              ],
+              "settle": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                [
+                  "not",
+                  "refunded"
+                ],
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    [
+                      "or",
+                      "cross_border",
+                      "high_value"
+                    ]
+                  ]
+                ]
+              ]
+            }
+          },
+          "attempts": [
+            {
+              "accepted": true,
+              "changed_roots": 1,
+              "comparisons": 192,
+              "expression_nodes": 30,
+              "packet": {
+                "attempt": 1,
+                "contract": "Return proposal with defs and outputs. Boolean literals, field names, definition names, [not,x], [and,x,y,...], [or,x,y,...]. No code. Definitions must be empty.",
+                "fields": [
+                  "verified",
+                  "disputed",
+                  "cross_border",
+                  "authorized",
+                  "high_value",
+                  "refunded"
+                ],
+                "max_output_tokens": 2048,
+                "previous_rejection_count": null,
+                "prior_accepted": {
+                  "defs": {},
+                  "outputs": {
+                    "refund": [
+                      "and",
+                      "verified",
+                      [
+                        "not",
+                        "disputed"
+                      ],
+                      "refunded",
+                      [
+                        "or",
+                        "authorized",
+                        [
+                          "not",
+                          "cross_border"
+                        ]
+                      ]
+                    ],
+                    "settle": [
+                      "and",
+                      "verified",
+                      [
+                        "not",
+                        "disputed"
+                      ],
+                      [
+                        "not",
+                        "refunded"
+                      ],
+                      [
+                        "or",
+                        "authorized",
+                        [
+                          "not",
+                          [
+                            "or",
+                            "cross_border",
+                            "high_value"
+                          ]
+                        ]
+                      ]
+                    ]
+                  }
+                },
+                "required_outputs": [
+                  "settle",
+                  "refund",
+                  "payout"
+                ],
+                "task": "Add payout eligibility: verified, not disputed, not refunded, authorized, and not high-value. Keep all earlier decisions unchanged."
+              },
+              "proposal": {
+                "defs": {},
+                "outputs": {
+                  "payout": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    [
+                      "not",
+                      "refunded"
+                    ],
+                    "authorized",
+                    [
+                      "not",
+                      "high_value"
+                    ]
+                  ],
+                  "refund": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    "refunded",
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        "cross_border"
+                      ]
+                    ]
+                  ],
+                  "settle": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    [
+                      "not",
+                      "refunded"
+                    ],
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        [
+                          "or",
+                          "cross_border",
+                          "high_value"
+                        ]
+                      ]
+                    ]
+                  ]
+                }
+              },
+              "proposal_bytes": 353,
+              "usage_reported": null,
+              "wall_seconds": null,
+              "wrong_decisions": 0
+            }
+          ],
+          "stage": 3
+        }
+      ]
+    },
+    "revisable": {
+      "completed": true,
+      "stages": [
+        {
+          "accepted_state_after": {
+            "defs": {
+              "eligible": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ],
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    [
+                      "or",
+                      "cross_border",
+                      "high_value"
+                    ]
+                  ]
+                ]
+              ]
+            },
+            "outputs": {
+              "refund": [
+                "and",
+                "eligible",
+                "refunded"
+              ],
+              "settle": [
+                "and",
+                "eligible",
+                [
+                  "not",
+                  "refunded"
+                ]
+              ]
+            }
+          },
+          "attempts": [
+            {
+              "accepted": true,
+              "changed_roots": 3,
+              "comparisons": 128,
+              "expression_nodes": 17,
+              "packet": {
+                "attempt": 1,
+                "contract": "Return proposal with defs and outputs. Boolean literals, field names, definition names, [not,x], [and,x,y,...], [or,x,y,...]. No code. Shared definitions can be changed.",
+                "fields": [
+                  "verified",
+                  "disputed",
+                  "cross_border",
+                  "authorized",
+                  "high_value",
+                  "refunded"
+                ],
+                "max_output_tokens": 2048,
+                "previous_rejection_count": null,
+                "prior_accepted": null,
+                "required_outputs": [
+                  "settle",
+                  "refund"
+                ],
+                "task": "A settlement is eligible only if verified, not disputed, not refunded, and authorized if cross-border or high-value. A refund is eligible only if verified, not disputed, refunded, and authorized if cross-border or high-value."
+              },
+              "proposal": {
+                "defs": {
+                  "eligible": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ],
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        [
+                          "or",
+                          "cross_border",
+                          "high_value"
+                        ]
+                      ]
+                    ]
+                  ]
+                },
+                "outputs": {
+                  "refund": [
+                    "and",
+                    "eligible",
+                    "refunded"
+                  ],
+                  "settle": [
+                    "and",
+                    "eligible",
+                    [
+                      "not",
+                      "refunded"
+                    ]
+                  ]
+                }
+              },
+              "proposal_bytes": 220,
+              "usage_reported": null,
+              "wall_seconds": null,
+              "wrong_decisions": 0
+            }
+          ],
+          "stage": 1
+        },
+        {
+          "accepted_state_after": {
+            "defs": {
+              "common": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ]
+              ],
+              "eligible": [
+                "and",
+                "common",
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    "cross_border"
+                  ]
+                ]
+              ],
+              "settle_guard": [
+                "or",
+                "authorized",
+                [
+                  "not",
+                  "high_value"
+                ]
+              ]
+            },
+            "outputs": {
+              "refund": [
+                "and",
+                "eligible",
+                "refunded"
+              ],
+              "settle": [
+                "and",
+                "eligible",
+                "settle_guard",
+                [
+                  "not",
+                  "refunded"
+                ]
+              ]
+            }
+          },
+          "attempts": [
+            {
+              "accepted": true,
+              "changed_roots": 4,
+              "comparisons": 128,
+              "expression_nodes": 22,
+              "packet": {
+                "attempt": 1,
+                "contract": "Return proposal with defs and outputs. Boolean literals, field names, definition names, [not,x], [and,x,y,...], [or,x,y,...]. No code. Shared definitions can be changed.",
+                "fields": [
+                  "verified",
+                  "disputed",
+                  "cross_border",
+                  "authorized",
+                  "high_value",
+                  "refunded"
+                ],
+                "max_output_tokens": 2048,
+                "previous_rejection_count": null,
+                "prior_accepted": {
+                  "defs": {
+                    "eligible": [
+                      "and",
+                      "verified",
+                      [
+                        "not",
+                        "disputed"
+                      ],
+                      [
+                        "or",
+                        "authorized",
+                        [
+                          "not",
+                          [
+                            "or",
+                            "cross_border",
+                            "high_value"
+                          ]
+                        ]
+                      ]
+                    ]
+                  },
+                  "outputs": {
+                    "refund": [
+                      "and",
+                      "eligible",
+                      "refunded"
+                    ],
+                    "settle": [
+                      "and",
+                      "eligible",
+                      [
+                        "not",
+                        "refunded"
+                      ]
+                    ]
+                  }
+                },
+                "required_outputs": [
+                  "settle",
+                  "refund"
+                ],
+                "task": "New policy: the high-value authorization rule now applies only to settlements; cross-border authorization still applies to both. All other obligations remain."
+              },
+              "proposal": {
+                "defs": {
+                  "common": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ]
+                  ],
+                  "eligible": [
+                    "and",
+                    "common",
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        "cross_border"
+                      ]
+                    ]
+                  ],
+                  "settle_guard": [
+                    "or",
+                    "authorized",
+                    [
+                      "not",
+                      "high_value"
+                    ]
+                  ]
+                },
+                "outputs": {
+                  "refund": [
+                    "and",
+                    "eligible",
+                    "refunded"
+                  ],
+                  "settle": [
+                    "and",
+                    "eligible",
+                    "settle_guard",
+                    [
+                      "not",
+                      "refunded"
+                    ]
+                  ]
+                }
+              },
+              "proposal_bytes": 297,
+              "usage_reported": null,
+              "wall_seconds": null,
+              "wrong_decisions": 0
+            }
+          ],
+          "stage": 2
+        },
+        {
+          "accepted_state_after": {
+            "defs": {
+              "common": [
+                "and",
+                "verified",
+                [
+                  "not",
+                  "disputed"
+                ]
+              ],
+              "eligible": [
+                "and",
+                "common",
+                [
+                  "or",
+                  "authorized",
+                  [
+                    "not",
+                    "cross_border"
+                  ]
+                ]
+              ],
+              "settle_guard": [
+                "or",
+                "authorized",
+                [
+                  "not",
+                  "high_value"
+                ]
+              ]
+            },
+            "outputs": {
+              "payout": [
+                "and",
+                "common",
+                [
+                  "not",
+                  "refunded"
+                ],
+                "authorized",
+                [
+                  "not",
+                  "high_value"
+                ]
+              ],
+              "refund": [
+                "and",
+                "eligible",
+                "refunded"
+              ],
+              "settle": [
+                "and",
+                "eligible",
+                "settle_guard",
+                [
+                  "not",
+                  "refunded"
+                ]
+              ]
+            }
+          },
+          "attempts": [
+            {
+              "accepted": true,
+              "changed_roots": 1,
+              "comparisons": 192,
+              "expression_nodes": 29,
+              "packet": {
+                "attempt": 1,
+                "contract": "Return proposal with defs and outputs. Boolean literals, field names, definition names, [not,x], [and,x,y,...], [or,x,y,...]. No code. Shared definitions can be changed.",
+                "fields": [
+                  "verified",
+                  "disputed",
+                  "cross_border",
+                  "authorized",
+                  "high_value",
+                  "refunded"
+                ],
+                "max_output_tokens": 2048,
+                "previous_rejection_count": null,
+                "prior_accepted": {
+                  "defs": {
+                    "common": [
+                      "and",
+                      "verified",
+                      [
+                        "not",
+                        "disputed"
+                      ]
+                    ],
+                    "eligible": [
+                      "and",
+                      "common",
+                      [
+                        "or",
+                        "authorized",
+                        [
+                          "not",
+                          "cross_border"
+                        ]
+                      ]
+                    ],
+                    "settle_guard": [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        "high_value"
+                      ]
+                    ]
+                  },
+                  "outputs": {
+                    "refund": [
+                      "and",
+                      "eligible",
+                      "refunded"
+                    ],
+                    "settle": [
+                      "and",
+                      "eligible",
+                      "settle_guard",
+                      [
+                        "not",
+                        "refunded"
+                      ]
+                    ]
+                  }
+                },
+                "required_outputs": [
+                  "settle",
+                  "refund",
+                  "payout"
+                ],
+                "task": "Add payout eligibility: verified, not disputed, not refunded, authorized, and not high-value. Keep all earlier decisions unchanged."
+              },
+              "proposal": {
+                "defs": {
+                  "common": [
+                    "and",
+                    "verified",
+                    [
+                      "not",
+                      "disputed"
+                    ]
+                  ],
+                  "eligible": [
+                    "and",
+                    "common",
+                    [
+                      "or",
+                      "authorized",
+                      [
+                        "not",
+                        "cross_border"
+                      ]
+                    ]
+                  ],
+                  "settle_guard": [
+                    "or",
+                    "authorized",
+                    [
+                      "not",
+                      "high_value"
+                    ]
+                  ]
+                },
+                "outputs": {
+                  "payout": [
+                    "and",
+                    "common",
+                    [
+                      "not",
+                      "refunded"
+                    ],
+                    "authorized",
+                    [
+                      "not",
+                      "high_value"
+                    ]
+                  ],
+                  "refund": [
+                    "and",
+                    "eligible",
+                    "refunded"
+                  ],
+                  "settle": [
+                    "and",
+                    "eligible",
+                    "settle_guard",
+                    [
+                      "not",
+                      "refunded"
+                    ]
+                  ]
+                }
+              },
+              "proposal_bytes": 376,
+              "usage_reported": null,
+              "wall_seconds": null,
+              "wrong_decisions": 0
+            }
+          ],
+          "stage": 3
+        }
+      ]
+    }
+  },
+  "attempt_cap": 1,
+  "max_output_tokens_requested": 2048,
+  "mode": "same-session model-authored pilot; not isolated",
+  "seed": 119
+}

@@ -1,0 +1,12 @@
+{
+  "flat": [
+    {"defs":{},"outputs":{"settle":["and","verified",["not","disputed"],["not","refunded"],["or","authorized",["not",["or","cross_border","high_value"]]]],"refund":["and","verified",["not","disputed"],"refunded",["or","authorized",["not",["or","cross_border","high_value"]]]]}},
+    {"defs":{},"outputs":{"settle":["and","verified",["not","disputed"],["not","refunded"],["or","authorized",["not",["or","cross_border","high_value"]]]],"refund":["and","verified",["not","disputed"],"refunded",["or","authorized",["not","cross_border"]]]}},
+    {"defs":{},"outputs":{"settle":["and","verified",["not","disputed"],["not","refunded"],["or","authorized",["not",["or","cross_border","high_value"]]]],"refund":["and","verified",["not","disputed"],"refunded",["or","authorized",["not","cross_border"]]],"payout":["and","verified",["not","disputed"],["not","refunded"],"authorized",["not","high_value"]]}}
+  ],
+  "revisable": [
+    {"defs":{"eligible":["and","verified",["not","disputed"],["or","authorized",["not",["or","cross_border","high_value"]]]]},"outputs":{"settle":["and","eligible",["not","refunded"]],"refund":["and","eligible","refunded"]}},
+    {"defs":{"common":["and","verified",["not","disputed"]],"eligible":["and","common",["or","authorized",["not","cross_border"]]],"settle_guard":["or","authorized",["not","high_value"]]},"outputs":{"settle":["and","eligible","settle_guard",["not","refunded"]],"refund":["and","eligible","refunded"]}},
+    {"defs":{"common":["and","verified",["not","disputed"]],"eligible":["and","common",["or","authorized",["not","cross_border"]]],"settle_guard":["or","authorized",["not","high_value"]]},"outputs":{"settle":["and","eligible","settle_guard",["not","refunded"]],"refund":["and","eligible","refunded"],"payout":["and","common",["not","refunded"],"authorized",["not","high_value"]]}}
+  ]
+}

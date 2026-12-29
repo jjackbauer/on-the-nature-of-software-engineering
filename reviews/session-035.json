@@ -1,0 +1,13 @@
+{
+  "cycle": 35,
+  "scope": [
+    "13"
+  ],
+  "author_interventions": 0,
+  "pending_alignment": 0,
+  "sources_new": 0,
+  "model_independence": false,
+  "measured_cost": null,
+  "human_time": null,
+  "publication_ready": false
+}

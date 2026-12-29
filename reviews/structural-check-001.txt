@@ -1,0 +1,8 @@
+G1 structural checks: PASS | 13 chapters | 13 propositions | 30 sources | 1 pending alignment
+G2–G8: semantic review/author approval not certified by this program.
+
+Pending author alignment:
+A-001 # A-001 — What makes a practice engineering?
+
+Source access: {'abstract': 2, 'author_overview': 1, 'inherited_unverified': 26, 'primary_excerpt': 1}
+Fixture tests: valid baseline passes; injected missing citation and circular argument dependency are rejected. Four-stage runner smoke test with dummy command passes; no actual model calls or independent reviews made through CLI.

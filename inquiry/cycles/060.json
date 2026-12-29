@@ -1,0 +1,106 @@
+{
+  "id": "cycle-060",
+  "targets": [
+    "P12"
+  ],
+  "decision": "Audit entire evidence-to-disposition path, including shared administrative dependencies.",
+  "predecessor": "Longino critical contextual empiricism; existing control/observability, Freidson and warrant argument.",
+  "defeat": "If additional routes share the relevant failure domain, or marginal protection fails to justify costs, extra reviewers do not warrant the claim of improved independent control.",
+  "roles": [
+    "longinoian",
+    "cyberneticist",
+    "foucauldian",
+    "hirschmanian"
+  ],
+  "objections": [
+    {
+      "role": "longinoian",
+      "attack": "A dissent report that never changes any accepted position may be a ceremonial review.",
+      "disposition": "reformulate",
+      "reason": "Separate reachability from actual justified uptake; require evidence of response for stronger claim.",
+      "impact": "Audit dispositions and changes under inspectable standards.",
+      "material": true,
+      "id": "060-a"
+    },
+    {
+      "role": "cyberneticist",
+      "attack": "Separate judges may depend on the same observation channel.",
+      "disposition": "reformulate",
+      "reason": "Enumerate dependency cut sets; include hidden common upstream failure.",
+      "impact": "Test same-principal selective withholding.",
+      "material": true,
+      "id": "060-b"
+    },
+    {
+      "role": "foucauldian",
+      "attack": "A sponsor may control the classification of admissible evidence even if the reviewer is external.",
+      "disposition": "limit",
+      "reason": "The model only represents administrative blockage, not all control over categories.",
+      "impact": "Inspect standards and appeal mechanisms; no general immunity claim.",
+      "material": true,
+      "id": "060-c"
+    },
+    {
+      "role": "hirschmanian",
+      "attack": "An outside route may be unaffordable or lack legitimate jurisdiction.",
+      "disposition": "limit",
+      "reason": "Treat alternative routes as authorized and compare their costs; no universal veto.",
+      "impact": "Include fallback cost and authority.",
+      "material": true,
+      "id": "060-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "cyberneticist",
+      "target": "longinoian",
+      "disagreement": "Reachability is necessary for a particular challenge but cannot establish belief revision or truth.",
+      "disposition": "Keep path test and uptake assessment distinct."
+    },
+    {
+      "challenger": "foucauldian",
+      "target": "cyberneticist",
+      "disagreement": "An operational graph can omit the control over what counts as evidence.",
+      "disposition": "Treat modeled domain boundaries as assumptions, not a complete audit."
+    }
+  ],
+  "progress": {
+    "previous": "Evaluator integrity and independent jurisdiction evaluated separately.",
+    "consequence": "Find common administrative cut sets before claiming redundant assurance; inspect preserved unfavorable reports.",
+    "rival": "Fault-tree/cut-set analysis and Longino already motivate much of the result.",
+    "evidence_class": "Executed 32 constructed design/scenario combinations and one common-dependency challenge.",
+    "blocker": "No measured efficacy, costs, false positive rates or actual uptake."
+  },
+  "dependent_review": {
+    "P13": "Reflexivity requires justified controls, not sponsor-independent sovereignty or automatic truth."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "4d86149182ce3bae3745df5bee3c34e1298a76ae74de09789afb7bbe466f4a31",
+    "manuscript/references.md": "160d4c22d7e3edae76cfd1924f47edb07e9a53b4e691ff111b5b805d797f8b69",
+    "research/evidence.json": "90d607af954bfc2f7f44e65c118e120f9a4c8b7e6f9f421cd52f80f2b334b098",
+    "arguments/graph.json": "6d08978bf9eec38022f221911115b07aa8b793e94ea84e6aa16c090e4a8d45eb"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/contestability_fixture_result.json",
+      "scope": "All eight subsets of three stipulated administrative domains, four designs and common-dependency challenge.",
+      "limit": "Reachability only, perfect objections assumed, no observed rates or comparative cost."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/scientific-knowledge-social/",
+      "scope": "Selected paragraphs 213–222",
+      "limit": "Not full review of Longino’s books; engineering application ours."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "fb950e31857da2fa55f2e4eca5c77eb22634207d"
+}

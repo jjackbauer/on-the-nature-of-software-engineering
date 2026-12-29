@@ -1,0 +1,57 @@
+{
+  "cycle": "cycle-122",
+  "baseline_commit": "875a2c965c4205ad4df3af08046e582a9f36c82f",
+  "consequences": [
+    {
+      "id": "C122-1",
+      "targets": [
+        "P06",
+        "P08"
+      ],
+      "frozen": "A decrease in the comparative cost of reconstruction can defeat the warrant for preserving an unchanged architecture; design for retirement where justified.",
+      "premises": "P01 instrumental demarcation; P06 conditional architecture; P08 changing relative costs; cycle 121 reconstructibility.",
+      "decision": "Allocate durable investment to recoverable capacities; include retirement/reconstruction in prospective lifecycle comparison rather than privileging preservation.",
+      "rival": "Mature lifecycle costing, incremental evolution, replacement analysis and real-options reasoning.",
+      "defeat": "An independent obligation to preserve historical form, unavailable evidence, unsafe transition, or total successor costs exceeding retention defeats a particular recommendation to replace; a fully mature comparator can reach the same decision.",
+      "evidence_class": "deductive",
+      "outcome": "qualified",
+      "final_claim": "A contingent cost change can make preservation irrational even without code deterioration; retireability is a candidate architectural objective, conditional on binding obligations and full prospective cost.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Replacement analysis and evolutionary design already compare costs and reversibility; no novel arithmetic.",
+          "reason": "Explicitly recognize overlap; derive consequence for preservation as an institutional default, not novelty of the method."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A free generator cannot eliminate transition risk or preserve state and unknown obligations.",
+          "reason": "Condition on admissible successors and include transition, assurance, residual liabilities and operations. Free generation can fail the comparison."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Code may contain unique knowledge that cannot be recovered from documentation.",
+          "reason": "Retirement is contingent on demonstrated preservation of capacities; treat the artifact as a possible irreplaceable evidence carrier."
+        },
+        {
+          "kind": "resistance",
+          "disposition": "defend",
+          "attack": "Preserving a valuable historical investment may be economically attractive as a matter of institutional identity even after equivalent alternatives become cheaper.",
+          "reason": "Past expenditure alone cannot justify future spending relative to the same end. Actual remaining value, separate ends and distribution must be counted."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/06.md",
+          "text": "The purpose of designing for retirement is not to ensure that retirement takes place."
+        },
+        {
+          "path": "manuscript/chapters/08.md",
+          "text": "A design that was economically rational to preserve can become economically irrational to preserve without a single new defect in its code."
+        }
+      ]
+    }
+  ]
+}

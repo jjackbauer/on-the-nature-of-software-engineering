@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+build/
+runs/
+.env
+.env.*
+*.key
+*.pem
+*.sqlite-journal
+.venv/
+*.stderr

@@ -1,0 +1,95 @@
+{
+  "id": "cycle-143",
+  "baseline_commit": "22032e2bf14025a177a08c8c8cf7f9aae3a70d9e",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Separate the loss of inquiry from loss of a result in a supplier exit test.",
+  "predecessor": "Hutchins and v59 P11 already admit distributed competence.",
+  "defeat": "Drop exclusive retention when fresh calculation can preserve the remedy.",
+  "roles": [
+    "empiricist",
+    "pragmatist",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "id": "143-0",
+      "role": "empiricist",
+      "attack": "A score gives no proof.",
+      "disposition": "limit",
+      "reason": "Stipulate a checked tree. Avoid claims about actual openings.",
+      "impact": "P11–13",
+      "material": true
+    },
+    {
+      "id": "143-1",
+      "role": "pragmatist",
+      "attack": "The strategy is unusable.",
+      "disposition": "defend",
+      "reason": "Grant it for play and test the same tree for refutation.",
+      "impact": "P11–13",
+      "material": true
+    },
+    {
+      "id": "143-2",
+      "role": "marxist",
+      "attack": "The supplier can retain the knowledge while the bank loses recourse.",
+      "disposition": "reformulate",
+      "reason": "Withhold access and test the remedy.",
+      "impact": "P11–13",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P12": "Test an exit with fresh calculation as rival.",
+    "P13": "Separate power over investigation from responsibility."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "arguments/graph.json": "d4850c5e1d7c78ca22c3a459dfec06120cec579c275417ed7a5ebe7b80124d37",
+    "manuscript/chapters/11.md": "58258857b9aa10ae9e94e7bba62631c7bc277e8ef4f14c1a09d0049305482f50",
+    "manuscript/chapters/12.md": "c872215ad0bb62d5720284bb9a76e1696e2c169bd4a51dc34b2c427df55c999c",
+    "manuscript/chapters/13.md": "35dfed884bc78a1e10def2e5d8a5ce1618e2eedb891fd6d83e2b616d1c801aef",
+    "manuscript/preface.md": "7db54f26d050284d5fd038018af734f4c63c8273401627175d5cf053658fcbfe",
+    "manuscript/references.md": "7fcb32f5bcf828e2578c20328ad830375dec6789ed9ebf080d09edb694f032e3",
+    "research/evidence.json": "d8e4874779e549fe578fecec13fce95aa6a7a40e4f46e528118d22741ad02187"
+  },
+  "blockers": [],
+  "review_mode": "Same-context self-review per reviews/plan-143.md. No independent runs.",
+  "evidence": [
+    {
+      "kind": "selected passages",
+      "locator": "Ledger 201–202",
+      "scope": "Construction and later verification update",
+      "limit": "No independent attribution audit"
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "cross_attacks": [
+    {
+      "challenger": "marxist",
+      "target": "pragmatist",
+      "disagreement": "Available to which party?",
+      "disposition": "Test withdrawal by the supplier."
+    }
+  ],
+  "progress": {
+    "previous": "Individual comprehension already distinguished.",
+    "consequence": "Test continuing access before buying a certified result.",
+    "rival": "Ordinary exit planning.",
+    "evidence_class": "Illustration and primary passages.",
+    "blocker": "Author and external review pending."
+  },
+  "counterframe": {
+    "rival": "Distributed cognition and exit planning.",
+    "steelman": "Can yield same contract.",
+    "incumbent_advantage": "Names the remedy.",
+    "discriminator": "Do surviving answers allow correction?",
+    "verdict": "No exclusive practical superiority claimed.",
+    "stop": "No trial evidence."
+  }
+}

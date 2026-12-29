@@ -1,0 +1,89 @@
+{
+  "id": "cycle-137",
+  "targets": [
+    "P12",
+    "P13"
+  ],
+  "decision": "Retain existing gates, retire compulsory new overlay paperwork for this phase, preserve historical anchors, and use the new dynamic theory as Chapter 13 culmination.",
+  "predecessor": "The harness and manuscript risk reproducing requirements that no longer inform inquiry.",
+  "defeat": "Removing review eliminates a genuine independent obligation or loses a material premise; the simpler workflow fails to discriminate; competing works already articulate the same synthesis.",
+  "roles": [
+    "lakatosian",
+    "brandomian",
+    "simondonian"
+  ],
+  "objections": [
+    {
+      "id": "137-1",
+      "role": "lakatosian",
+      "attack": "An extra checker would increase the very record burden under critique.",
+      "disposition": "reformulate",
+      "reason": "Use the inherited inquiry validator and mode-selective prose protocol; no new checker.",
+      "impact": "P12, P13",
+      "material": true
+    },
+    {
+      "id": "137-2",
+      "role": "brandomian",
+      "attack": "Compression could discard the grounds of a previously accepted inference.",
+      "disposition": "limit",
+      "reason": "Retain historical anchors, all decisions, counterexamples, source records and a Git diff; distinguish targeted compression from full reader review.",
+      "impact": "P12, P13",
+      "material": true
+    },
+    {
+      "id": "137-3",
+      "role": "simondonian",
+      "attack": "The theory may rename a generic lifecycle.",
+      "disposition": "reformulate",
+      "reason": "State asymmetric causal links with counterfactuals, and explain the inverse loop of generated necessities, not a compulsory sequence.",
+      "impact": "P12, P13",
+      "material": true
+    }
+  ],
+  "dependent_review": {},
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "e8213a097e1ab2409c77ff035e5a30eaef069ee0e239fa398c91f0568057c9f1",
+    "manuscript/preface.md": "95fec3fecbe30940ee3f5ba970d05b5565ae16d7634bf42a17b37173c6c0f382",
+    "arguments/graph.json": "08f51fd13e5ea472177031340566a8bd559b120558719b75b1ff71e2c5806496"
+  },
+  "blockers": [],
+  "review_mode": "Same-model direct inquiry; four linked topics integrated in one batch against v0.53; not independent cycles.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "research/necessity/theory.md",
+      "scope": "Use mode-selective direct inquiry, retain old checks without new mandatory overlay cycles, and compress repeated exposition. Compare theories by explanatory object rather than exclusive advice.",
+      "limit": "Same-model direct inquiry, no independent reviewer or live trials; selected passages and targeted dependency review, not complete continuous baseline reread."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "e787c4bfb26c7e50b4b76f219b00c51f5265db78",
+  "cross_attacks": [
+    {
+      "challenger": "lakatosian",
+      "target": "brandomian",
+      "disagreement": "An extra checker would increase the very record burden under critique. / Compression could discard the grounds of a previously accepted inference.",
+      "disposition": "No exclusive recommendation required. Existing review machinery remains available; no measured cost or independent superiority claim."
+    }
+  ],
+  "progress": {
+    "previous": "The harness and manuscript risk reproducing requirements that no longer inform inquiry.",
+    "consequence": "Retain existing gates, retire compulsory new overlay paperwork for this phase, preserve historical anchors, and use the new dynamic theory as Chapter 13 culmination.",
+    "rival": "Direct philosophical inquiry, existing synthesis workflow, Illich, Bhaskar and double-loop learning.",
+    "evidence_class": "Conceptual deduction and hypothesis; not empirical result",
+    "blocker": "Further historical causal attribution requires additional primary records; empirical agent claims require isolated live execution and independent adjudication. No publication approval."
+  },
+  "counterframe": {
+    "rival": "Direct philosophical inquiry, existing synthesis workflow, Illich, Bhaskar and double-loop learning.",
+    "steelman": "No exclusive recommendation required. Existing review machinery remains available; no measured cost or independent superiority claim.",
+    "incumbent_advantage": "Mature alternatives explain specific cases without a new terminology or universal theory.",
+    "discriminator": "Removing review eliminates a genuine independent obligation or loses a material premise; the simpler workflow fails to discriminate; competing works already articulate the same synthesis.",
+    "verdict": "No exclusive recommendation required. Existing review machinery remains available; no measured cost or independent superiority claim.",
+    "stop": "Further historical causal attribution requires additional primary records; empirical agent claims require isolated live execution and independent adjudication. No publication approval."
+  }
+}

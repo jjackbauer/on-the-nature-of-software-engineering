@@ -1,0 +1,16 @@
+{
+  "mode": "apparatus_verification_only",
+  "seeds": 20,
+  "stages": 60,
+  "cross_checked_queries": 3521,
+  "by_kind": {
+    "capacity": 1165,
+    "component_balance": 1175,
+    "reachable": 1181
+  },
+  "min_heldout": 42,
+  "max_heldout": 48,
+  "corrupted_response_rejections": 60,
+  "live_trials": 0,
+  "warning": "Both solvers implemented here; agreement is not independent empirical domain validation."
+}

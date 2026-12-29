@@ -1,0 +1,108 @@
+{
+  "id": "cycle-117",
+  "targets": [
+    "P04",
+    "P12"
+  ],
+  "decision": "Evaluate cumulative inquiry by retained valid relations, invalidation and independent acceptance; compare mature code with identical retention rights.",
+  "predecessor": "P04/P12 and prior SQLite reuse and domain inquiry fixtures; frozen five-task replay.",
+  "defeat": "If stale or erroneous knowledge is accepted, the tested control fails; if mature retention equals or beats candidate, exclusive superiority fails.",
+  "roles": [
+    "pragmatist",
+    "empiricist",
+    "cyberneticist",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "id": "117-1",
+      "role": "pragmatist",
+      "attack": "Equivalent conventional retention may outperform a revisable representation.",
+      "disposition": "limit",
+      "reason": "Observed 384 fresh values versus 576 for structural DAG; retain negative comparison.",
+      "impact": "P04, P12",
+      "material": true
+    },
+    {
+      "id": "117-2",
+      "role": "empiricist",
+      "attack": "Scripted proposals and exhaustive finite oracle cannot establish learning or performance by actual models.",
+      "disposition": "limit",
+      "reason": "Keep bounded operation counts separate from actual agents and lifecycle cost.",
+      "impact": "P04, P12",
+      "material": true
+    },
+    {
+      "id": "117-3",
+      "role": "cyberneticist",
+      "attack": "Reusing shared wrong policy or cached table can preserve a defect.",
+      "disposition": "limit",
+      "reason": "Reject injected failures using unchanged oracle and retain prior accepted state.",
+      "impact": "P04, P12",
+      "material": true
+    },
+    {
+      "id": "117-4",
+      "role": "marxist",
+      "attack": "Knowledge retention can benefit an owner without transferring agency to workers.",
+      "disposition": "limit",
+      "reason": "No social distribution claim; preserve A-008.",
+      "impact": "P04, P12",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P05": "No compulsory reuse or formal notation; routine alternatives remain admissible.",
+    "P06": "Exhaustive stipulated criteria still checked; syntactic or semantic identity is not external correspondence.",
+    "P07": "Operation counts are not total time or cost; no production target inferred.",
+    "P08": "Resource costs and scarcity remain separate, unmeasured.",
+    "P09": "No inference from efficiency to emancipation; A-008 unchanged.",
+    "P10": "Effective access and decision authority not established by persistence.",
+    "P11": "No claim of human or model superiority, consciousness or moral standing.",
+    "P13": "Reflexive maintenance of capacity supports conditional thesis, no historical prediction."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "040775bd7569e08bbfa344d3537427a2a1fcbf2cbe0a3b8954171f353b9dbcee",
+    "manuscript/appendices.md": "4bc4cb0f7421662004eb11117c4682bb62f25e75a8ac909e6f81bd3a9ba6bd65",
+    "arguments/graph.json": "de290af7a75de8d8efdbc39db5a1da17ca13f2bc10d76a732a14779756dcd080"
+  },
+  "blockers": [],
+  "review_mode": "Manual same-model adversarial reasoning in this session; no independent review or external model participants.",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/cumulative_factory.py",
+      "scope": "Initial five-task deterministic replay and injected error results.",
+      "limit": "No real model trial, independent domain expert, lifecycle measurement or social effect."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "1d2206e2f771d563244bc8d41917a883c1784510",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "cyberneticist",
+      "disagreement": "Sound acceptance is necessary but does not establish that the chosen representation is more efficient.",
+      "disposition": "Keep full oracle checks and compare the mature equivalent rival separately."
+    }
+  ],
+  "progress": {
+    "previous": "P04/P12 and prior SQLite reuse and domain inquiry fixtures; frozen five-task replay.",
+    "consequence": "A finite prototype preserves and reuses valid domain relations under changed obligations, but the mature conventional comparator needs fewer fresh values than unnormalized DAG; no model or cost superiority follows.",
+    "rival": "Mature centralized code with explicit shared predicates, versioned dependencies and retained semantic decision tables.",
+    "evidence_class": "Initial five-task deterministic replay and injected error results.",
+    "blocker": "No real model trial, independent domain expert, lifecycle measurement or social effect."
+  },
+  "counterframe": {
+    "rival": "Mature centralized code with explicit shared predicates, versioned dependencies and retained semantic decision tables.",
+    "steelman": "Shared conventional concepts, explicit dependencies, equal state observations, retained queries and exhaustive acceptance.",
+    "incumbent_advantage": "Candidate permits explicit revision of shared concepts, but superiority is not established.",
+    "discriminator": "If stale or erroneous knowledge is accepted, the tested control fails; if mature retention equals or beats candidate, exclusive superiority fails.",
+    "verdict": "A finite prototype preserves and reuses valid domain relations under changed obligations, but the mature conventional comparator needs fewer fresh values than unnormalized DAG; no model or cost superiority follows.",
+    "stop": "No real model trial, independent domain expert, lifecycle measurement or social effect."
+  }
+}

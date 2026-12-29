@@ -1,0 +1,141 @@
+{
+  "id": "cycle-110",
+  "targets": [
+    "P04",
+    "P10",
+    "P11",
+    "P12",
+    "P13"
+  ],
+  "decision": "Integrate bounded maintainer-relative maintainability and representation agency; sharpen effort critique under the consequence overlay.",
+  "predecessor": "v0.42 structural discovery and recoverability; author’s current Langlands direction.",
+  "defeat": "Loss of domain distinctions, failure of independent recovery or assurance, higher total cost, or evidence that the alternative is not actually available.",
+  "roles": [
+    "mind",
+    "wittgensteinian",
+    "marxist",
+    "empiricist",
+    "pragmatist",
+    "cyberneticist"
+  ],
+  "objections": [
+    {
+      "id": "110-1",
+      "role": "mind",
+      "attack": "Domain representation may be legible but not recoverable after model loss.",
+      "disposition": "limit",
+      "reason": "Require real successor tests and recovery, not stored explanations.",
+      "impact": "04, 11, 12",
+      "material": true
+    },
+    {
+      "id": "110-2",
+      "role": "wittgensteinian",
+      "attack": "Unified representation may silently erase a required distinction.",
+      "disposition": "reformulate",
+      "reason": "External obligations remain fixed or separately authorized.",
+      "impact": "11",
+      "material": true
+    },
+    {
+      "id": "110-3",
+      "role": "marxist",
+      "attack": "Displacement of human maintenance may concentrate control over the means of maintenance.",
+      "disposition": "limit",
+      "reason": "Assess actual access, exit and social appropriation; A-008 remains.",
+      "impact": "10, 12, 13",
+      "material": true
+    },
+    {
+      "id": "110-4",
+      "role": "empiricist",
+      "attack": "Langlands analogy cannot establish comparative agent performance.",
+      "disposition": "limit",
+      "reason": "State hypothesis and proposed matched test only.",
+      "impact": "11, 12",
+      "material": true
+    },
+    {
+      "id": "110-5",
+      "role": "pragmatist",
+      "attack": "Mature human design and MDE already permit representation change.",
+      "disposition": "defend",
+      "reason": "Contribution is conditional critique of compulsory human accommodation, not priority.",
+      "impact": "04, 11",
+      "material": true
+    },
+    {
+      "id": "110-6",
+      "role": "cyberneticist",
+      "attack": "Agent permitted to modify its own model may also alter its acceptance criteria.",
+      "disposition": "reformulate",
+      "reason": "Sandbox proposal authority distinct from deployment and evaluation.",
+      "impact": "12",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P05": "Dependency reviewed against the revised maintenance argument; external ends, independent warrants, resource limits and social appraisal unchanged.",
+    "P08": "Dependency reviewed against the revised maintenance argument; external ends, independent warrants, resource limits and social appraisal unchanged.",
+    "P07": "Dependency reviewed against the revised maintenance argument; external ends, independent warrants, resource limits and social appraisal unchanged.",
+    "P09": "Dependency reviewed against the revised maintenance argument; external ends, independent warrants, resource limits and social appraisal unchanged.",
+    "P06": "Dependency reviewed against the revised maintenance argument; external ends, independent warrants, resource limits and social appraisal unchanged."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "arguments/graph.json": "ff415da81224f2135030563bee187592bf913369650d4acebc55183165c375fe",
+    "manuscript/chapters/04.md": "94e1b8d918efc3e4e2d4544b1db090c9febd65742df222ccd8aff29f14a06301",
+    "manuscript/chapters/10.md": "93ce0b11d363fbdeba2cb63e8d15e7035d9c582127f2a68ca90609ac977160d7",
+    "manuscript/chapters/11.md": "ffab256d61ae895df8345be02d9455af5ab09f71b2198b39ed0ecfeb03b29eea",
+    "manuscript/chapters/12.md": "bc3b3598446b207f6c7a6a404bc17af1baa7ae5f2c9989aba752862cdec05182",
+    "manuscript/chapters/13.md": "3a9feeb24944afeb1eb388bf5a6010a5075a5eeaf2d430154a1c2255c4c94c39",
+    "manuscript/preface.md": "c241631b7c3a652e06e1f662c541f634a6b4959492813376b1668bb7110188b6",
+    "manuscript/references.md": "f272a0844069831b9f4997b6bbf403f35b49bb6cdc1bb17f7f9db060f8cae615",
+    "research/evidence.json": "b0af93a2a08193fe8b3ffa86178f3c3ed0cc206517237953173b313308bb9626",
+    "research/source-notes/cycle-110.md": "89be5c4f6d1e25bf415477fcbf84f5ff96c724258e4708fcdd791d899f362daf"
+  },
+  "blockers": [],
+  "review_mode": "manual same-model adversarial lenses; no independent reviewer",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "research/source-notes/cycle-110.md",
+      "scope": "IAS archive author comments and secondary overview; author direction in current conversation.",
+      "limit": "No mathematical full-text exegesis, comparative agent experiment or exact prior conversation transcript."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "8a6af986ac8101e57b7a36e52895817f3f19acfd",
+  "cross_attacks": [
+    {
+      "challenger": "wittgensteinian",
+      "target": "mind",
+      "disagreement": "Internal legibility does not settle external domain meaning.",
+      "disposition": "Require independent obligation changes and domain evidence."
+    },
+    {
+      "challenger": "marxist",
+      "target": "pragmatist",
+      "disagreement": "Technical agency may coexist with concentrated ownership.",
+      "disposition": "Keep effective exit and political appraisal separate."
+    }
+  ],
+  "progress": {
+    "previous": "Performer-neutral competence and conceptual discovery, with no explicit maintainer-relative criterion.",
+    "consequence": "Makes human readability a justified contingent constraint; specifies agency to revise representations.",
+    "rival": "Mature MDE, Naurian theory-building, independent assurance.",
+    "evidence_class": "Conceptual inference and historical analogy; no comparative trial.",
+    "blocker": "Prospective matched successor tests and independent review outstanding."
+  },
+  "counterframe": {
+    "rival": "Mature human-led model-driven engineering and domain modeling with independent assurance.",
+    "steelman": "Already exposes domain invariants and preserves recovery, may equal or outperform agentic arrangements.",
+    "incumbent_advantage": "Explicitly challenges human maintainer identity as a universal constraint.",
+    "discriminator": "Compare equal resources, fixed and revisable representation policies with held-out domain changes, successor loss, costs, independent audit.",
+    "verdict": "Conditional argument only; no practical superiority or uniqueness established.",
+    "stop": "No claim of general superiority until matched comparison."
+  }
+}

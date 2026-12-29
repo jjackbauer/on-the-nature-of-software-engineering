@@ -1,0 +1,57 @@
+{
+  "cycle": "cycle-113",
+  "baseline_commit": "dfdf72d64910e4d28e9bf6a05bbc584cdb7c414c",
+  "consequences": [
+    {
+      "id": "C113-1",
+      "targets": [
+        "P07",
+        "P12"
+      ],
+      "frozen": "Agent-oriented representation revision should be an available form of inquiry, not an unconditional obligation.",
+      "premises": "P04/P07/P12; finite distinction fixture and existing A.14 search counterexample.",
+      "decision": "Budget exploration of conceptual alternatives and compare lifecycle costs on a shared obligation set.",
+      "rival": "Mature design-space exploration, decision analysis and MDE.",
+      "defeat": "No credible benefit over mature baseline or costs and assurance failures dominate.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "A categorical ban on independently warranted alternative representations cannot be justified by familiarity alone; exploration itself is a contingent investment.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Routine stable tasks can make open-ended redesign wasteful; mature engineering already performs option analysis.",
+          "reason": "Retain ordinary engineering economics, distinguish permission from mandatory exploration, no novelty claim."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Savings can accrue to the owner or be converted into compressed deadlines.",
+          "reason": "Retain Chapter 9 and A-008; institutional allocation remains separate."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Revision can invalidate assurance or expand uncontrolled authority.",
+          "reason": "Keep independent acceptance and migration costs; permission to investigate does not permit deployment."
+        },
+        {
+          "kind": "resistance",
+          "disposition": "defend",
+          "attack": "A customary architecture is treated as a necessary condition of engineering.",
+          "reason": "Its justification is contingent; a superior independently warranted alternative cannot be rejected merely for unfamiliarity."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/07.md",
+          "text": "There is a difference between a representation that compresses a domain and one that merely compresses the work of its current interpreter."
+        },
+        {
+          "path": "manuscript/chapters/12.md",
+          "text": "A fixed architecture is sometimes warranted; a fixed prohibition on questioning architecture is a different decision."
+        }
+      ]
+    }
+  ]
+}

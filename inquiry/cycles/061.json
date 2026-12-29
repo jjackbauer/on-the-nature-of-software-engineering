@@ -1,0 +1,95 @@
+{
+  "id": "cycle-061",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Reject the inference that epistemic independence requires the factory to own its resources or possess sovereign authority. No synthesis expansion.",
+  "predecessor": "Longino, Hirschman, Freidson; inherited rival-relative novelty blocker; existing A-001 and A-003.",
+  "defeat": "A comparative investigation could show specific ownership or governance arrangements systematically preserve or suppress warranted dissent; no logical necessity follows from present evidence.",
+  "roles": [
+    "marxist",
+    "longinoian",
+    "lakatosian",
+    "freidsonian"
+  ],
+  "objections": [
+    {
+      "role": "marxist",
+      "attack": "Material ownership can make any internal autonomy revocable.",
+      "disposition": "limit",
+      "reason": "Revocability is a vulnerability, not a demonstration that every assessment is captured; no new political program adopted.",
+      "impact": "Distinguish ownership from observed powers and conduct.",
+      "material": true,
+      "id": "061-a"
+    },
+    {
+      "role": "longinoian",
+      "attack": "Route availability is not transformative criticism.",
+      "disposition": "defend",
+      "reason": "Chapter 12 explicitly separates path from justified response; no stronger claim added.",
+      "impact": "Require evidence of reason-sensitive uptake.",
+      "material": true,
+      "id": "061-b"
+    },
+    {
+      "role": "lakatosian",
+      "attack": "Cut sets and critical interaction already explain the proposed test.",
+      "disposition": "defer",
+      "reason": "No evidence of excess explanatory power; no new theory or rhetorical rebranding.",
+      "impact": "Compare external cases and actual governance designs.",
+      "material": true,
+      "id": "061-c"
+    },
+    {
+      "role": "freidsonian",
+      "attack": "Professional autonomy is not unbounded authority, and neither is computational autonomy.",
+      "disposition": "defend",
+      "reason": "The distinction preserves existing commitments.",
+      "impact": "Do not infer sovereign rights or an ownership model.",
+      "material": true,
+      "id": "061-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "longinoian",
+      "target": "marxist",
+      "disagreement": "Resource dependence is a condition of inquiry, not sufficient evidence that critical interaction fails.",
+      "disposition": "Treat capture as a specific institutional failure to be investigated."
+    },
+    {
+      "challenger": "lakatosian",
+      "target": "freidsonian",
+      "disagreement": "A familiar argument about independent expertise cannot establish a new philosophy solely by changing performer.",
+      "disposition": "Retain novelty blocker."
+    }
+  ],
+  "progress": {
+    "previous": "Conditional anti-exceptionalism and institutional reflexivity.",
+    "consequence": "No change; reject inference from epistemic independence to sovereign resource ownership.",
+    "rival": "Social epistemology, professional independence and fault-tolerance theory.",
+    "evidence_class": "Internal conceptual audit; no independent corroboration.",
+    "blocker": "Rival-relative novelty and comparative evidence remain unresolved."
+  },
+  "dependent_review": {},
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [
+    "061-c"
+  ],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/scientific-knowledge-social/",
+      "scope": "Selected account of critical interaction",
+      "limit": "Not a complete rival comparison."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "297312cfa8ab6edfd084b45d2f0d39ec93a61e32"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "cycle-057",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Evaluate a change of performer against effective information and independent contestation, not accuracy of recommendations alone.",
+  "predecessor": "Freidson professional control, Abbott jurisdiction, existing Bainbridge and control argument.",
+  "defeat": "If prior discretion protected no relevant interest or an alternative mechanism protects it at acceptable cost, the claim does not warrant retaining that discretion.",
+  "roles": [
+    "freidsonian",
+    "abbottian",
+    "foucauldian",
+    "cyberneticist"
+  ],
+  "objections": [
+    {
+      "role": "freidsonian",
+      "attack": "Removing a specialist can transfer authority to a conflicting principal even when task accuracy is preserved.",
+      "disposition": "reformulate",
+      "reason": "Add the jurisdiction migration test; preserve protective function, not title.",
+      "impact": "Audit actual stop rights and their use.",
+      "material": true,
+      "id": "057-a"
+    },
+    {
+      "role": "abbottian",
+      "attack": "A change of task performer alone cannot demonstrate a shift of professional jurisdiction.",
+      "disposition": "defend",
+      "reason": "The proposed comparison measures actual decision authority separately.",
+      "impact": "Map advisory, delegated and binding decisions.",
+      "material": true,
+      "id": "057-b"
+    },
+    {
+      "role": "foucauldian",
+      "attack": "Formal veto can merely legitimate management if evidence is controlled by the principal.",
+      "disposition": "limit",
+      "reason": "Add evidence visibility as independent condition; do not infer secret intent.",
+      "impact": "Test withheld evidence and contestability.",
+      "material": true,
+      "id": "057-c"
+    },
+    {
+      "role": "cyberneticist",
+      "attack": "A veto cannot improve control if the observer lacks the relevant state distinction.",
+      "disposition": "defend",
+      "reason": "The fixture includes exactly this failure mode.",
+      "impact": "Test information separately from actuation.",
+      "material": true,
+      "id": "057-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "freidsonian",
+      "target": "abbottian",
+      "disagreement": "A jurisdiction map can describe the transfer without identifying which protective function was lost.",
+      "disposition": "Test the function directly."
+    },
+    {
+      "challenger": "cyberneticist",
+      "target": "foucauldian",
+      "disagreement": "Information failure can exist without disciplinary intent.",
+      "disposition": "Require evidence before claiming a power mechanism."
+    }
+  ],
+  "progress": {
+    "previous": "Anti-exceptionalism separated authority and competence.",
+    "consequence": "Compare same assessor with different evidence access and stop authority; do not infer good governance from task substitution.",
+    "rival": "Professional independence and standard control theory already motivate much of the distinction.",
+    "evidence_class": "Exhaustive 16-case constructed truth table, no empirical comparison.",
+    "blocker": "Real intervention costs, error rates, incentives and legitimacy remain unmeasured."
+  },
+  "dependent_review": {
+    "P12": "Bounded delegated authority must include information and actual actuation; no unauthorized change in governance.",
+    "P13": "No inference of human monopoly or machine entitlement; protective function versus historical identity."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "e5d0f3c21dc6c09236f93cc210d5d3db37af800410f88a33f5b1fcfb3bddc403",
+    "arguments/graph.json": "112275b5e11e97aa461618de5bf3166c66b0e7f1e02284f85e99c1370e9b89ba"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/jurisdiction_fixture_result.json",
+      "scope": "16 stipulated combinations; executed assertions",
+      "limit": "Constructed not observed; perfect assessor conditional on evidence; no measured cost or actor comparison."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "998f2d5800310c5e2234898f98c12d5d87d9383a"
+}

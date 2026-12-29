@@ -1,0 +1,105 @@
+{
+  "id": "cycle-056",
+  "targets": [
+    "P03"
+  ],
+  "decision": "Assess capability and professional recognition separately; do not use credential uptake as a proxy for the existence of engineering.",
+  "predecessor": "Abbott jurisdiction; Freidson professional control; Wittgenstein usage.",
+  "defeat": "A specified restriction may be independently justified by enforceable duties or competence evidence; its persistence is then not itself displacement.",
+  "roles": [
+    "abbottian",
+    "freidsonian",
+    "wittgensteinian"
+  ],
+  "objections": [
+    {
+      "role": "abbottian",
+      "attack": "Task performance and jurisdiction are distinct; technological substitution need not dissolve a profession.",
+      "disposition": "reformulate",
+      "reason": "Distinguish three changing dimensions; do not predict occupational extinction.",
+      "impact": "Audit what control changed.",
+      "material": true,
+      "id": "056-a"
+    },
+    {
+      "role": "freidsonian",
+      "attack": "Removing occupational control can eliminate independent expert judgment rather than improve work.",
+      "disposition": "limit",
+      "reason": "Competence is not equivalent to authority and obligations remain binding.",
+      "impact": "Compare the independent judgment function before replacing it.",
+      "material": true,
+      "id": "056-b"
+    },
+    {
+      "role": "wittgensteinian",
+      "attack": "Credential discontinuation is an institutional event, not evidence of a timeless definition.",
+      "disposition": "defend",
+      "reason": "The example is deliberately restricted to a credential route, not semantic proof.",
+      "impact": "Do not infer lexical or occupational extinction.",
+      "material": true,
+      "id": "056-c"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "freidsonian",
+      "target": "abbottian",
+      "disagreement": "Jurisdictional competition does not identify whether the loss of specialist control harms the public.",
+      "disposition": "Keep functional and normative evaluation separate."
+    }
+  ],
+  "progress": {
+    "previous": "Demarcation separated technical and legal descriptions.",
+    "consequence": "Explicit jurisdiction/capability/responsibility distinction plus documented credential boundary.",
+    "rival": "Abbott and Freidson already supply the sociological distinction; application to the book is not priority.",
+    "evidence_class": "Official historical announcement plus publisher descriptions.",
+    "blocker": "No comparative evidence on licensing benefits or profession-wide trends."
+  },
+  "dependent_review": {
+    "P04": "Knowledge and task competence remain assessed independently of credential status.",
+    "P05": "Professional control may support warranted dissent, not necessarily displacement.",
+    "P06": "Credentials can be evidence but cannot replace claim-specific warrant.",
+    "P07": "Do not use credential uptake as progress metric.",
+    "P08": "Changing capacity cost need not change jurisdiction.",
+    "P09": "No new social welfare criterion; professional protections may serve public interests.",
+    "P10": "Automation does not establish delegation authority.",
+    "P11": "Separate task competence, jurisdiction and responsibility.",
+    "P12": "Governance changes need authorization and independent assessment.",
+    "P13": "No new ontological or moral commitment."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/03.md": "dc55f606ae210518a535c67ecf0dfc99a0bf5e336a25d5c38aa958fcb0ce96b0",
+    "arguments/graph.json": "9a8da98ab988c87740f60863f78a04991af58f8f84d4543113052067ecbcaf81",
+    "manuscript/references.md": "4069f8b3052b460ac6e3879c5be99a6fb6c8e08b8351cec7e56b3bf747dc36b1",
+    "research/evidence.json": "f9f6b02a5ea4c3ec5c79220c93505d9793ec9767ead558bc705e4a2d82001ba2"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manual integration and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo5965590.html",
+      "scope": "publisher summary and contents",
+      "limit": "Not full text."
+    },
+    {
+      "kind": "source",
+      "locator": "https://books.google.com/books/about/Professionalism.html?id=B328QgAACAAJ",
+      "scope": "indexed publisher description",
+      "limit": "Not full text."
+    },
+    {
+      "kind": "source",
+      "locator": "https://ncees.org/ncees-discontinuing-pe-software-engineering-exam/",
+      "scope": "official announcement paragraphs 1–4",
+      "limit": "One US exam route; not profession-wide causal evidence."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "f831908ac35db96eed35521bc0f4d8c881912123"
+}

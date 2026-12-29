@@ -1,0 +1,91 @@
+{
+  "id": "cycle-098",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Reconstruct the philosophical spine and distinguish its claims from methodological results",
+  "predecessor": "Full recursive recapitulation of every example and mature composite rival",
+  "defeat": "Independent reader identifies lost material premise, unsupported claim, or altered author decision; restore from baseline.",
+  "roles": [
+    "marxist",
+    "wittgensteinian",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "098-a",
+      "role": "marxist",
+      "attack": "The political-economic standpoint can disappear beneath a neutral inventory of methods.",
+      "disposition": "reformulate",
+      "reason": "Make A-008 explicit and distinguish it from technical demarcation.",
+      "impact": "Place political economy at the center of the conclusion.",
+      "material": true
+    },
+    {
+      "id": "098-b",
+      "role": "wittgensteinian",
+      "attack": "The definition could be mistaken for an invariant linguistic essence.",
+      "disposition": "defend",
+      "reason": "Preserve analytic scope and objective at arrangement level.",
+      "impact": "Keep the demarcation explicit.",
+      "material": true
+    },
+    {
+      "id": "098-c",
+      "role": "lakatosian",
+      "attack": "A successful method comparison cannot establish philosophical originality.",
+      "disposition": "limit",
+      "reason": "Preserve the adverse comparator and distinct empirical burdens.",
+      "impact": "No priority or superiority claim.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "marxist",
+      "target": "wittgensteinian",
+      "disagreement": "Concision is not sufficient if it conceals a distinct limitation or an adverse result.",
+      "disposition": "Retain the logical qualification in the reader-facing text; archive detailed procedures and preserve the negative result."
+    }
+  ],
+  "progress": {
+    "previous": "The conclusion revisits the chapters in numerous sections.",
+    "consequence": "A single argumentative progression from ends to historical reproduction, agency, appropriation and reflexivity.",
+    "rival": "Full recursive recapitulation of every example and mature composite rival",
+    "evidence_class": "Editorial reconstruction of existing manuscript and recorded evidence; same-model manual review.",
+    "blocker": "No independent reader evaluation or new empirical evidence."
+  },
+  "dependent_review": {},
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/13.md": "3ecce17e864d6fd6bf389f7ac016cca70d1661f634130accd38d214bee375aa5",
+    "manuscript/order.json": "b831ab5f48678491e697488c79ff6aa8f49f576af20aa48b9e9be2f6854ebc21",
+    "manuscript/preface.md": "0ff6d39200e2045fe0bd6a44f324d26058d0a9f619b27485dd766fddc9ad1e63",
+    "manuscript/research-notebook.md": "d889ea8eee0cd872bb6729c3b27c642e06bfa0298534cfca9527db71dd0a3965",
+    "arguments/graph.json": "c43e44445dc31072275fa1716ed5008c573391e80f559febcfa5c3a15f1255f8"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial lens passes over frozen source; no independent agent or external runner.",
+  "evidence": [
+    {
+      "kind": "editorial",
+      "locator": "2245b36e018f3e09cb7dc8975a66b8270b8d8dab",
+      "scope": "Baseline manuscript and previously recorded source/experiment limitations.",
+      "limit": "No new research, independent assessment, or measured readership effect."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "2245b36e018f3e09cb7dc8975a66b8270b8d8dab",
+  "counterframe": {
+    "rival": "Full recursive recapitulation of every example and mature composite rival",
+    "steelman": "Retaining every qualification in the main text maximizes local access to evidence and avoids making readers depend on the supplement.",
+    "incumbent_advantage": "Separates philosophical argument from implementation detail without destroying the latter.",
+    "discriminator": "Compare the eight decisions and adverse results against the new synthesis; independent reader test remains open.",
+    "verdict": "Condensed synthesis without new empirical claim.",
+    "stop": "Do not repeat earlier cases unless needed for the inference."
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "disturbances": 4,
+  "partitions": 15,
+  "policies_enumerated": 1555,
+  "partitions_allowing_full_restoration": 1,
+  "rows": [
+    {
+      "observation": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes": 1,
+      "max_restored": 1,
+      "max_restored_without_violation": 0,
+      "policies": 5
+    },
+    {
+      "observation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 1,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 1,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 0,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "classes": 3,
+      "max_restored": 3,
+      "max_restored_without_violation": 2,
+      "policies": 125
+    },
+    {
+      "observation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 1,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 0,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "classes": 3,
+      "max_restored": 3,
+      "max_restored_without_violation": 2,
+      "policies": 125
+    },
+    {
+      "observation": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 0,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "classes": 2,
+      "max_restored": 2,
+      "max_restored_without_violation": 1,
+      "policies": 25
+    },
+    {
+      "observation": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "classes": 3,
+      "max_restored": 3,
+      "max_restored_without_violation": 2,
+      "policies": 125
+    },
+    {
+      "observation": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "classes": 3,
+      "max_restored": 3,
+      "max_restored_without_violation": 2,
+      "policies": 125
+    },
+    {
+      "observation": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "classes": 3,
+      "max_restored": 3,
+      "max_restored_without_violation": 2,
+      "policies": 125
+    },
+    {
+      "observation": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "classes": 3,
+      "max_restored": 3,
+      "max_restored_without_violation": 2,
+      "policies": 125
+    },
+    {
+      "observation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "classes": 4,
+      "max_restored": 4,
+      "max_restored_without_violation": 4,
+      "policies": 625
+    }
+  ]
+}

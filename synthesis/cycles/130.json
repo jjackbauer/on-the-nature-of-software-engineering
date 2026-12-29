@@ -1,0 +1,78 @@
+{
+  "targets": [
+    "P08",
+    "P10"
+  ],
+  "problem": "What distinguishes the defeat of a warrant by engineering itself from external displacement, and why can realization be blocked?",
+  "incumbent": "Changing conditions can invalidate an engineering practice; a recurring-revenue conflict is an illustrative case.",
+  "alternative": "Endogenous obsolescence as warrant-specific causal defeat, connected to material reproduction via access, ownership and income; immanent critique conditional on professed end.",
+  "defeat": "Same final outcome caused by external intervention; residual independent warrant; no feasible better alternative; terms of reproduction no longer block it.",
+  "decision": "Canonize as a causal concept and make the supplier case a conditional mechanism, not merely an example.",
+  "delta": "Separates causal origin, technical obsolescence, and institutional obstruction; yields different explanations for equal product retirements. Rejects inference from chronology to occupational extinction.",
+  "rival": "Schumpeterian innovation, lifecycle decision analysis, principal-agent theory, Marxian political economy and institutional learning combined.",
+  "rival_verdict": "Composite can match all judgments. The contribution is an explicit relation between causal warrant defeat and power; exclusive explanatory superiority rejected.",
+  "limits": "Constructed cases and selected source passages, not observed causal history. No prevalence claim.",
+  "stop": "External process evidence and comparative scholarship needed to establish additional explanatory power.",
+  "cycle": "cycle-130",
+  "baseline_commit": "35fea108576989b33887efc59358aa7a886a55f3",
+  "frozen_sha256": "3bfd0b32833ea06b052fb5f470ecd1dd28ec437a4f4d5bc1e703f96760ad2254",
+  "evidence_class": "conceptual",
+  "outcome": "integrated",
+  "harness_disposition": "revise",
+  "review_mode": "same_model_manual",
+  "reviews": {
+    "philosopher": {
+      "attack": "Renaming creative destruction risks redundancy.",
+      "alternative": "Treat a specific warrant and counterfactual causal mechanism, not every novelty.",
+      "discriminator": "Compare identical terminal outcomes arising from external regulation versus internal inquiry.",
+      "disposition": "Reformulate; no priority claim."
+    },
+    "materialist": {
+      "attack": "Incentive mismatch can obscure control of productive means and worker subsistence.",
+      "alternative": "Trace property, access, authorization and livelihood separately from preference.",
+      "discriminator": "Can informed parties enact the solution without incumbent cooperation?",
+      "disposition": "Integrate material obstruction and distinguish privately rational ends."
+    },
+    "dialectician": {
+      "attack": "A successive problem does not prove a transformed contradiction.",
+      "alternative": "Distinguish residual warrant, generated constraint, external shock and relocated dependence.",
+      "discriminator": "Track causal links between intervention and changed condition.",
+      "disposition": "Retain conditional mechanism; reject universal sequence."
+    },
+    "engineer": {
+      "attack": "A review eliminated one defect but may still protect other obligations.",
+      "alternative": "Assess warrant per function, not entire procedure.",
+      "discriminator": "Test independent audit/fraud obligations before retirement.",
+      "disposition": "Integrate warrant-specific test."
+    },
+    "epistemologist": {
+      "attack": "Before/after performance is not enough to establish causal attribution.",
+      "alternative": "Use a matched counterfactual or historical process evidence.",
+      "discriminator": "External change with equal output is a counterexample.",
+      "disposition": "Retain evidence limits."
+    },
+    "editor": {
+      "attack": "The previous example repeated the thesis without deriving consequences.",
+      "alternative": "State the relation directly: technical solution can exist without social means of realizing it.",
+      "discriminator": "Does the passage change the diagnosis of the supplier case?",
+      "disposition": "Integrate shorter decisive statement."
+    },
+    "methodologist": {
+      "attack": "A new term may create paperwork without discovery.",
+      "alternative": "Require a discriminator and allow the old vocabulary to win.",
+      "discriminator": "If a mature rival distinguishes identical outcomes by cause, reject exclusivity.",
+      "disposition": "Use the successor workflow provisionally."
+    }
+  },
+  "anchors": [
+    {
+      "path": "manuscript/chapters/08.md",
+      "text": "Call this endogenous obsolescence."
+    },
+    {
+      "path": "manuscript/chapters/10.md",
+      "text": "A technically adequate solution exists. The social conditions for realizing it do not."
+    }
+  ],
+  "self_certifies": false
+}

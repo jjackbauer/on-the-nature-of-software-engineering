@@ -1,0 +1,6 @@
+{
+  "disturbances": 4,
+  "partitions": 15,
+  "policies_enumerated": 1555,
+  "partitions_allowing_full_restoration": 1
+}

@@ -1,0 +1,116 @@
+{
+  "id": "cycle-102",
+  "targets": [
+    "P03",
+    "P05",
+    "P06",
+    "P07",
+    "P09",
+    "P10",
+    "P11",
+    "P12"
+  ],
+  "decision": "Ablate arguments by function, not by word count.",
+  "predecessor": "Every objection and methodological implementation is treated as reader-facing evidence.",
+  "defeat": "A removed section contains an indispensable premise, unique adverse result or authorial limitation not available in the retained argument.",
+  "roles": [
+    "polanyian",
+    "whiteheadian",
+    "kuhnian",
+    "feyerabendian",
+    "peircean"
+  ],
+  "objections": [
+    {
+      "id": "102-a",
+      "role": "polanyian",
+      "attack": "Compressing transfer experiments may hide situated competence that defeats artifact-only transfer.",
+      "disposition": "defend",
+      "reason": "Retain explicit comparators, failure cases and distinction between inscription and situated correction; archive procedural detail.",
+      "impact": "No prediction of tacit knowledge elimination.",
+      "material": true
+    },
+    {
+      "id": "102-b",
+      "role": "whiteheadian",
+      "attack": "Abstraction from the work process may replace historical necessity with a static category.",
+      "disposition": "limit",
+      "reason": "Retain material dependence and changing conditions, cut repeated analogy.",
+      "impact": "Keep process argument, not every excursus.",
+      "material": true
+    },
+    {
+      "id": "102-c",
+      "role": "kuhnian",
+      "attack": "Mature evaluation regimes may need exemplars; stripping them makes standards vacuous.",
+      "disposition": "defend",
+      "reason": "Keep IBM, Kellogg, OpenSSL, Knight and the actual SQLite comparison; archive redundant constructed illustrations.",
+      "impact": "Historical and negative evidence remains.",
+      "material": true
+    },
+    {
+      "id": "102-d",
+      "role": "feyerabendian",
+      "attack": "A single architecture of inquiry can become a doctrine of admissible criticism.",
+      "disposition": "reformulate",
+      "reason": "Keep the bounded rival inquiry, but relocate workflow-specific prescription beneath the general reflexive claim.",
+      "impact": "No mandatory factory method.",
+      "material": true
+    },
+    {
+      "id": "102-e",
+      "role": "peircean",
+      "attack": "Termination because of length is not warranted resolution.",
+      "disposition": "limit",
+      "reason": "Ablation ends a reader-facing exposition, not the inquiry; material unresolved objections remain recorded.",
+      "impact": "No claim that compression resolves them.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "polanyian",
+      "target": "feyerabendian",
+      "disagreement": "Unrestricted plurality alone does not supply situated transfer evidence.",
+      "disposition": "Retain the discriminating comparisons; do not prescribe a universal workflow."
+    }
+  ],
+  "progress": {
+    "previous": "Every objection and methodological implementation is treated as reader-facing evidence.",
+    "consequence": "Selective reduction and archival retention; no whole chapter deletion justified yet.",
+    "rival": "A reference monograph containing every methodological defense and historical analogy",
+    "evidence_class": "Same-model conceptual and editorial comparison; existing historical and executable evidence only.",
+    "blocker": "No independent reader, new source adjudication or field comparison."
+  },
+  "dependent_review": {
+    "P04": "P04: For software work directed toward an instrumental end, warranted understanding enables useful behavior and justified change; textual volume and authorship are not adequate measures. The review changes neither its dependencies nor its ratified scope; assess the conditional distinction in the retrospective.",
+    "P08": "P08: Lower input costs are not sufficient evidence of progress; wider lifecycle resource consequences and value must be considered. The review changes neither its dependencies nor its ratified scope; assess the conditional distinction in the retrospective.",
+    "P13": "P13: Objective-accountable instrumental engineering is compatible with plural social appraisal, situated purposes and proportionate precaution. The review changes neither its dependencies nor its ratified scope; assess the conditional distinction in the retrospective."
+  },
+  "outcome": "no_change",
+  "changes": {},
+  "blockers": [],
+  "review_mode": "Manual use of existing adversarial profiles, shared context, same model; cross-attacks and Counterframe recorded as reconstructions, not separate blinded calls.",
+  "evidence": [
+    {
+      "kind": "editorial",
+      "locator": "0fd556cdf9cbe5ccf13434953ae18fadae1f4a32",
+      "scope": "Frozen v0.37 manuscript, argument graph, prior research and decisions; see retrospective-101-105.md.",
+      "limit": "Conceptual reading; no independent verification or empirical novelty claim."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "0fd556cdf9cbe5ccf13434953ae18fadae1f4a32",
+  "counterframe": {
+    "rival": "A reference monograph containing every methodological defense and historical analogy",
+    "steelman": "Local access and traceability are maximized; readers need not consult a notebook.",
+    "incumbent_advantage": "A main line becomes visible without destroying evidence or auditability.",
+    "discriminator": "Remove each function mentally; retain one concrete discriminator where loss would change the argument.",
+    "verdict": "Remove repetitions and implementation elaboration, not philosophical limits.",
+    "stop": "Stop at an indispensable counterexample or premise."
+  }
+}

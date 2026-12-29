@@ -1,0 +1,90 @@
+{
+  "id": "cycle-129",
+  "targets": [
+    "P12",
+    "P13"
+  ],
+  "decision": "Retire duplicative expositions and derive the conclusion through one common case; preserve the distinct judgments and independent obligations.",
+  "predecessor": "P01 instrumental appraisal, P09 and A-008 social appropriation, P10 institutional reproduction, P12 and dialectic cycles 126–128.",
+  "defeat": "A continuing obligation or superior incumbent can defeat retirement; a successor cannot certify itself; technical improvement does not establish social improvement.",
+  "roles": [
+    "pragmatist",
+    "marxist",
+    "cyberneticist"
+  ],
+  "objections": [
+    {
+      "id": "129-1",
+      "role": "pragmatist",
+      "attack": "Existing double-loop learning, lifecycle analysis and independent assurance can reach the same decisions; renaming them does not establish originality.",
+      "disposition": "limit",
+      "reason": "retain mature composite rival and negative comparator results; claim an organizing synthesis rather than priority or measured superiority",
+      "impact": "P12, P13",
+      "material": true
+    },
+    {
+      "id": "129-2",
+      "role": "marxist",
+      "attack": "A supplier pursuing revenue is not necessarily failing its own instrumental end; replacing a technical dependency may centralize productive power.",
+      "disposition": "limit",
+      "reason": "distinguish declared customer objective from private end and examine successor dependency separately",
+      "impact": "P12, P13",
+      "material": true
+    },
+    {
+      "id": "129-3",
+      "role": "cyberneticist",
+      "attack": "A generalized duty of discontinuity can sacrifice an independently binding obligation or enable self-certification.",
+      "disposition": "limit",
+      "reason": "preserve retained obligations and independent evidence; retain, revise and retire are admissible outcomes",
+      "impact": "P12, P13",
+      "material": true
+    }
+  ],
+  "dependent_review": {},
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "a47592bc14c47a72bbc70a95f6bd0c76ba84bd1b6f76a722c083f25058fae5e8",
+    "manuscript/chapters/13.md": "9fbcfbcf2e16775428c281281c09f66ce2a8cec9fea87520cc984f833789ff10",
+    "manuscript/research-notebook.md": "7087e1892c57af57435fe2118643073501e91a63e1293d89694894f07f314b46",
+    "arguments/graph.json": "dfc4e24f6bc12139c8a85e4f83dcde6e59986d68d8b27652934e6811b88f6da7"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial perspectives, not independent reviewers.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "manuscript/chapters/13.md",
+      "scope": "Editorial reconstruction and conceptual inference from existing arguments; no newly reviewed primary source.",
+      "limit": "Targeted manuscript reconstruction and same-model adversarial review; no new source verification, independent review or field comparison."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "202e8e2205c3c8aea668eb0903715cabb669a674",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "marxist",
+      "disagreement": "Existing double-loop learning, lifecycle analysis and independent assurance can reach the same decisions; renaming them does not establish originality.",
+      "disposition": "retain mature composite rival and negative comparator results; claim an organizing synthesis rather than priority or measured superiority"
+    }
+  ],
+  "progress": {
+    "previous": "P01 instrumental appraisal, P09 and A-008 social appropriation, P10 institutional reproduction, P12 and dialectic cycles 126–128.",
+    "consequence": "Engineering can defeat the technical warrant of a means while its economic necessity persists, and the successor can reproduce dependency in a new form. The criterion applies to the successor itself.",
+    "rival": "Mature composite of decision analysis, institutional learning, assurance and social appraisal.",
+    "evidence_class": "Conceptual conditional argument",
+    "blocker": "Targeted manuscript reconstruction and same-model adversarial review; no new source verification, independent review or field comparison."
+  },
+  "counterframe": {
+    "rival": "Mature composite of decision analysis, institutional learning, assurance and social appraisal.",
+    "steelman": "A mature rival can already challenge rules and retire justifiedly obsolete means; compare the same obligations and costs.",
+    "incumbent_advantage": "Stable routines can preserve warranted knowledge and reduce inquiry costs.",
+    "discriminator": "A continuing obligation or superior incumbent can defeat retirement; a successor cannot certify itself; technical improvement does not establish social improvement.",
+    "verdict": "Engineering can defeat the technical warrant of a means while its economic necessity persists, and the successor can reproduce dependency in a new form. The criterion applies to the successor itself.",
+    "stop": "Targeted manuscript reconstruction and same-model adversarial review; no new source verification, independent review or field comparison."
+  }
+}

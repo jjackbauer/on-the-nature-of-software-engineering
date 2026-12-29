@@ -1,0 +1,2 @@
+# Cycle 014 — resource metrics and accounting
+[56] publisher HTML, abstract, introduction, sections 4.2 and 4.3 selected passages. Sample count, findings about differing metrics and context; no claim that libraries are causally ranked for identical applications or that Android results generalize to Electron. Proposed desktop protocol is not executed. The boundary of comparison remains a separate political question.

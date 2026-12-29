@@ -1,0 +1,2 @@
+# Cycle 025 — Situated knowledge and anti-projection
+Internal review challenged the move from Nietzsche to AI: distinguish primary text from our extension, and no deduction of precaution from Nietzsche. Distinguish nonmoral mechanism, alien normative framework and possible subject with a standpoint. Hostility is not necessary for causal harm, and absence of hostility is not safety evidence. Sources inspected at stated scope only. No independent review or empirical AI study.

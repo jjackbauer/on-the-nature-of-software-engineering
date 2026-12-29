@@ -1,0 +1,57 @@
+{
+  "cycle": "cycle-112",
+  "baseline_commit": "028eff79d27d8c9b5f2fcecaaf00884b3eb00807",
+  "consequences": [
+    {
+      "id": "C112-1",
+      "targets": [
+        "P10",
+        "P11"
+      ],
+      "frozen": "Removing human-oriented implementation requirements does not entail removing effective oversight or exit.",
+      "premises": "P04/P10/P11 distinguish performer, access, evidence and authority.",
+      "decision": "Require an independent recovery path and domain evidence rather than universal original-source readability.",
+      "rival": "Mature portable data contracts, event replay and vendor exit planning.",
+      "defeat": "Successor lacks necessary evidence, competence or legitimate access; such loss defeats the technical proposal.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "A human-readable implementation is neither necessary in every arrangement nor sufficient for independent recovery.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A tuple schema and replacement function do not establish practical understanding.",
+          "reason": "Limit the fixture to an informational condition; require held-out change and operational recovery."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A proprietary agent can centralize authority despite better domain representation.",
+          "reason": "Assess effective contestation, access and exit separately from technical superiority."
+        },
+        {
+          "kind": "resistance",
+          "disposition": "defend",
+          "attack": "A human-readable program ought to be the universal recovery mechanism.",
+          "reason": "Actual evidence, intervention access and successor capability decide recovery; human legibility may be a useful means, not a guarantee."
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "The replacement uses the same constructed schema, not an independent real system.",
+          "reason": "Explicitly label simulation and shared schema, no actual model loss or productivity claim."
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/11.md",
+          "text": "Portability of the evidence is not the same achievement as portability of the interpreter."
+        },
+        {
+          "path": "manuscript/chapters/10.md",
+          "text": "A technically superior representation can coexist with a socially inferior distribution of power."
+        }
+      ]
+    }
+  ]
+}

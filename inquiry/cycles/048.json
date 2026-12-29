@@ -1,0 +1,85 @@
+{
+  "id": "cycle-048",
+  "targets": [
+    "P06"
+  ],
+  "decision": "Require a discriminating domain case before certifying a contested rule interpretation.",
+  "predecessor": "PI §§199–202; existing oracle problem literature in Ch.6.",
+  "defeat": "Specified rival predicates do not actually diverge, or the contract independently already fixes their interpretation.",
+  "roles": [
+    "wittgensteinian",
+    "cyberneticist",
+    "empiricist"
+  ],
+  "objections": [
+    {
+      "id": "048-a",
+      "role": "wittgensteinian",
+      "attack": "An inscription is not self-applying; generated tests can repeat the same misunderstanding.",
+      "disposition": "reformulate",
+      "reason": "Distinguish formal consequence from domain interpretation, with two explicit competing predicates.",
+      "impact": "Escalate discriminating cases, not just generate tests.",
+      "material": true
+    },
+    {
+      "id": "048-b",
+      "role": "cyberneticist",
+      "attack": "A finite machine can apply a formal predicate unambiguously; general skepticism would be false.",
+      "disposition": "defend",
+      "reason": "The finite fixture does not dispute formal determination after specification.",
+      "impact": "Preserve proof as a valid warrant within scope.",
+      "material": true
+    },
+    {
+      "id": "048-c",
+      "role": "empiricist",
+      "attack": "The fixture is constructed and cannot measure real requirement ambiguity.",
+      "disposition": "limit",
+      "reason": "Enumerate only the two selected interpretations and mark no population inference.",
+      "impact": "No prevalence or automation claim.",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P07": "A proxy can be measured consistently while the criterion that gives it domain meaning is disputed; do not reward either predicate until the commitment is resolved.",
+    "P08": "Resource costs are compared only for adequately specified alternatives; no change to lifecycle accounting.",
+    "P09": "Authorized resolution of ambiguity does not establish moral legitimacy of the selected rule.",
+    "P10": "A factory should expose a discriminating domain case before implementing an unresolved contract; specialization and inquiry cost remain relevant.",
+    "P11": "Transfer under an unseen domain case may discriminate competing interpretations; no inference to conscious understanding.",
+    "P12": "Formal evaluator conformance is not evidence of correct domain interpretation; existing independent-challenge requirement applies.",
+    "P13": "Preserve the distinction between proof within a contract and warrant for the contract itself."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/06.md": "e866fb2bf362b20569d1f709b84f714b6e9bb8fa0e1d9d12d99112ec6e209e0e",
+    "arguments/graph.json": "8127bf9a1c9c57e5d6a4a675d7b7a59d4fd049f612ca3be2c6b067e1461ab548"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://investigatingwittgenstein.observablehq.cloud/investigating-wittgenstein/investigations",
+      "scope": "selected excerpts, compilation items 33–39 corresponding to PI §§65–67, 199–202, 206",
+      "limit": "Excerpt compilation, not full critical edition; no attribution of the book’s engineering extension to Wittgenstein."
+    },
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/wittgenstein/",
+      "scope": "secondary overview §§3.3–3.7, including discussions of PI §§43, 65–67, 109, 201–202, 241–242",
+      "limit": "Interpretive overview; competing readings exist, no exhaustive exegesis."
+    },
+    {
+      "kind": "fixture",
+      "locator": "experiments/rule_interpretation_fixture_result.json",
+      "scope": "four exhaustive Boolean combinations for two stipulated predicates",
+      "limit": "Not evidence of prevalence, actual factory performance or general semantic underdetermination."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "e12af0cd5acc6bcaad95097c687911f11776b520"
+}

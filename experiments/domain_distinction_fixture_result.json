@@ -1,0 +1,54 @@
+{
+  "cases": 100,
+  "representations": {
+    "total_net": {
+      "classes": 7,
+      "old_balance": {
+        "ambiguous_classes": 0,
+        "minimum_errors": 0
+      },
+      "new_refund_decision": {
+        "ambiguous_classes": 5,
+        "minimum_errors": 43
+      }
+    },
+    "channel_net": {
+      "classes": 16,
+      "old_balance": {
+        "ambiguous_classes": 0,
+        "minimum_errors": 0
+      },
+      "new_refund_decision": {
+        "ambiguous_classes": 12,
+        "minimum_errors": 36
+      }
+    },
+    "channel_counts": {
+      "classes": 100,
+      "old_balance": {
+        "ambiguous_classes": 0,
+        "minimum_errors": 0
+      },
+      "new_refund_decision": {
+        "ambiguous_classes": 0,
+        "minimum_errors": 0
+      }
+    },
+    "event_log": {
+      "classes": 100,
+      "old_balance": {
+        "ambiguous_classes": 0,
+        "minimum_errors": 0
+      },
+      "new_refund_decision": {
+        "ambiguous_classes": 0,
+        "minimum_errors": 0
+      }
+    }
+  },
+  "simulated_recovery": {
+    "portable_counts": 100,
+    "retained_event_log": 100,
+    "channel_net_only_max_correct": 64
+  }
+}

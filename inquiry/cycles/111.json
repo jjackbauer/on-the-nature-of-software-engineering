@@ -1,0 +1,108 @@
+{
+  "id": "cycle-111",
+  "targets": [
+    "P04"
+  ],
+  "decision": "Establish representation-relative limits of future domain inquiry with finite counterexample.",
+  "predecessor": "Cycle 110 maintainer-relative maintainability.",
+  "defeat": "A candidate with equivalent recoverable evidence removes the ambiguity; a single current rule does not settle future generality.",
+  "roles": [
+    "mind",
+    "wittgensteinian",
+    "empiricist",
+    "pragmatist"
+  ],
+  "objections": [
+    {
+      "id": "111-1",
+      "role": "mind",
+      "attack": "Representational sufficiency does not establish an interpreter can use it.",
+      "disposition": "limit",
+      "reason": "Separate information availability from tested successor competence.",
+      "impact": "P04",
+      "material": true
+    },
+    {
+      "id": "111-2",
+      "role": "wittgensteinian",
+      "attack": "The new refund rule is a changed language game, not a latent property of the balance.",
+      "disposition": "defend",
+      "reason": "It is independently stipulated; the claim concerns distinguishability under a changed obligation, not discovering the rule from data.",
+      "impact": "P04",
+      "material": true
+    },
+    {
+      "id": "111-3",
+      "role": "empiricist",
+      "attack": "A finite constructed suite has no external validity for agent productivity.",
+      "disposition": "limit",
+      "reason": "Report exact conditional lower bounds only.",
+      "impact": "P04",
+      "material": true
+    },
+    {
+      "id": "111-4",
+      "role": "pragmatist",
+      "attack": "A mature event-sourced architecture retains the same distinctions.",
+      "disposition": "defend",
+      "reason": "Report its equal result; the diagnostic is not a novelty or superiority claim.",
+      "impact": "P04",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P05": "A passing convention still requires independent warrant; unchanged.",
+    "P06": "Current test validity and future domain applicability remain distinct.",
+    "P07": "Recovery cost enters inquiry economics, not measured.",
+    "P08": "Retained information and recovery costs can shift scarcity, no prevalence inference.",
+    "P09": "Retention costs and benefits may be distributed unevenly, no revised political premise.",
+    "P10": "Accessible information remains distinct from effective power.",
+    "P11": "No interpreter-specific competence inferred.",
+    "P12": "Independently changed obligations remain required.",
+    "P13": "Contingent maintainability standard unchanged."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/04.md": "6a2c3b6d077445725e8a149c6f2bb6d10ffed5dd3b9a9d2a9a9dbc0907a6c306",
+    "manuscript/appendices.md": "e63014f933a8371bac34c008fd03f0fe31c1d56810d6e835ca4553efb6db9716",
+    "arguments/graph.json": "87553e940259519cf41361526882e7f53d9412cd551b08d1f284268e60ffcaa8"
+  },
+  "blockers": [],
+  "review_mode": "manual same-model adversarial lenses; no external model runner or independent reviewers",
+  "evidence": [
+    {
+      "kind": "fixture",
+      "locator": "experiments/domain_distinction_fixture_result.json",
+      "scope": "Exhaustive constructed suite of 100 canonical histories, fixed rules; executed deterministic Python fixture.",
+      "limit": "No human or agent participants; no comparative lifecycle cost or actual provider-loss measurements. Event-log rival matches detailed counts."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "f1a81c8037a80fd12c162204d95f078d9cd45b4e",
+  "cross_attacks": [
+    {
+      "challenger": "pragmatist",
+      "target": "mind",
+      "disagreement": "Equal information does not establish equivalent competent practice.",
+      "disposition": "Preserve equal informational result and require separate competence tests."
+    }
+  ],
+  "progress": {
+    "previous": "Cycle 110 maintainer-relative maintainability.",
+    "consequence": "Establish representation-relative limits of future domain inquiry with finite counterexample.",
+    "rival": "Mature event sourcing",
+    "evidence_class": "Constructed exhaustive enumeration and deductive class bound.",
+    "blocker": "Stop any generalization until matched successor trial."
+  },
+  "counterframe": {
+    "rival": "Mature event sourcing",
+    "steelman": "Retains raw evidence and can answer the new rule equally well.",
+    "incumbent_advantage": "Explicit connection to maintainer-relative evaluation and agent search policy.",
+    "discriminator": "Compare complete evidence, transfer, lifecycle costs and new policy outcomes.",
+    "verdict": "Both detailed counts and event-log rival match oracle; no distinctive empirical advantage.",
+    "stop": "Stop any generalization until matched successor trial."
+  }
+}

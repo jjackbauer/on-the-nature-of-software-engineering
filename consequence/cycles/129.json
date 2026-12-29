@@ -1,0 +1,51 @@
+{
+  "cycle": "cycle-129",
+  "baseline_commit": "202e8e2205c3c8aea668eb0903715cabb669a674",
+  "consequences": [
+    {
+      "id": "C129-1",
+      "targets": [
+        "P12",
+        "P13"
+      ],
+      "frozen": "Engineering can defeat the technical warrant of a means while its economic necessity persists, and the successor can reproduce dependency in a new form. The criterion applies to the successor itself.",
+      "premises": "P01 instrumental appraisal, P09 and A-008 social appropriation, P10 institutional reproduction, P12 and dialectic cycles 126–128.",
+      "decision": "Retire duplicative expositions and derive the conclusion through one common case; preserve the distinct judgments and independent obligations.",
+      "rival": "Mature composite of decision analysis, institutional learning, assurance and social appraisal.",
+      "defeat": "A continuing obligation or superior incumbent can defeat retirement; a successor cannot certify itself; technical improvement does not establish social improvement.",
+      "evidence_class": "conceptual",
+      "outcome": "qualified",
+      "final_claim": "Engineering can defeat the technical warrant of a means while its economic necessity persists, and the successor can reproduce dependency in a new form. The criterion applies to the successor itself.",
+      "objections": [
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "Existing double-loop learning, lifecycle analysis and independent assurance can reach the same decisions; renaming them does not establish originality.",
+          "reason": "retain mature composite rival and negative comparator results; claim an organizing synthesis rather than priority or measured superiority"
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A supplier pursuing revenue is not necessarily failing its own instrumental end; replacing a technical dependency may centralize productive power.",
+          "reason": "distinguish declared customer objective from private end and examine successor dependency separately"
+        },
+        {
+          "kind": "scope",
+          "disposition": "limit",
+          "attack": "A generalized duty of discontinuity can sacrifice an independently binding obligation or enable self-certification.",
+          "reason": "preserve retained obligations and independent evidence; retain, revise and retire are admissible outcomes"
+        }
+      ],
+      "anchors": [
+        {
+          "path": "manuscript/chapters/13.md",
+          "text": "A continuing economic necessity is thereby created around a superseded technical necessity."
+        },
+        {
+          "path": "manuscript/chapters/13.md",
+          "text": "The success of the first transformation supplies no warrant for treating the new dependence as final."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "cycle-108",
+  "targets": [
+    "P02",
+    "P06",
+    "P08",
+    "P11",
+    "P12",
+    "P13"
+  ],
+  "decision": "Repair dependency-linked reader transitions and integrate ethical conclusion without adding a new thesis.",
+  "predecessor": "Cycle 107 argument ownership; v0.40 baseline.",
+  "defeat": "A hinge creates a new normative premise, conceals a retained obligation, or merely repeats a prior proof.",
+  "roles": [
+    "marxist",
+    "nietzschean",
+    "wittgensteinian",
+    "pragmatist",
+    "lakatosian"
+  ],
+  "objections": [
+    {
+      "id": "108-1",
+      "role": "marxist",
+      "attack": "A bridge to nonhuman agency may silently equate artificial entities with wage labor.",
+      "disposition": "limit",
+      "reason": "Keep the political economy of subsistence distinct from moral standing; no artificial class claim.",
+      "impact": "11 distinguishes capacity, control and interests.",
+      "material": true
+    },
+    {
+      "id": "108-2",
+      "role": "nietzschean",
+      "attack": "Ethical continuity may disguise a universal value derived from competence.",
+      "disposition": "limit",
+      "reason": "Separate independently adopted precaution and technical demarcation; refusal remains unresolved.",
+      "impact": "11 conclusion and 12 opening distinguish authority and consideration.",
+      "material": true
+    },
+    {
+      "id": "108-3",
+      "role": "wittgensteinian",
+      "attack": "Returning merchant example may define away distinct audit obligations.",
+      "disposition": "reformulate",
+      "reason": "Mark hypothetical, separate removed discrepancy and retained audit/fraud duties; distinguish delegation.",
+      "impact": "13 returns to 1 without implying all work disappears.",
+      "material": true
+    },
+    {
+      "id": "108-4",
+      "role": "pragmatist",
+      "attack": "New transitions may reproduce proofs instead of clarifying questions.",
+      "disposition": "reformulate",
+      "reason": "Add bounded hinge sentences only; replace rather than extend roadmap.",
+      "impact": "2, 6, 8 and preface connect adjacent questions.",
+      "material": true
+    },
+    {
+      "id": "108-5",
+      "role": "lakatosian",
+      "attack": "Narrative coherence is not corroboration against the mature rival.",
+      "disposition": "defend",
+      "reason": "Preserve negative comparator and uncertainty; classify this as editorial intervention.",
+      "impact": "No empirical or novelty claim.",
+      "material": true
+    }
+  ],
+  "dependent_review": {
+    "P03": "Reviewed unchanged graph proposition and its relation to the edited reading path; no changed dependency or conclusion.",
+    "P04": "Reviewed unchanged graph proposition and its relation to the edited reading path; no changed dependency or conclusion.",
+    "P05": "Reviewed unchanged graph proposition and its relation to the edited reading path; no changed dependency or conclusion.",
+    "P07": "Reviewed unchanged graph proposition and its relation to the edited reading path; no changed dependency or conclusion.",
+    "P09": "Reviewed unchanged graph proposition and its relation to the edited reading path; no changed dependency or conclusion.",
+    "P10": "Reviewed unchanged graph proposition and its relation to the edited reading path; no changed dependency or conclusion."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/02.md": "6a64b5fe7ff5edf99f0946c83a03808ad7cb3f766096555da7815b553142e59c",
+    "manuscript/chapters/06.md": "d589027b17ad482245004316fbfcd2b1d466bd66051adca98ee569432d09e464",
+    "manuscript/chapters/08.md": "0c81444ea35ac623569d8ad9d07bb9255f3d0dcae7b503a9d2a2f8f5c788378f",
+    "manuscript/chapters/11.md": "182c1774231275ccab0fba292bce14831772a92ee601c9cabcf1b5093629fd4b",
+    "manuscript/chapters/12.md": "334a8b5b1959c01039a8bb128729afa046469666f5a5a566b9527b1fa7ec8c55",
+    "manuscript/chapters/13.md": "317ce068dea365df3fb361511f1bd32c7fe83282adb5bae39d89c9c3d190a4ee",
+    "manuscript/order.json": "387fdfbab5c0af3296da71acccc19a5d03b11fed594bff553a20e1bb67ca80f9",
+    "manuscript/preface.md": "6c676d9a3df7d79d46b9e1b0a43d29ec34d369baf56755cd463cf70ec37eab36",
+    "manuscript/research-notebook.md": "da0a832422f98fe22dfbb65edf21c438855f71b4d173f0f41a3b794ff6607ade"
+  },
+  "blockers": [],
+  "review_mode": "Manual same-model targeted editorial review; no independent reader or runner",
+  "evidence": [
+    {
+      "kind": "text",
+      "locator": "inquiry/retrospective-108.md",
+      "scope": "Preface, chapter hinges, 11–13 selected passages and textual diff",
+      "limit": "No complete reread or independent reader test; no source verification upgrade"
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "c0e7df40fe0a947232ff624778a28af1f56a202c",
+  "cross_attacks": [
+    {
+      "challenger": "marxist",
+      "target": "nietzschean",
+      "disagreement": "Ethical independence cannot erase the historically specific relation of subsistence to work.",
+      "disposition": "Retain the separate grounds and no extrapolation to artificial wage labor."
+    },
+    {
+      "challenger": "wittgensteinian",
+      "target": "pragmatist",
+      "disagreement": "A smooth example can hide a change in the criterion of success.",
+      "disposition": "Distinguish audit duties and delegation from actual removal of discrepancy."
+    }
+  ],
+  "progress": {
+    "previous": "Primary argument homes but incomplete bridges and ethical conclusion.",
+    "consequence": "Reading path exposes distinct questions and returns to initial example.",
+    "rival": "Separate ethics chapter or merge V–VI.",
+    "evidence_class": "Textual comparison only",
+    "blocker": "Independent reader comprehension not tested."
+  },
+  "counterframe": {
+    "rival": "Split chapter 11 or merge V and VI.",
+    "steelman": "A split grants ethics independent visibility; a merger foregrounds institutional consequence.",
+    "incumbent_advantage": "Separate questions within 11 and distinct institutional treatment in 12 without forced equal lengths.",
+    "discriminator": "Reader reconstructs each question, its independent grounds and the retained obligations in the merchant case.",
+    "verdict": "Bounded transition repair; no forced restructuring.",
+    "stop": "Independent reader test before another broad narrative rewrite."
+  }
+}

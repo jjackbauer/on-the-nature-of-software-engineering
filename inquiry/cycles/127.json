@@ -1,0 +1,90 @@
+{
+  "id": "cycle-127",
+  "targets": [
+    "P12",
+    "P13"
+  ],
+  "decision": "Permit retention, revision and retirement of the harness itself under independent obligations.",
+  "predecessor": "P12 reflexivity; P13 instrumental end; cycle 126 renewed contradiction.",
+  "defeat": "If retaining the incumbent satisfies the objective better, do not revise; a new evaluator cannot establish superiority by self-certification.",
+  "roles": [
+    "cyberneticist",
+    "pragmatist",
+    "marxist"
+  ],
+  "objections": [
+    {
+      "id": "127-1",
+      "role": "cyberneticist",
+      "attack": "A revised evaluator can approve itself by changing what it measures.",
+      "disposition": "limit",
+      "reason": "retain old criterion, independent challenge and separate authorization",
+      "impact": "P12, P13",
+      "material": true
+    },
+    {
+      "id": "127-2",
+      "role": "pragmatist",
+      "attack": "Mandatory reconsideration wastes resources and a mature double-loop learning institution can already replace methods.",
+      "disposition": "limit",
+      "reason": "admit retention and stopping; no new method superiority claim",
+      "impact": "P12, P13",
+      "material": true
+    },
+    {
+      "id": "127-3",
+      "role": "marxist",
+      "attack": "New methods can centralize productive power and preserve prior commercial dependencies.",
+      "disposition": "limit",
+      "reason": "trace control of successor means separately from technical performance",
+      "impact": "P12, P13",
+      "material": true
+    }
+  ],
+  "dependent_review": {},
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/12.md": "6978d0241ac75eeb441d42042e071d5a51c56ba4eef666b2fe8242f771892028",
+    "manuscript/chapters/13.md": "9c7498eb320b42d26c6c23f1a064a29c8952b33d07d5c70d79b37b0ec501d0dd",
+    "manuscript/preface.md": "d04dd4441ca682a78779b4fdfd00771de94545c2e4d4f563dabaa2702074f180",
+    "arguments/graph.json": "007794a0c4c7a70d1671f775714f25e04b7253026d50187392cfe92eea0c32c1"
+  },
+  "blockers": [],
+  "review_mode": "Same-model manual adversarial perspectives, not independent reviewers.",
+  "evidence": [
+    {
+      "kind": "argument",
+      "locator": "manuscript/chapters/12.md",
+      "scope": "Conceptual inference; primary textual access recorded in research/source-notes/cycle-126-127.md.",
+      "limit": "Selected primary passages and conceptual analysis of a constructed mechanism; same-model review, no independent historical, field or live-agent confirmation."
+    }
+  ],
+  "effort": {
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "e6377743cf080024b4dcfa85f6b1ba11c82991c2",
+  "cross_attacks": [
+    {
+      "challenger": "cyberneticist",
+      "target": "pragmatist",
+      "disagreement": "A revised evaluator can approve itself by changing what it measures.",
+      "disposition": "retain old criterion, independent challenge and separate authorization"
+    }
+  ],
+  "progress": {
+    "previous": "P12 reflexivity; P13 instrumental end; cycle 126 renewed contradiction.",
+    "consequence": "A method must remain contestable even after its own success; engineering institutions must admit warranted revision or abolition of their own forms without making destruction compulsory.",
+    "rival": "Double-loop learning, scientific programme criticism and mature independent assurance.",
+    "evidence_class": "Conceptual conditional argument",
+    "blocker": "Selected primary passages and conceptual analysis of a constructed mechanism; same-model review, no independent historical, field or live-agent confirmation."
+  },
+  "counterframe": {
+    "rival": "Double-loop learning, scientific programme criticism and mature independent assurance.",
+    "steelman": "A mature rival can already challenge rules and retire justifiedly obsolete means; compare the same obligations and costs.",
+    "incumbent_advantage": "Stable routines can preserve warranted knowledge and reduce inquiry costs.",
+    "discriminator": "If retaining the incumbent satisfies the objective better, do not revise; a new evaluator cannot establish superiority by self-certification.",
+    "verdict": "A method must remain contestable even after its own success; engineering institutions must admit warranted revision or abolition of their own forms without making destruction compulsory.",
+    "stop": "Selected primary passages and conceptual analysis of a constructed mechanism; same-model review, no independent historical, field or live-agent confirmation."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "cycle-069",
+  "targets": [
+    "P11"
+  ],
+  "decision": "Specify continuity across institutional succession without making role identity a necessary condition of engineering.",
+  "predecessor": "Whitehead relational process ontology; Abbott jurisdiction; Naur knowledge continuity; existing migration-of-authority account.",
+  "defeat": "A claim of continuity fails when the successor cannot maintain a required capacity or lacks authorized access or knowledge; preservation of an office is not sufficient.",
+  "roles": [
+    "whiteheadian",
+    "abbottian",
+    "wittgensteinian",
+    "bhaskarian"
+  ],
+  "objections": [
+    {
+      "role": "whiteheadian",
+      "attack": "A snapshot of capabilities cannot establish that a successor preserves the process that sustains them.",
+      "disposition": "reformulate",
+      "reason": "Require a transition account, not identical titles or isolated task scores.",
+      "impact": "Add criterion of functional continuity across arrangements.",
+      "material": true,
+      "id": "069-a"
+    },
+    {
+      "role": "abbottian",
+      "attack": "A functional description may ignore changes to jurisdiction and obligations.",
+      "disposition": "defend",
+      "reason": "The proposed test expressly includes coordination, exception authority and continuing obligations.",
+      "impact": "Preserve jurisdiction distinction.",
+      "material": true,
+      "id": "069-b"
+    },
+    {
+      "role": "wittgensteinian",
+      "attack": "The word engineering may persist through changes that do not share a single essence.",
+      "disposition": "limit",
+      "reason": "This is an analytic comparison for an identifiable function and obligation, not a claim about all word uses.",
+      "impact": "Retain A-007 and chapter 3 demarcation.",
+      "material": true,
+      "id": "069-c"
+    },
+    {
+      "role": "bhaskarian",
+      "attack": "Process ontology does not establish a particular mechanism of transfer or social reproduction.",
+      "disposition": "limit",
+      "reason": "Constructed deployment contrast isolates the question; no historical observation or experience claim.",
+      "impact": "Keep empirical test and normative questions open.",
+      "material": true,
+      "id": "069-d"
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "abbottian",
+      "target": "whiteheadian",
+      "disagreement": "Continuity of task performance does not establish continuity of professional autonomy.",
+      "disposition": "Include jurisdiction and obligations in the comparison."
+    },
+    {
+      "challenger": "wittgensteinian",
+      "target": "whiteheadian",
+      "disagreement": "A new vocabulary of process does not resolve the empirical problem of successful transfer.",
+      "disposition": "No metaphysical inference; require evidence of actual continuity."
+    }
+  ],
+  "progress": {
+    "previous": "A present capability gap does not entail permanent human exclusivity.",
+    "consequence": "Compare arrangements through succession and test whether warranted functions, knowledge and obligations survive the transition.",
+    "rival": "Existing professional jurisdiction, software maintenance and distributed competence research.",
+    "evidence_class": "Selected secondary discussion plus constructed migration contrast.",
+    "blocker": "Transfer protocol not executed; no originality or artificial moral-status inference."
+  },
+  "dependent_review": {
+    "P12": "Historical attribution remains distinct from proof of successful successor competence; the fixture and reflexivity argument need no revision.",
+    "P13": "The final demarcation already separates performer identity and obligations; continuity is a specific diagnostic implication."
+  },
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/11.md": "ac44425e913ac02cdf55a6b6b3111557cc86062ceeb0879c807d351b3e48366f",
+    "arguments/graph.json": "91c068b3456d4d0e648aa47defc9fee5deb148cca784f438027dc42f7475fe03",
+    "manuscript/references.md": "3c99902840af3b68c2363d25e6bac2cfba1e079cdfc2e9433e4b4c52f0375dd7",
+    "research/evidence.json": "1ea7e592a0aa759e5a5ad118a1963479b15078aa3b2f2844a697d00e52330c96"
+  },
+  "blockers": [],
+  "review_mode": "same-model internal role-lens passes; manual counterframe and cross-attack; no independent peer or external runner",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://plato.stanford.edu/entries/whitehead/",
+      "scope": "Later metaphysics, actual occasions and societies",
+      "limit": "Secondary selected passages; no adoption of panexperientialism."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "06c851618edb7bd3be9109ccba5420a50861a0f5",
+  "counterframe": {
+    "rival": "Maintenance, organizational knowledge and jurisdictional analysis",
+    "steelman": "Already distinguishes continuity of service and responsibility from continued staffing.",
+    "incumbent_advantage": "Unified contrast with a non-human-exclusive account; no demonstrated novel decision.",
+    "discriminator": "Test a successor against new exceptions and cross-service obligations, not only migration execution.",
+    "verdict": "Refines the object of comparison; no unique practical advantage demonstrated.",
+    "stop": "Do not expand metaphysics absent author alignment or evidence."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "limit": 3,
+  "request_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "horizon": 3,
+  "legitimate_sequences_identical": 20,
+  "results": {
+    "advisory": {
+      "sequences": 125,
+      "sequences_exceeding_quota": 105,
+      "maximum_usage": 12
+    },
+    "enforced": {
+      "sequences": 125,
+      "sequences_exceeding_quota": 0,
+      "maximum_usage": 3
+    }
+  }
+}

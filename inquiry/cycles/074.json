@@ -1,0 +1,122 @@
+{
+  "id": "cycle-074",
+  "targets": [
+    "P13"
+  ],
+  "decision": "Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example.",
+  "predecessor": "Mature technology assessment and historical institutional analysis can already explain the cases.",
+  "defeat": "Heterogeneous assistant experiments and benchmark maintainer reports; no comparison of autonomous factories, no long-run employment study.",
+  "roles": [
+    "bhaskarian",
+    "hegelian",
+    "lakatosian",
+    "kuhnian"
+  ],
+  "objections": [
+    {
+      "id": "074-a",
+      "role": "bhaskarian",
+      "attack": "Different productivity estimates may arise from different treatments and populations; no causal mechanism isolated by comparing them.",
+      "disposition": "limit",
+      "reason": "Do not pool estimates or generalize to agentic factories.",
+      "impact": "Preserve historical specificity.",
+      "material": true
+    },
+    {
+      "id": "074-b",
+      "role": "hegelian",
+      "attack": "Historical succession might suggest an inevitable future extension of automation.",
+      "disposition": "abandon",
+      "reason": "Previous successful delegation does not establish present feasibility.",
+      "impact": "Reject inevitability and analogy as proof.",
+      "material": true
+    },
+    {
+      "id": "074-c",
+      "role": "lakatosian",
+      "attack": "The same historical cases are compatible with the mature composite rival.",
+      "disposition": "defer",
+      "reason": "No distinctive risky prediction or independent comparison; retain original novelty blocker.",
+      "impact": "Do not claim a new theory is established.",
+      "material": true
+    },
+    {
+      "id": "074-d",
+      "role": "kuhnian",
+      "attack": "A benchmark may cease to discriminate; vendor revision alone does not show all evaluation is captured.",
+      "disposition": "reformulate",
+      "reason": "Treat this as a bounded example of changing warrants, not proof of capture.",
+      "impact": "Add an observed historical case of evaluator revision.",
+      "material": true
+    }
+  ],
+  "cross_attacks": [
+    {
+      "challenger": "bhaskarian",
+      "target": "hegelian",
+      "disagreement": "Past successful delegation does not establish that current agents reproduce the semantic or economic conditions of compiler adoption.",
+      "disposition": "Reject necessity and require tool-specific evidence."
+    }
+  ],
+  "progress": {
+    "previous": "Conditional historical transformation argument in v0.27.",
+    "consequence": "Reject historical analogy as evidence of equivalent successor capability; use the documented benchmark revision as a changing-warrant example.",
+    "rival": "Mature technology assessment and historical institutional analysis can already explain the cases.",
+    "evidence_class": "Documented historical sources with explicit access limits; manual comparative analysis.",
+    "blocker": "Heterogeneous assistant experiments and benchmark maintainer reports; no comparison of autonomous factories, no long-run employment study."
+  },
+  "dependent_review": {},
+  "outcome": "integrated",
+  "changes": {
+    "manuscript/chapters/13.md": "844c96b64c569499e3fc6114b01f280df0ca1f5c81447a366f13c8ee88c88d2c",
+    "research/evidence.json": "b25cc6f7cd85ac2e13511398baeea513df5f9991a166d26f6474e4170e4c3468",
+    "manuscript/references.md": "e2f83805f9a03cb6d493a59469cdb2d01e0027e90dede23f9040068f000561f9",
+    "arguments/graph.json": "f16c5bdeaf8881f4d936a007d59fbc1d4748ab7113e24e740c6763e7af0295fe",
+    "research/source-notes/cycle-074.md": "24ea993e723d0180252332bfb11316827d5bb1ee3ff913555f7559fcd7efe641",
+    "manuscript/preface.md": "10e413d1eb62c1e6cfe9de9ff4d1a894b22f69de209010f52efe24026d9acdba"
+  },
+  "blockers": [
+    "074-c"
+  ],
+  "review_mode": "Same-model manual role-lens and cross-attack passes; existing frozen packet and deterministic checks; no independent model runner.",
+  "evidence": [
+    {
+      "kind": "source",
+      "locator": "https://doi.org/10.1287/mnsc.2025.00535",
+      "scope": "Publisher abstract and publication metadata.",
+      "limit": "Pooled analysis of three randomized field experiments, 4,867 developers, reports 26.08% more completed tasks among tool users (SE 10.3%); not autonomous engineering or lifecycle quality."
+    },
+    {
+      "kind": "source",
+      "locator": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "scope": "Opening and explanation of selection effects.",
+      "limit": "Researchers report selection and time-measurement problems in follow-up; evidence weak for the magnitude of recent speedup."
+    },
+    {
+      "kind": "source",
+      "locator": "https://openai.com/index/introducing-swe-bench-verified/",
+      "scope": "Indexed description of benchmark task and scaffold.",
+      "limit": "Benchmark describes issue-conditioned repository patch tasks and scaffolds; not assessment of institutional responsibility."
+    },
+    {
+      "kind": "source",
+      "locator": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+      "scope": "Indexed report introduction and audit description.",
+      "limit": "Benchmark maintainer reports concerns about test design and contamination and stops using benchmark for frontier launches; not independent evidence about all agent benchmarks."
+    }
+  ],
+  "effort": {
+    "external_runner_calls": 0,
+    "tokens": null,
+    "cost": null
+  },
+  "baseline_commit": "8fdf8d15ec99bc9224759f2390f2158432d18139",
+  "counterframe": {
+    "rival": "Mature technology assessment and historical institutional analysis can already explain the cases.",
+    "steelman": "Existing mature engineering and institutional accounts can distinguish the documented changes without adopting the new philosophy.",
+    "incumbent_advantage": "Common analytic separation of objective, technical capacity, bearer and obligation; incremental utility not established.",
+    "discriminator": "Compare longitudinal cases with equivalent obligations and evidence of actual authority and lifecycle outcomes.",
+    "verdict": "Compatible historical evidence; no rival-relative superiority demonstrated.",
+    "stop": "Do not infer more than the source scope or inflate novelty; further longitudinal evidence required."
+  }
+}
