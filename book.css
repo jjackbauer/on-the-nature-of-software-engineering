@@ -1,0 +1,37 @@
+html { color-scheme: light; }
+body { color: #191c22; background: #fbfaf7; max-width: 46rem; margin: 0 auto; padding: 4rem 2.5rem; font: 1.08rem/1.72 Georgia, "DejaVu Serif", serif; }
+header { margin: 0 0 3rem; padding: 1.75rem 0 2rem; border-top: 2px solid #26343b; border-bottom: 1px solid #98a0a3; }
+h1, h2, h3, h4 { line-height: 1.24; font-weight: 650; margin: 1.7em 0 .65em; color: #18262e; }
+header h1 { font-size: 2.5rem; font-weight: 500; margin: 0 0 .7em; letter-spacing: -.035em; }
+.subtitle { font-size: 1.3rem; font-style: italic; color: #525e65; }
+.author { font-weight: bold; }
+.date { color: #525e65; font-size: .95rem; }
+nav#TOC { margin-bottom: 4rem; font: 0.92rem/1.5 system-ui,sans-serif; }
+nav#TOC ul { padding-left: 1.5em; }
+a { color: #155963; text-underline-offset: .18em; overflow-wrap: anywhere; }
+img { max-width: 100%; }
+table { width: 100%; border-collapse: collapse; font-size: .9em; }
+th, td { border-bottom: 1px solid #c8ccca; padding: .5em; text-align: left; vertical-align: top; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .87em; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 2px solid #6c858a; }
+@media (max-width: 620px) { body { padding: 2rem 1.15rem; } header h1 { font-size: 2rem; } }
+@page { size: 6.8in 9.6in; margin: .76in .72in .76in .72in; }
+@media print {
+  body { background: white; color: #121212; font-size: 10.5pt; line-height: 1.48; max-width: none; padding: 0; margin: 0; }
+  header { break-after: page; padding-top: 1.5in; border-top: 2px solid #26343b; border-bottom: none; }
+  header h1 { font-size: 27pt; }
+  .subtitle { font-size: 15pt; }
+  nav#TOC { break-after: page; }
+  h1 { break-before: page; font-size: 20pt; }
+  header h1, nav#TOC h2 { break-before: auto; }
+  h2 { font-size: 16pt; }
+  h3 { font-size: 12pt; }
+  h1,h2,h3,h4 { break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  tr { break-inside: avoid; }
+  a { color: #155963; text-decoration: none; }
+}
+
+.reader-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin: -1.5rem 0 2.8rem; padding: .75rem 0; border-bottom: 1px solid #c8ccca; font: 500 .9rem/1.5 system-ui, sans-serif; }
+.reader-links a { white-space: nowrap; }
+@media print { .reader-links { display: none; } }

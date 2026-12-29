@@ -1,6 +1,0 @@
-G1 structural checks: PASS | 13 chapters | 13 propositions | 86 sources | 0 pending alignment
-G2–G8: semantic review/author approval not certified by this program.
-
-Pending author alignment:
-
-Source access: {'abstract': 10, 'abstract_search_excerpt': 17, 'author_abstract': 3, 'primary_excerpt': 13, 'primary_excerpt_transcription': 7, 'primary_selected_passages': 20, 'publisher_summary': 12, 'secondary_excerpt': 4}

@@ -1,2 +1,0 @@
-# Cycle 021 — A-004 propagation
-Author selected C. Decision recorded verbatim, constitution C12 added and scope propagated to the preface and Chapters 9, 11, 13. No inference from engineering competence to consciousness, welfare or rights. Previous A-001 through A-003 remain in force. Checked affected P02/P09/P11/P12/P13 conceptually; no new claim of legal authority. Existing environmental hypothetical remains valid as conditional. Structural gate only; no independent review. Further literature work required.

@@ -1,1 +1,0 @@
-48: search excerpts of primary abstract, direct PubMed access blocked. Four functional classes only. Distinction between selection and legitimate authorization is manuscript synthesis. Dawkins [26] and Bainbridge [28] retain inherited verification limitations.

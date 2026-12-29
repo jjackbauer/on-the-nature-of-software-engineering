@@ -1,2 +1,0 @@
-G1 structural checks: PASS | 13 chapters | 13 propositions | 38 sources | 0 pending alignment
-G2–G8: semantic review/author approval not certified by this program.

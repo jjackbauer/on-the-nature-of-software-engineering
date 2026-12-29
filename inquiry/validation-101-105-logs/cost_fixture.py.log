@@ -1,9 +1,0 @@
-{
-  "classification": "synthetic illustration, not empirical evidence",
-  "rebound_ratio": 1.5,
-  "aggregate_change_percent": 50,
-  "break_even_users": 2000,
-  "producer_delta": -12000,
-  "user_delta": 15000,
-  "total_delta": 3000
-}

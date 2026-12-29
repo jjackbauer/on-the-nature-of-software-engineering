@@ -1,3 +1,0 @@
-# Cycle 018 — Authorial alignment and propagation
-
-A-003 resolved D qualifying C. Preserve original author wording; explicit anti-salvation and post-anthropocentric direction, minimal methodological reading pending exploration. No universal welfare function or moral patienthood claim adopted. Reviewed P02/P09/P12/P13 and dependent conclusions; updated preface, Chapters 2, 9, 12 and notebook. Objection: plural appraisal could license arbitrary choices. Response: require explicit dimensions, authority, scope and comparative warrants, and separate specification from institutional appraisal. The example's arithmetic is unchanged. Role-separated internal review, not independent. Source and empirical gates remain open.

@@ -1,5 +1,0 @@
-# Cycle 033 — Scholarly consolidation
-
-Selected inherited sources 6, 10, 11, 13, 16 and 17 for claim-level checks. Examined NATO report HTML transcription section 1; Parnas 1972 pp. 1053 and 1058; Parnas–Clements pp. 251 and 256; Wirth pp. 64–65; Jevons chapter VII in the 1866 edition; Durham EBSE abstract. PDF pages of the three technical articles were inspected visually. Updated source scopes and locators; no claim of full-text review. Canonicalized duplicate entry 42 to 11, with stable surviving identifiers. Older historical notes remain in `research/bibliography-history-v15.md`. Remaining inherited entries, including the grouped Dewey reading lead, require further bibliographic and source work.
-
-Objections: Wirth's historical illustrations do not establish current prevalence; Jevons's mechanism is not universal; Parnas and Clements do not license fictitious evidence. Dispositions: explicit qualifications, source-specific locators and discussion in Chapters 5, 6 and 8. No alignment needed.

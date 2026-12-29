@@ -1,4 +1,0 @@
-clean_incomplete_context {'fresh': (80, 0, 0), 'package': (80, 1, 80), 'mature_selective': (48, 4, 80), 'explicit_provenance': (48, 4, 80)}
-clean_expanded_context {'fresh': (80, 0, 0), 'package': (84, 0, 100), 'mature_selective': (52, 0, 100), 'explicit_provenance': (52, 0, 100)}
-injected_source_error_no_audit {'fresh': (80, 0, 0), 'package': (80, 1, 100), 'mature_selective': (48, 10, 100), 'explicit_provenance': (48, 10, 100)}
-injected_source_error_with_audit {'fresh': (80, 0, 0), 'package': (84, 0, 100), 'mature_selective': (52, 0, 100), 'explicit_provenance': (52, 0, 100)}

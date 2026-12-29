@@ -1,7 +1,0 @@
-# Beyond v0.52: discovery and immanent supersession
-
-Baseline: 35fea10; branch research-immanent-supersession. Author's directive authorizes developing candidate concepts, revising the argument, and testing against strong rivals; it does not revoke A-001–A-008. Do not equate philosophical significance with number of records.
-
-The phase prioritizes (1) endogenous obsolescence and conflicting reproduction, (2) reproductive independence and the distinction between capacity and ownership, (3) epistemic production and arrangement-level understanding without abandoning objective accountability, (4) reflexive supersession and composite rival comparison. Keep the three movements. Treat the empirical program as independent of the philosophy. Separate apparatus verification from confirmatory trials. Preserve historical checks without making new paperwork mandatory for every inquiry. The successor workflow is a proposal and is itself replaceable.
-
-Recovery: repository extracted with Git history; existing AGENTS, README, constitution, decisions, argument graph, previous retrospective, gate implementation and targeted manuscript passages consulted. Full continuous rereading of every chapter, appendix and reference has not been completed in this session; this is a material limitation relative to the directive. Baseline G1, inquiry, consequence and dialectic checks passed before editing. The authorial decision files and original evidence records remain intact except for explicitly added sources. No external independent reviewer or model endpoint was supplied.

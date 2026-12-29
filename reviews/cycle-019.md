@@ -1,3 +1,0 @@
-# Cycle 019 — Agency without human imitation
-
-Selected author/publisher descriptions: Braidotti [60], Suchman [61], Floridi–Sanders [62]. Treat as bounded engagement, not exhaustive exegesis. Draft constructive account of arrangement-level engineering, component-level attribution and independence from contemporaneous human execution. Counterargument: inherited human ends and infrastructure persist. Distinguish inherited purpose, actual execution and authority; no claim of general autonomous competence. Counterargument: every causal contributor becomes engineer; require coherent disciplined inquiry and accountability at claimed level. Added comparison design, not executed trial. No change to moral standing. Source limitations preserved.

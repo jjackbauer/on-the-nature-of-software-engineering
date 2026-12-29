@@ -1,2 +1,0 @@
-# Cycle 013 — historical case discrimination
-Internal role-separated review. A failed project is not necessarily goal displacement; refusal to accept unusable software is counterevidence to a simple delivery-as-success story. A legitimate objective change must not be counted as displacement. Audit judgments are attributed, not causal estimates. No claim about actor motives or prevalence. P05 retained; downstream comparison criterion remains conditional. No author escalation. G1 checked, G2 partial, G4–G7 provisional, G8 blocked.

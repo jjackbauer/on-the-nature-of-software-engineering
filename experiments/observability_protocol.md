@@ -1,7 +1,0 @@
-# Finite observation and regulation fixture
-
-Question: can increased decision computation compensate for observational indistinguishability in a stipulated one-step regulation problem?
-
-Four disturbance states require four mutually exclusive corrective actions. Wrong action violates a constraint; deferral is safe but fails to restore service in that step. No probing, side information, passive correction, repeated observation, or universal remedy is available. The observation map induces a partition of states. Enumerate all 15 partitions and every deterministic policy from observation classes to the four remedies plus deferral. Count restored and violating states; maximize restored count with and without the zero-violation constraint. An independently checkable counting argument: at most one state per observation class can be restored, and only singleton classes can be restored under a zero-violation requirement. Full restoration is possible only with four singleton classes. A stochastic policy cannot guarantee restoration for two states in a shared observation class either. This is a constructed counterexample; uniform state counts are not probabilities or observed service rates. Real systems may have common remedies, extra probes, temporal feedback, different costs and broader action sets. No AI capability or safety benchmark is claimed.
-
-Reproduce: `python experiments/observability_fixture.py`. JSON output includes every partition and policy count.
